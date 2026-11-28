@@ -178,6 +178,25 @@
     "pan-Christians",
     "return"
    ]
+  },
+  {
+   "id": "usury-responses",
+   "title": "Holy Office and Penitentiary replies on interest permitted by civil law (1822–1838)",
+   "cases": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "archive": "collectaneascong0001vari",
+     "label": "Collectanea S. Congregationis de Propaganda Fide, I (1907)",
+     "published": 1907
+    }
+   ],
+   "find": [
+    "usura",
+    "usurarum"
+   ],
+   "note": "The volume is arranged by date; look for the replies of 1822, 1830 and 1838 on interest permitted by civil law. \"usura\" only shows that the topic is there."
   }
  ],
  "manual": [
@@ -215,6 +234,13 @@
     "D3"
    ],
    "where": "Dykmans (1973); in copyright"
+  },
+  {
+   "title": "Nicholas V, Dum diversas (18 June 1452), full text",
+   "cases": [
+    "C3"
+   ],
+   "where": "Jordão, Bullarium patronatus Portugalliae regum I (Lisbon, 1868), p. 22; not found on archive.org by search. Davenport (1917), p. 17, prints only the operative clause."
   }
  ]
 }
