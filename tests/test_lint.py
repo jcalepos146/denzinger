@@ -37,6 +37,13 @@ class LintTests(unittest.TestCase):
         d['threads'] = d['threads'][:-1]
         self.assertTrue(any('doctrinal threads' in w for w in B.readme_notes(d)))
 
+    def test_full_text_records_hold_every_article(self):
+        import re
+        for r in self.data['document_metadata']:
+            if r.get('coverage') == 'full-text' and r.get('totalSections'):
+                nums = sorted(int(m.group(1)) for m in (re.fullmatch(r'[A-Z]+(\d+)', i) for i in r['entryIds']) if m)
+                self.assertEqual(nums, list(range(1, r['totalSections'] + 1)), r['id'])
+
 
 if __name__ == '__main__':
     unittest.main()
