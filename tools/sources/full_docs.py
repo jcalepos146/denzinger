@@ -3,6 +3,8 @@
     python3 tools/sources/sources.py fetch --only lg dv sc gs dh   # saves .sources/raw/<id>.html
     python3 tools/sources/full_docs.py                             # report only
     python3 tools/sources/full_docs.py --write                     # update entries.json and documents.json
+    python3 tools/sources/full_docs.py --latin                     # official Latin from .sources/raw-la/<id>.html
+                                                                   # into latin.json, keyed by article (LG25)
 
 Without --write it only reports. Articles are recognised only when their number is the next one
 expected, so sub-numbered paragraphs ("2." inside SC 36) stay inside their article.
@@ -37,7 +39,7 @@ def paras(path):
 DOCS = {  # record id: (prefix, total articles)
     'lg': ('LG', 69), 'dv': ('DV', 26), 'sc': ('SC', 130), 'gs': ('GS', 93), 'dh': ('DH', 15),
 }
-END = re.compile(r'^(APPENDIX$|Given in Rome|Each and all|Each and every|The entire text and all|NOTES$|\*\*The following|PAUL,? BISHOP|Paul,? Bishop|I, Paul)')
+END = re.compile(r'^(Haec omnia et singula|APPENDIX$|Given in Rome|Each and all|Each and every|The entire text and all|NOTES$|\*\*The following|PAUL,? BISHOP|Paul,? Bishop|I, Paul)')
 # misprinted article numbers on the official pages: (record, start of paragraph) -> true number
 MISPRINTS = {('sc', '81. In order that the divine office'): 87}
 SMALL = {'a', 'an', 'and', 'as', 'at', 'but', 'by', 'for', 'from', 'in', 'into', 'its', 'of', 'on', 'or', 'the', 'to', 'with'}
@@ -67,9 +69,9 @@ def clean(p):
     return re.sub(r'\s+', ' ', p).strip()
 
 
-def split(rid):
+def split(rid, raw=None):
     total = DOCS[rid][1]
-    ps = paras(os.path.join(RAW, rid + '.html'))
+    ps = paras(os.path.join(raw or RAW, rid + '.html'))
     arts, heading, cur, nxt = {}, None, None, 1
     for p in ps:
         if cur and END.match(p):
@@ -78,6 +80,9 @@ def split(rid):
         fix = next((v for (r, start), v in MISPRINTS.items() if r == rid and p.startswith(start)), None)
         if fix == nxt:
             m = re.match(r'^(\d+)\.\s+(.*)$', f'{fix}. ' + p.split('. ', 1)[1])
+        bare = re.match(r'^(\d+)\s+(\S.*)$', p)
+        if not m and bare and int(bare.group(1)) == nxt:
+            m = bare  # "10 Sacra Traditio": the full stop left out on the page
         if m and int(m.group(1)) == nxt:
             cur = nxt
             arts[cur] = {'topic': heading, 'text': [clean(m.group(2))]}
@@ -105,6 +110,25 @@ def save_lines(name, objs):
     open(os.path.join(DATA, name), 'w', encoding='utf-8').write(
         '[\n' + ',\n'.join(json.dumps(o, ensure_ascii=False) for o in objs) + '\n]\n')
 
+
+LATIN_PAGES = {
+    'lg': 'vat-ii_const_19641121_lumen-gentium_lt', 'dv': 'vat-ii_const_19651118_dei-verbum_lt',
+    'sc': 'vat-ii_const_19631204_sacrosanctum-concilium_lt', 'gs': 'vat-ii_const_19651207_gaudium-et-spes_lt',
+    'dh': 'vat-ii_decl_19651207_dignitatis-humanae_lt',
+}
+if '--latin' in sys.argv:
+    raw_la = os.path.join(REPO, '.sources', 'raw-la')
+    path = os.path.join(DATA, 'latin.json')
+    latin = json.load(open(path, encoding='utf-8'))
+    for rid, page in LATIN_PAGES.items():
+        if not os.path.exists(os.path.join(raw_la, rid + '.html')):
+            sys.exit(f'missing .sources/raw-la/{rid}.html: download https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/{page}.html')
+        prefix = DOCS[rid][0]
+        for n, art in split(rid, raw_la).items():
+            latin[f'{prefix}{n}'] = ' '.join(art['text'])
+        print(f'{rid}: {DOCS[rid][1]} Latin articles')
+    open(path, 'w', encoding='utf-8').write(json.dumps(latin, ensure_ascii=False, indent=0) + '\n')
+    sys.exit(0)
 
 E = load_lines('entries.json')
 D = json.load(open(os.path.join(DATA, 'documents.json'), encoding='utf-8'))

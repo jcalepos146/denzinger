@@ -45,7 +45,7 @@ const BOOKS = RAW.books.map(([name, test, aliases], i) => ({ i, name, test, alia
 const ERAS = RAW.eras.map((e, i) => ({ i, name: e.n, dates: e.d, sub: e.s, year: e.y, app: !!e.a, sup: !!e.sup, entries: [] }));
 const ENTRIES = RAW.entries.map((r, k) => {
   const f = r[6] || {};
-  return { documentId: f.doc, k, id: r[0], era: ERAS[r[1]], ses: r[2], topic: r[3], src: r[4], paras: r[5], note: !!f.n, kinds: f.k || [], sc: f.s || [], weight: f.w || 'papal', cens: f.c === undefined ? null : f.c, cur: f.h === undefined ? null : f.h, sup: !!f.sup, links: f.L || [], ds: f.x || [], dsHow: f.xh || '', year: Math.abs(f.y || 0), yearExact: f.y > 0, citedBy: f.cb || [], rc: f.rc || [] };
+  return { documentId: f.doc, k, id: r[0], era: ERAS[r[1]], ses: r[2], topic: r[3], src: r[4], paras: r[5], note: !!f.n, kinds: f.k || [], sc: f.s || [], weight: f.w || 'papal', cens: f.c === undefined ? null : f.c, cur: f.h === undefined ? null : f.h, sup: !!f.sup, links: f.L || [], ds: f.x || [], lx: !!f.lx, dsHow: f.xh || '', year: Math.abs(f.y || 0), yearExact: f.y > 0, citedBy: f.cb || [], rc: f.rc || [] };
 });
 const byId = new Map(), byBase = new Map(), byDS = new Map();
 for (const e of ENTRIES) {
@@ -852,6 +852,7 @@ function loadLatin() {
   }
   return latinLoading;
 }
+const latKeys = e => e.ds.length ? e.ds : e.lx ? [e.id] : [];  // DS numbers, or the article for official Latin after 1958
 const latinText = n => { if (!LATIN) { loadLatin(); if (!LATIN) return undefined; } return LATIN[n]; };
 function latinArrived() {
   if (state.view === 'read' || state.view === 'source') { document.querySelectorAll('.entry').forEach(x => refreshEntry(x.id.slice(1))); return; }
@@ -885,6 +886,10 @@ function dsNeighbors(e) {
 }
 const nbLink = x => `<a class="xref" href="#n${esc(x.id)}">${esc(nlab(x.id))}</a> = DS ${esc(dsRange(x.ds))}`;
 function latinHtml(e) {
+  if (!e.ds.length && e.lx) {
+    const t = latinText(e.id);
+    return `<div class="latin"><div class="lh">Latin · official text</div><div lang="la"><p>${t ? esc(t) : '<i>Loading the Latin…</i>'}</p></div><div class="lstat">The Holy See’s Latin text, from its page on vatican.va; footnote numbers left out; not proofread.</div></div>`;
+  }
   if (!e.ds.length) {
     const nb = dsNeighbors(e);
     return `<div class="latin none">This entry has no number on the Latin page${e.weight === 'note' ? ' (it is an editorial note)' : ''}.${nb.length ? ` Nearest numbered entries: ${nb.map(nbLink).join('; ')}.` : ''}</div>`;
@@ -951,7 +956,7 @@ function yearRange(v) {
 let LAT_HAY = null;
 function latinHay(e) {
   if (!LAT_HAY) LAT_HAY = new Map();
-  if (!LAT_HAY.has(e.id)) LAT_HAY.set(e.id, ' ' + norm(e.ds.map(n => latinText(n) || '').join(' ')) + ' ');
+  if (!LAT_HAY.has(e.id)) LAT_HAY.set(e.id, ' ' + norm(latKeys(e).map(n => latinText(n) || '').join(' ')) + ' ');
   return LAT_HAY.get(e.id);
 }
 /* one test per filter; returns null if the value means nothing, with a message */
@@ -990,7 +995,7 @@ function filterTest(f) {
     case 'latin': {
       const words = nv.split(' ').filter(Boolean);
       const phrase = /\s/.test(v.trim()) ? ' ' + nv : null;
-      return e => { if (!e.ds.length) return false; const h = latinHay(e); return phrase ? h.includes(phrase) : words.every(w => h.includes(' ' + w)); };
+      return e => { if (!latKeys(e).length) return false; const h = latinHay(e); return phrase ? h.includes(phrase) : words.every(w => h.includes(' ' + w)); };
     }
   }
   return null;
@@ -2467,8 +2472,8 @@ function buildPrompt(question, ents, ctx, mode, o = {}) {
   const cap = Math.max(full ? 1500 : 650, Math.min(full ? 9000 : 2600, Math.floor(budget / Math.max(1, ents.length))));
   const texts = ents.map(e => {
     let s = askHeader(e, full) + '\n\n' + askText(e, cap);
-    if (o.latin && e.ds.length) {
-      const lat = e.ds.map(n => latinText(n)).filter(Boolean).join(' ');
+    if (o.latin && latKeys(e).length) {
+      const lat = latKeys(e).map(n => latinText(n)).filter(Boolean).join(' ');
       if (lat) s += `\n\nLatin (DS ${dsRange(e.ds)}): ${lat.length > cap ? lat.slice(0, cap).replace(/\s+\S*$/, '') + ' …' : lat}`;
     }
     return s;

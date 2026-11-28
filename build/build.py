@@ -44,7 +44,7 @@ LLMS = """# Eodem Sensu: Sources of Catholic Dogma
 
 - [entries.json]({url}data/entries.json): every entry: id, text, DS numbers, era, year, weight (kind of document), hand-checked grade with its reason, censure, cross-references.
 - [documents.json]({url}data/documents.json): source inventory, local coverage, provenance, review status and full-text links. An excerpt view is not a complete document.\n- [weights.csv]({url}data/weights.csv): the hand-checked grades and the reason for each.
-- [latin.json]({url}data/latin.json): the Latin text by DS number.
+- [latin.json]({url}data/latin.json): the Latin text by DS number, and the official Latin of the documents held complete after 1958 by article (LG25).
 - [guides.json]({url}data/guides.json): the disputed questions, the guide to documents since 1950, the doctrinal threads, and the principles of hermeneutics.
 - [continuity.json]({url}data/continuity.json): the hermeneutic of ecclesial continuity, a research layer: principles P1-P8 and 24 cases with propositions, contradiction matrices, provisional verdicts and evidence gaps. Not Church teaching.
 - A page for each entry: {url}n/<id>/
@@ -316,7 +316,7 @@ def warnings(d, order):
         if len(ids) > 1 and f'DS {n}' not in KNOWN_NOTES:
             W.append(f'DS {n} is given to more than one entry: {", ".join(sorted(ids))}')
     all_ds = {str(n) for e in E for n in e.get('ds', [])}
-    orphans = [n for n in d['latin'] if n not in all_ds]
+    orphans = [n for n in d['latin'] if n not in all_ds and n not in by_id]
     if orphans:
         W.append(f'{len(orphans)} Latin texts belong to no entry (DS {", ".join(orphans[:10])}{"…" if len(orphans) > 10 else ""})')
     h = curated_index(E, d['weights'], order)
@@ -397,6 +397,9 @@ def resolve(num, by_id, by_base):
         return by_base.get(int(re.match(r'\d+', num).group()))
     except (AttributeError, ValueError):
         return None
+
+
+OFFICIAL_LATIN = 'The Holy See’s Latin text, from its page on vatican.va; footnote numbers left out; not proofread.'
 
 
 def latin_status(checks):
@@ -493,6 +496,7 @@ def compact(d, order):
         if e.get('supplement'): f['sup'] = 1
         if e.get('links'): f['L'] = e['links']
         if e.get('ds'): f['x'] = e['ds']
+        elif e['id'] in d['latin']: f['lx'] = 1  # official Latin keyed by the article (LG25)
         if e.get('dsHow'): f['xh'] = e['dsHow']
         f['y'] = y if exact else -y
         if e['id'] in cited: f['cb'] = cited[e['id']]
@@ -795,6 +799,8 @@ def entry_pages(d, raw, derived, out, url):
             lat = ''.join(f'<p><span class="dsn">{esc(n)}</span>{esc(d["latin"][str(n)]) if str(n) in d["latin"] else "<i>The Latin page gives no text under this number.</i>"}</p>' for n in ds)
             status = latin_status([next((c for c in d['latin_checked'] if str(n) in map(str, c['ds'])), None) for n in ds])
             parts.append(f'<details class="latin"><summary>Latin text · DS {esc(ds_range(ds))}</summary><div lang="la">{lat}</div><p class="lstat">{status}</p></details>\n')
+        elif eid in d['latin']:
+            parts.append(f'<details class="latin"><summary>Latin text · official</summary><div lang="la"><p>{esc(d["latin"][eid])}</p></div><p class="lstat">{OFFICIAL_LATIN}</p></details>\n')
         if hk is not None:
             w = weights[hk]
             rng = f' ({esc(n_label(w["from"]))}–{esc(disp_id(w["to"]))})' if w['to'] != w['from'] else ''
