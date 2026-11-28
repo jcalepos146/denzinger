@@ -890,7 +890,8 @@ function latinHtml(e) {
     return `<div class="latin none">This entry has no number on the Latin page${e.weight === 'note' ? ' (it is an editorial note)' : ''}.${nb.length ? ` Nearest numbered entries: ${nb.map(nbLink).join('; ')}.` : ''}</div>`;
   }
   const h = DS_HOW[e.dsHow], lc = RAW.latinChecked || {}, ok = e.ds.every(n => lc[n]);
-  const status = ok ? `Proofread against ${esc(lc[e.ds[0]].against)} (${esc(lc[e.ds[0]].date)}).` : 'Not yet proofread: as the source page gives it.';
+  const c0 = ok ? lc[e.ds[0]] : null, machine = ok && e.ds.some(n => lc[n].method === 'machine');
+  const status = !ok ? 'Not yet proofread: as the source page gives it.' : machine ? `Agrees word for word with ${esc(c0.against)}, compared by machine (${esc(c0.date)}); not yet proofread by an editor.` : `Proofread against ${esc(c0.against)} (${esc(c0.date)}).`;
   const report = PAGES && SITE.repo ? ` <a href="${esc(issueUrl('Latin: ' + nlab(e.id) + ' (' + dsText(e) + ')', nlab(e.id) + ', ' + dsText(e), pageUrl(e)))}" target="_blank" rel="noopener">Report an error in the Latin ↗</a>` : '';
   return `<div class="latin"><div class="lh">Latin · ${esc(dsText(e))}${h ? ` · ${h[0]}` : ''}</div><div lang="la">${e.ds.map(n => { const t = latinText(n); return `<p><span class="dsn">${esc(n)}</span>${t ? esc(t) : LATIN ? '<i>The Latin page gives no text under this number.</i>' : '<i>Loading the Latin…</i>'}</p>`; }).join('')}</div><div class="lstat">${status}${report}</div></div>`;
 }
@@ -2671,7 +2672,7 @@ function renderEdition() {
       <div><a class="xref" href="${esc(SITE.url)}data/entries.json">entries.json</a> · every entry with its text, DS numbers, year, weight, grade, censure, cross-references and Roman Catechism chapters</div>
       <div><a class="xref" href="${esc(SITE.url)}data/crosswalk.csv">crosswalk.csv</a> · old and DS numbers, with how each pair was matched</div>
       <div><a class="xref" href="${esc(SITE.url)}data/weights.csv">weights.csv</a> · the hand-checked weight ranges and their notes</div>
-      <div><a class="xref" href="${esc(SITE.url)}data/latin.json">latin.json</a> · the Latin text by DS number, not proofread</div>
+      <div><a class="xref" href="${esc(SITE.url)}data/latin.json">latin.json</a> · the Latin text by DS number; passages that agree word for word with the 1911 printed edition say so</div>
       <div><a class="xref" href="${esc(SITE.url)}data/roman-catechism.json">roman-catechism.json</a> and <a class="xref" href="${esc(SITE.url)}data/guides.json">guides.json</a> · the Roman Catechism map and the guides</div>
     </div>
     <p style="font-size:.95rem;color:var(--muted)">The English translation's copyright status is uncertain; the data files carry the same text as the site.</p>` : ''}

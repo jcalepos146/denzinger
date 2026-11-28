@@ -44,6 +44,14 @@ class LintTests(unittest.TestCase):
                 nums = sorted(int(m.group(1)) for m in (re.fullmatch(r'[A-Z]+(\d+)', i) for i in r['entryIds']) if m)
                 self.assertEqual(nums, list(range(1, r['totalSections'] + 1)), r['id'])
 
+    def test_machine_agreement_is_not_called_proofreading(self):
+        machine = {'against': 'Denzinger-Bannwart (1911)', 'date': '2026-11-28', 'method': 'machine'}
+        editor = {'against': 'DH 43', 'date': '2026-11-28'}
+        self.assertIn('compared by machine', B.latin_status([machine]))
+        self.assertNotIn('Proofread', B.latin_status([machine]))
+        self.assertTrue(B.latin_status([editor]).startswith('Proofread'))
+        self.assertIn('Not yet', B.latin_status([machine, None]))
+
 
 if __name__ == '__main__':
     unittest.main()

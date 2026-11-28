@@ -245,6 +245,8 @@ def check(d):
         if not isinstance(c.get('ds'), list) or not c['ds'] or not c.get('against') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', c.get('date', '')):
             P.add(where, 'each check needs "ds" (a list of DS numbers), "against" (the edition compared) and "date" (YYYY-MM-DD)')
             continue
+        if c.get('method', 'proofread') not in ('proofread', 'machine'):
+            P.add(where, '"method" is "proofread" (read by an editor) or "machine" (agreement found by tools/latin_compare.py)')
         for n in c['ds']:
             if str(n) not in d['latin']:
                 P.add(where, f'DS {n} has no Latin text to check')
@@ -397,6 +399,16 @@ def resolve(num, by_id, by_base):
         return None
 
 
+def latin_status(checks):
+    """The line under a Latin text: proofread by an editor, agreeing with a printed edition by machine, or neither."""
+    if not checks or not all(checks):
+        return 'Not yet proofread: as the source page gives it.'
+    c = checks[0]
+    if any(x.get('method') == 'machine' for x in checks):
+        return f'Agrees word for word with {esc(c["against"])}, compared by machine ({esc(c["date"])}); not yet proofread by an editor.'
+    return f'Proofread against {esc(c["against"])} ({esc(c["date"])}).'
+
+
 def denzinger_refs(e):
     """The numbers in an entry's text that point to Denzinger entries ("see n. 1824").
 
@@ -492,7 +504,7 @@ def compact(d, order):
         if er.get('supplement'): o['sup'] = 1
         era_rows.append(o)
     cat = {k: v for k, v in d['catechism'].items()}
-    lc = {str(n): {'against': c['against'], 'date': c['date']} for c in d['latin_checked'] for n in c['ds']}
+    lc = {str(n): {'against': c['against'], 'date': c['date'], 'method': c.get('method', 'proofread')} for c in d['latin_checked'] for n in c['ds']}
     raw = {'eras': era_rows, 'entries': rows, 'books': d['books'], 'censures': d['censures'],
            'curated': d['weights'], 'quality': d['quality'], 'rc': cat, 'latinChecked': lc}
     return raw, {'h': h, 'cites': cites, 'cited': cited, 'rc': rc}
@@ -781,9 +793,7 @@ def entry_pages(d, raw, derived, out, url):
         parts.append('</div>\n')
         if ds:
             lat = ''.join(f'<p><span class="dsn">{esc(n)}</span>{esc(d["latin"][str(n)]) if str(n) in d["latin"] else "<i>The Latin page gives no text under this number.</i>"}</p>' for n in ds)
-            lc = [c for c in d['latin_checked'] if set(map(str, ds)) <= set(map(str, c['ds']))]
-            status = (f'Proofread against {esc(lc[0]["against"])} ({esc(lc[0]["date"])}).' if lc else
-                      'Not yet proofread: as the source page gives it.')
+            status = latin_status([next((c for c in d['latin_checked'] if str(n) in map(str, c['ds'])), None) for n in ds])
             parts.append(f'<details class="latin"><summary>Latin text · DS {esc(ds_range(ds))}</summary><div lang="la">{lat}</div><p class="lstat">{status}</p></details>\n')
         if hk is not None:
             w = weights[hk]
@@ -938,7 +948,7 @@ def open_data(d, raw, derived, out, url, built):
         ('entries.json', 'Every entry with its text, DS numbers, era, year, weight, hand-checked grade, censure, cross-references and Roman Catechism chapters.'),
         ('crosswalk.csv', 'Old number, DS number and how the pair was matched (printed, series = inferred, checked = by hand, none).'),
         ('weights.csv', 'The hand-checked weight ranges with the note on each.'),
-        ('latin.json', 'The Latin text by DS number, as the source page gives it (not proofread).'),
+        ('latin.json', 'The Latin text by DS number, as the source page gives it, with plain mistranscriptions corrected; see latin-checked in the reader data for passages that agree with the 1911 printed edition.'),
         ('roman-catechism.json', 'The chapters of the Roman Catechism with the entries matched to each.'),
         ('guides.json', 'Since 1950, the disputed questions, the doctrinal threads and the principles of hermeneutics.'),
         ('continuity.json', 'The hermeneutic of ecclesial continuity: principles P1-P8 and the 24 research cases with propositions, comparisons, verdicts and evidence gaps. A research layer, not Church teaching.'),
