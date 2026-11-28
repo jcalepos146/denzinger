@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jcalepos146.github.io/denzinger/</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://jcalepos146.github.io/denzinger/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://jcalepos146.github.io/denzinger/editions/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/1/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/2/</loc></url>
@@ -2520,9 +2520,12 @@
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC2/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC7/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC10/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/SC36/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC37/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC38/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC47/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/SC54/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/SC55/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC59/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC72/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SC73/</loc></url>
@@ -2597,7 +2600,9 @@
 <url><loc>https://jcalepos146.github.io/denzinger/n/DV18/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DV19/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DV21/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/DV22/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DV24/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/DV25/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DV26/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AA3/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AA8/</loc></url>
@@ -2605,6 +2610,7 @@
 <url><loc>https://jcalepos146.github.io/denzinger/n/DH2/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DH3/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DH4/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/DH6/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AG3/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AG5/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AG6/</loc></url>
@@ -3265,11 +3271,19 @@
 <url><loc>https://jcalepos146.github.io/denzinger/n/CPU4/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/CPU5/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/CPU10/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/AD20051222/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DCE1/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DCE7/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DCE25/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DCE28/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/DCE31/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI32/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI37/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI40/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI41/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI70/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI102/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/HSI103/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/RQ/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SUMP/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/SS2/</loc></url>
@@ -3308,6 +3322,12 @@
 <url><loc>https://jcalepos146.github.io/denzinger/n/LS117/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/LS120/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/LS155/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/GCI35/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/GCI36/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/GCI37/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/GCI38/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/GCI39/</loc></url>
+<url><loc>https://jcalepos146.github.io/denzinger/n/GCI40/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AL300/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AL301/</loc></url>
 <url><loc>https://jcalepos146.github.io/denzinger/n/AL302/</loc></url>
