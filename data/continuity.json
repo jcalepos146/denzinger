@@ -918,12 +918,14 @@
     },
     {
      "label": "Doctrine of the Faith, commentary on the Professio fidei (1998)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "DCPF11"
+     ],
+     "local": "excerpt",
      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_en.html",
      "verified": true,
-     "edition": "Doctrinal commentary on the concluding formula of the Professio fidei, §11.",
-     "checked": "The commentary gives examples of truths connected to revelation by historical necessity. Its examples include canonisations and the legitimacy of an ecumenical council."
+     "edition": "Vatican English edition (1998), §11. AAS 90 (1998) 544–551 not compared.",
+     "checked": "Section 11 gives its examples \"without any intention of completeness\". Among truths connected to revelation by historical necessity, to be held definitively though they cannot be declared divinely revealed, it lists the legitimacy of a papal election or of an ecumenical council, canonizations (as dogmatic facts) and Leo XIII’s declaration in Apostolicae curae on the invalidity of Anglican ordinations."
     },
     {
      "label": "Cornelius Jansenius, Augustinus on the scope of Christ’s death (1640)",
@@ -972,14 +974,14 @@
     },
     {
      "id": "a2-cdf",
-     "ref": null,
+     "ref": "DCPF11",
      "year": 1998,
      "formal_object": "authentic",
      "assent": "religious_submission",
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "The commentary gives examples of truths to be held definitively because of their historical connection to revelation. It refers to dogmatic facts and includes canonisations among the examples.",
-     "ext": "Doctrine of the Faith, commentary on the Professio fidei, no. 11 (1998)"
+     "quote": "the canonizations of saints (dogmatic facts)"
     }
    ],
    "matrix": [
@@ -1072,9 +1074,13 @@
     {
      "date": "2026-11-18",
      "change": "Read Augustinus III.21, cols. 381–382, in the 1640 Louvain edition. Added a comparison of the fifth censure with Jansenius’s discussion of sufficiency and the meaning of all."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the commentary’s list of examples (§11) to the collection and quoted the reference to dogmatic facts from it."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "evidence_reviews": [
     {
@@ -1096,7 +1102,8 @@
    "refs": [
     "1098",
     "1099",
-    "1350"
+    "1350",
+    "DCPF11"
    ]
   },
   {
@@ -1198,8 +1205,11 @@
     },
     {
      "label": "Vatican II, Dei Verbum §§22, 25",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "DV22",
+      "DV25"
+     ],
+     "local": "excerpt",
      "verified": true,
      "edition": "Vatican English edition, 18 November 1965.",
      "checked": "Section 22 calls for easy access to Scripture for all the faithful. Section 25 urges them to read frequently and asks bishops to provide suitable instruction and editions.",
@@ -1305,14 +1315,15 @@
     },
     {
      "id": "a3-dv",
-     "ref": null,
+     "ref": "DV22",
      "year": 1965,
      "formal_object": "pastoral",
      "assent": "prudential_deference",
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "The council calls for easy access to Scripture for all the Christian faithful, urges them to read frequently, and directs bishops to teach them how to use it well.",
-     "ext": "Vatican II, Dei Verbum §§22, 25"
+     "quote": "Easy access to Sacred Scripture should be provided for all the Christian faithful",
+     "note": "DV 25 urges all the faithful to frequent reading and gives bishops the duty of suitable instruction."
     }
    ],
    "matrix": [
@@ -1437,9 +1448,13 @@
     {
      "date": "2026-11-18",
      "change": "Checked the Latin of Unigenitus §4, Augustine’s text, the published account of the Roman preparation, and Lumen Gentium §16 and Dei Verbum §25. Added separate comparisons for propositions 13, 29, 79 and 80. Read the French glosses on Luke 5:13 and Acts 8:28–31 and Quesnel’s 1712 defense."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added Dei Verbum 22 and 25 to the collection; a3-dv now quotes DV 22."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "evidence_reviews": [
     {
@@ -1485,6 +1500,8 @@
     "1451",
     "LG16",
     "1567",
+    "DV22",
+    "DV25",
     "814"
    ]
   },
@@ -1551,8 +1568,11 @@
     },
     {
      "label": "Vatican II, Sacrosanctum Concilium §§36, 54 (1963)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "SC36",
+      "SC54"
+     ],
+     "local": "excerpt",
      "verified": true,
      "edition": "Vatican English edition, 4 December 1963.",
      "checked": "Section 36 preserves Latin in the Latin rites subject to particular law and regulates the extension of the vernacular. Section 54 applies the regulation to Mass and provides for the faithful to say or sing their parts in Latin.",
@@ -1560,8 +1580,11 @@
     },
     {
      "label": "Vatican II, Dei Verbum §§22, 25 (1965)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "DV22",
+      "DV25"
+     ],
+     "local": "excerpt",
      "verified": true,
      "edition": "Vatican English edition, 18 November 1965.",
      "checked": "The constitution asks for easy access to Scripture, urges frequent reading and assigns bishops a role in instruction and suitable translations.",
@@ -1602,14 +1625,15 @@
     },
     {
      "id": "a4-sc",
-     "ref": null,
+     "ref": "SC36",
      "year": 1963,
      "formal_object": "juridical",
      "assent": "obedience",
      "binding_status": "in_force",
      "evidence": "D",
      "says": "Vatican II retains Latin in the Latin rites and provides for wider use of the vernacular under competent authority.",
-     "ext": "Sacrosanctum Concilium §§36, 54"
+     "quote": "the use of the Latin language is to be preserved in the Latin rites",
+     "note": "SC 54 applies the norm to Mass and asks that the faithful be able to say or sing their parts of the Ordinary in Latin."
     },
     {
      "id": "a4-syn67",
@@ -1634,14 +1658,14 @@
     },
     {
      "id": "a4-dv",
-     "ref": null,
+     "ref": "DV25",
      "year": 1965,
      "formal_object": "pastoral",
      "assent": "prudential_deference",
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "Vatican II urges frequent Scripture reading by all the faithful and provides for ecclesial instruction and access.",
-     "ext": "Dei Verbum §§22, 25"
+     "quote": "to learn by frequent reading of the divine Scriptures"
     }
    ],
    "matrix": [
@@ -1759,9 +1783,13 @@
     {
      "date": "2026-11-18",
      "change": "Checked the acts of Pistoia, the Roman Latin of propositions 31–35 and 66–67, and Trent and Vatican II. Distinguished the local bilingual proposal and the note on the obligation to read Scripture."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added Sacrosanctum Concilium 36 and 54 and Dei Verbum 22 and 25 to the collection; a4-sc and a4-dv now quote them."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "evidence_reviews": [
     {
@@ -1789,7 +1817,11 @@
     "1566",
     "1567",
     "946",
-    "956"
+    "956",
+    "SC36",
+    "SC54",
+    "DV22",
+    "DV25"
    ]
   },
   {
@@ -1925,10 +1957,13 @@
      "verified": false
     },
     {
-     "label": "Aquinas, Summa theologiae I-II q. 74 a. 3 (sin in sensuality; first motions)",
+     "label": "Aquinas, Summa theologiae I-II q. 74 aa. 3–4 (sin in sensuality; first motions)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": false,
+     "edition": "Latin as printed on isidore.co beside the English Dominican translation (Benziger, 1947); the page does not name its Latin edition. Not yet compared with the Leonine edition, vol. 7.",
+     "url": "https://isidore.co/aquinas/summa/FS/FS074.html",
+     "checked": "Article 3 says sin can be in sensuality because its act can be voluntary; ad 2, it suffices for voluntary sin that each inordinate motion could be avoided; ad 3, a motion that forestalls reason is a venial sin. Article 4 says mortal sin cannot be in sensuality, only in reason."
     }
    ],
    "propositions": [
@@ -2156,7 +2191,7 @@
      "evidence": "T",
      "says": "There can be sin in sensuality, but only venial, because its motions are not fully deliberate; the first motions are sins only insofar as reason could have checked them.",
      "note": "The common scholastic account: a semi-deliberate motion is at most a venial sin, in anyone, by reason of its partial voluntariness, not of the person's state.",
-     "ext": "Aquinas, Summa theologiae I-II q. 74 a. 3"
+     "ext": "Aquinas, Summa theologiae I-II q. 74 aa. 3–4"
     },
     {
      "id": "a5-35",
@@ -2517,9 +2552,13 @@
     {
      "date": "2026-11-19",
      "change": "Added a tested objection: Baius 74 read of second-first motions in the baptized in mortal sin. Added De civitate Dei I.25, Aquinas I-II q. 74 a. 3, Baius 27 and 35, and Trent's canon 7 on justification; four comparisons. Verdict and confidence unchanged."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read Aquinas, I-II q. 74 aa. 3–4 in the Latin online; the proposition a5-aq agrees with it. The Leonine edition is still to be checked."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "evidence_reviews": [
     {
@@ -3340,10 +3379,14 @@
     },
     {
      "label": "Benedict XVI, Address to the Roman Curia (22 December 2005)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "AD20051222"
+     ],
+     "local": "excerpt",
      "url": "https://www.vatican.va/content/benedict-xvi/en/speeches/2005/december/documents/hf_ben_xvi_spe_20051222_roman-curia.html",
-     "verified": true
+     "verified": true,
+     "edition": "Vatican English edition, 22 December 2005.",
+     "checked": "The address contrasts a hermeneutic of discontinuity with a hermeneutic of reform, denies that a council is a constituent assembly, and names religious freedom as a case where decisions on contingent matters changed while principles continued."
     }
    ],
    "propositions": [
@@ -3399,7 +3442,7 @@
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "The Council leaves untouched the traditional doctrine on the moral duty of men and societies toward the true religion.",
-     "note": "The sentence is in DH 1; check that the site's excerpt includes it."
+     "quote": "it leaves untouched traditional Catholic doctrine on the moral duty of men and societies toward the true religion and toward the one Church of Christ"
     }
    ],
    "matrix": [
@@ -3456,13 +3499,7 @@
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "The full sentence of DH 1 on the traditional doctrine",
-     "source": "Dignitatis Humanae 1 (vatican.va)",
-     "settles": "That b1-dh1 is quoted from the site's excerpt."
-    }
-   ],
+   "gaps": [],
    "next_source": "The Latin of Quanta cura 3, to compare \"ius proprium\" with Dignitatis Humanae 2.",
    "benedict": "Benedict XVI's own example: he names religious liberty as a case where contingent decisions changed while the principle continued. This case follows his judgment and is not an inference.",
    "audio": {
@@ -3488,9 +3525,13 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Checked that the site’s excerpt of DH 1 includes the sentence on traditional doctrine and quoted it. Added the relevant passages of Benedict XVI’s address of 22 December 2005 to the collection."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "1613",
@@ -3503,7 +3544,8 @@
     "DH1",
     "DH2",
     "DH3",
-    "DH4"
+    "DH4",
+    "AD20051222"
    ]
   },
   {
@@ -3768,8 +3810,12 @@
     },
     {
      "label": "Congregation for the Doctrine of the Faith, Dominus Iesus §§20–22 (2000)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "DI20",
+      "DI21",
+      "DI22"
+     ],
+     "local": "excerpt",
      "verified": true,
      "edition": "Vatican English edition, 6 August 2000.",
      "checked": "The declaration affirms that grace can reach those who are not formal and visible members through a relationship to the Church. It describes the way grace reaches individual persons as known to God.",
@@ -3872,14 +3918,14 @@
     },
     {
      "id": "b3-di",
-     "ref": null,
+     "ref": "DI20",
      "year": 2000,
      "formal_object": "authentic",
      "assent": "religious_submission",
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "Saving grace for those outside formal visible membership has a relationship to the Church and comes from Christ in the Spirit.",
-     "ext": "Dominus Iesus §20"
+     "quote": "For those who are not formally and visibly members of the Church"
     }
    ],
    "matrix": [
@@ -4015,9 +4061,13 @@
     {
      "date": "2026-11-18",
      "change": "Read the Latin of Cantate Domino and the published 1949 Holy Office letter. Added the letter’s conditions, the citation in Lumen Gentium and the later explanation in Dominus Iesus."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Linked Dominus Iesus 20–22, already in the collection, and quoted DI 20 for b3-di."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "evidence_reviews": [
     {
@@ -4044,7 +4094,10 @@
     "2286",
     "LG14",
     "LG15",
-    "LG16"
+    "LG16",
+    "DI20",
+    "DI21",
+    "DI22"
    ]
   },
   {
@@ -4095,9 +4148,19 @@
     },
     {
      "label": "Commission for Religious Relations with the Jews, \"The Gifts and the Calling of God are Irrevocable\" (2015)",
-     "refs": [],
-     "local": "none",
-     "verified": false
+     "refs": [
+      "GCI35",
+      "GCI36",
+      "GCI37",
+      "GCI38",
+      "GCI39",
+      "GCI40"
+     ],
+     "local": "excerpt",
+     "verified": true,
+     "url": "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/commissione-per-i-rapporti-religiosi-con-l-ebraismo-crre/documenti-della-commissione/en.html",
+     "edition": "Holy See English text, 10 December 2015 (Dicastery for Promoting Christian Unity).",
+     "checked": "The preface says the text is not a magisterial document or doctrinal teaching. Section 35 denies two paths to salvation; section 36 calls the participation of Jews in salvation without explicit confession of Christ an unfathomable mystery; section 40 rejects institutional mission work directed towards Jews while calling Christians to bear witness to them."
     }
    ],
    "propositions": [
@@ -4132,6 +4195,29 @@
      "evidence": "D",
      "quote": "their covenant with God has never been revoked",
      "says": "The Jewish people's covenant with God has never been revoked."
+    },
+    {
+     "id": "b4-gci35",
+     "ref": "GCI35",
+     "year": 2015,
+     "formal_object": "opinion",
+     "assent": "none",
+     "binding_status": "not_juridical",
+     "evidence": "D",
+     "quote": "there cannot be different paths or approaches to God’s salvation",
+     "says": "Because God has never revoked his covenant with Israel, there cannot be different paths to salvation; a Jewish path without Christ would endanger the foundations of Christian faith.",
+     "note": "The preface states that the document is a reflection of the Commission, not a magisterial document or doctrinal teaching."
+    },
+    {
+     "id": "b4-gci40",
+     "ref": "GCI40",
+     "year": 2015,
+     "formal_object": "pastoral",
+     "assent": "none",
+     "binding_status": "not_juridical",
+     "evidence": "D",
+     "quote": "neither conducts nor supports any specific institutional mission work directed towards Jews",
+     "says": "The Church neither conducts nor supports specific institutional mission work directed towards Jews; Christians are still called to bear witness to Christ to Jews, humbly and sensitively."
     }
    ],
    "matrix": [
@@ -4154,6 +4240,16 @@
      "same_subject": false,
      "same_sense": false,
      "same_time": false
+    },
+    {
+     "a": "b4-cd",
+     "b": "b4-gci35",
+     "level": "doctrinal",
+     "result": "no_conflict",
+     "why": "Florence denies that the Mosaic ceremonies, kept as necessary for salvation, save after the Gospel. The 2015 document denies a Jewish path to salvation without Christ. Both exclude a saving way apart from Christ. Its further statement that Jews share in salvation in a way that remains a mystery (§36) does not say they are saved through the ceremonies.",
+     "same_subject": true,
+     "same_sense": true,
+     "same_time": false
     }
    ],
    "edges": [
@@ -4166,6 +4262,16 @@
      "b4-cd",
      "b4-eg",
      "potential_contradiction"
+    ],
+    [
+     "b4-eg",
+     "b4-gci35",
+     "specifies"
+    ],
+    [
+     "b4-gci35",
+     "b4-gci40",
+     "qualifies"
     ]
    ],
    "qualifications": "Florence: \"as necessary for salvation\"; \"after the promulgation of the Gospel\". Evangelii Gaudium: grounded in Romans 11:29.",
@@ -4174,18 +4280,12 @@
    "development": "What survives: salvation through Christ alone; the ceremonial law fulfilled in him. What is clearer: God's fidelity to his election of Israel.",
    "hypothesis": "Florence concerns the Mosaic ceremonies as a means of salvation; the later texts concern God's irrevocable election. No text teaches a separate salvific way without Christ. (T)",
    "objection": "\"Never revoked\" in its natural sense denies the supersession Florence states (\"ceased\"), and the 2015 document's refusal of an institutional mission suggests in practice a separate way.",
-   "rebuttal": "The covenant language of Evangelii Gaudium rests on Romans 11:29, which Paul wrote while holding that the ceremonies do not justify. The concern about a separate way is about a commission document and practice, not about the conciliar or papal texts; it remains a live dispute.",
+   "rebuttal": "The covenant language of Evangelii Gaudium rests on Romans 11:29, which Paul wrote while holding that the ceremonies do not justify. The concern about a separate way is about a commission document and practice, not about the conciliar or papal texts; it remains a live dispute. The 2015 document itself denies a separate way (§35) and keeps the call to witness while declining an institutional mission (§40).",
    "verdict": "plausible_concord",
    "confidence": "low",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "The 2015 document, nos. 35–40",
-     "source": "vatican.va, Commission for Religious Relations with the Jews",
-     "settles": "Whether it asserts or denies a separate way."
-    }
-   ],
-   "next_source": "The 2015 Commission document.",
+   "gaps": [],
+   "next_source": "Cantate Domino in the Vatican Latin edition, for the clause on the ceremonies of the Law.",
    "audio": {
     "taught": "Florence taught that the ceremonies of the Law of Moses ended with Christ and cannot be kept as necessary for salvation. The Second Vatican Council and Pope Francis taught that God's covenant with the Jewish people has never been revoked, and rejected antisemitism.",
     "authority": "A decree of an ecumenical council; a conciliar declaration; a papal exhortation.",
@@ -4204,15 +4304,32 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read §§35–40 of the 2015 document on the Holy See’s site and added them to the collection. Section 35 denies a separate way; section 40 declines an institutional mission while keeping witness. Verdict and confidence unchanged: the meaning of \"never revoked\" remains the open question."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
+   "evidence_reviews": [
+    {
+     "question": "Does the 2015 document assert a separate way of salvation for Jews?",
+     "finding": "No. Section 35 says there cannot be different paths to salvation and that a Jewish path without Christ would endanger the foundations of Christian faith. Section 40 declines institutional mission work but keeps witness.",
+     "test": "The second limb of the objection rested on the document’s practice. Test the first limb, the sense of \"never revoked\", against Romans 11:29 and Florence’s \"ceased\"."
+    }
+   ],
    "refs": [
     "712",
     "NA4",
     "LG16",
-    "EG247"
+    "EG247",
+    "GCI35",
+    "GCI36",
+    "GCI37",
+    "GCI38",
+    "GCI39",
+    "GCI40"
    ]
   },
   {
@@ -4248,7 +4365,10 @@
      "label": "Pius XI, Mortalium animos (1928)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": true,
+     "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html",
+     "edition": "Vatican English edition, 6 January 1928. AAS 20 (1928) 5–16 not compared.",
+     "checked": "Section 2 rejects meetings founded on the opinion that all religions are more or less good. Section 7 sets out the view that the unity of faith and government has never existed and that the Church is a federation of communities. Section 8 says the Apostolic See cannot take part in such assemblies and Catholics may not support them. Section 10 says union can be promoted only by return to the one true Church."
     },
     {
      "label": "Vatican II, Unitatis Redintegratio (1964)",
@@ -4261,9 +4381,14 @@
     },
     {
      "label": "John Paul II, Ut Unum Sint (1995)",
-     "refs": [],
-     "local": "none",
-     "verified": false
+     "refs": [
+      "UUS18",
+      "UUS36"
+     ],
+     "local": "excerpt",
+     "verified": true,
+     "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html",
+     "edition": "Vatican English edition, 25 May 1995."
     }
    ],
    "propositions": [
@@ -4285,8 +4410,8 @@
      "assent": "religious_submission",
      "binding_status": "not_juridical",
      "evidence": "D",
-     "says": "Such efforts presume that all religions or denominations are more or less good and that the Church of Christ is yet to be made; unity is return to the one true Church.",
-     "ext": "Pius XI, Mortalium animos 2, 10"
+     "says": "Meetings and unions founded on the opinion that all religions are more or less good, or that the one Church of Christ does not yet exist and is to be made from a federation of communities, cannot be approved or supported; union is to be promoted by return to the one true Church.",
+     "ext": "Pius XI, Mortalium animos 2, 7–8, 10"
     },
     {
      "id": "b5-ur",
@@ -4298,6 +4423,17 @@
      "evidence": "D",
      "quote": "in Catholic doctrine there exists a \"hierarchy\" of truths",
      "says": "Catholic theologians in dialogue stand fast by the Church's teaching; there is a hierarchy of truths; false irenicism is foreign to ecumenism."
+    },
+    {
+     "id": "b5-uus",
+     "ref": "UUS18",
+     "year": 1995,
+     "formal_object": "authentic",
+     "assent": "religious_submission",
+     "binding_status": "not_juridical",
+     "evidence": "D",
+     "quote": "In matters of faith, compromise is in contradiction with God who is Truth",
+     "says": "Unity can be attained only by the adherence of all to the whole content of revealed faith; compromise in matters of faith contradicts God who is Truth."
     }
    ],
    "matrix": [
@@ -4320,6 +4456,16 @@
      "same_subject": true,
      "same_sense": true,
      "same_time": false
+    },
+    {
+     "a": "b5-ma",
+     "b": "b5-uus",
+     "level": "doctrinal",
+     "result": "no_conflict",
+     "why": "Both exclude a unity reached by a common minimum of doctrine. Mortalium animos draws from it a prohibition of taking part in such meetings; Ut Unum Sint takes part in dialogue on the condition that the whole truth be accepted (UUS 36).",
+     "same_subject": true,
+     "same_sense": true,
+     "same_time": false
     }
    ],
    "edges": [
@@ -4337,6 +4483,11 @@
      "b5-ma",
      "b5-ur",
      "reaffirms"
+    ],
+    [
+     "b5-ma",
+     "b5-uus",
+     "reaffirms"
     ]
    ],
    "qualifications": "The 1927 decree concerns meetings \"which aim to associate together under a single agreement all who in any way lay claim to the name of Christian\".",
@@ -4349,14 +4500,8 @@
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "Mortalium animos, full text",
-     "source": "AAS 20 (1928) 5–16; vatican.va",
-     "settles": "Its exact premises."
-    }
-   ],
-   "next_source": "Mortalium animos on vatican.va.",
+   "gaps": [],
+   "next_source": "The Holy Office decree of 8 July 1927 in AAS 19, to verify n. 2199.",
    "audio": {
     "taught": "In 1927 and 1928 Rome forbade Catholics to join meetings that tried to build Christian unity by setting aside doctrinal differences. In 1964 the Second Vatican Council encouraged Catholics to take part in ecumenism, while holding to the whole of Catholic teaching.",
     "authority": "A decree of the Holy Office and an encyclical; a conciliar decree.",
@@ -4377,14 +4522,20 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read Mortalium animos in full on vatican.va and stated its premises from §§2, 7–8 and 10. Linked Ut Unum Sint 18 and 36, already in the collection, and compared them with it."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "2199",
     "UR3",
-    "UR11"
+    "UR11",
+    "UUS18",
+    "UUS36"
    ]
   },
   {
@@ -4426,7 +4577,10 @@
       "LGNP"
      ],
      "local": "excerpt",
-     "verified": true
+     "verified": true,
+     "edition": "Latin of the Nota explicativa praevia in the Holy See’s Latin text of Lumen Gentium (vatican.va). The pagination of AAS 57 (1965) 72–75 is not checked.",
+     "checked": "No. 4 reads: \"Summus Pontifex, utpote Pastor Supremus Ecclesiae, suam potestatem omni tempore ad placitum exercere potest, sicut ab ipso suo munere requiritur.\" No. 3 says the distinction is between the Roman Pontiff taken separately and the Roman Pontiff together with the bishops.",
+     "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_lt.html"
     }
    ],
    "propositions": [
@@ -4468,7 +4622,8 @@
      "assent": "religious_submission",
      "binding_status": "not_juridical",
      "evidence": "D",
-     "says": "\"College\" is not a group of equals; the pope can always exercise his power at will; the college does not act without its head."
+     "says": "\"College\" is not a group of equals; the pope can always exercise his power at will; the college does not act without its head.",
+     "quote": "the Supreme Pontiff can always exercise his power at will, as his very office demands"
     }
    ],
    "matrix": [
@@ -4510,14 +4665,8 @@
    "verdict": "plausible_concord",
    "confidence": "high",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "The Latin of the Preliminary Note, n. 3–4",
-     "source": "AAS 57 (1965) 72–75",
-     "settles": "The exact wording on the pope acting \"ad placitum\"."
-    }
-   ],
-   "next_source": "The Note in AAS 57.",
+   "gaps": [],
+   "next_source": "The relatio of the Doctrinal Commission on chapter III of Lumen Gentium, for how the Note was received by the Council.",
    "audio": {
     "taught": "Vatican I defined that the pope has full and supreme authority over the whole Church. Vatican II taught that the bishops as a body, together with the pope and never without him, also have supreme authority.",
     "authority": "A conciliar definition, and a dogmatic constitution with an explanatory note added by papal order.",
@@ -4531,14 +4680,18 @@
    ],
    "regression": [],
    "provisional": true,
-   "source_verified": false,
+   "source_verified": true,
    "log": [
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read the Latin of the Preliminary Note, nos. 3–4. \"Ad placitum\" stands in no. 4; the site’s English \"at will\" renders it. Both primary texts are now checked."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "1826",
@@ -4592,10 +4745,11 @@
      "verified": false
     },
     {
-     "label": "Vatican II, Dignitatis Humanae 1–4",
+     "label": "Vatican II, Dignitatis Humanae 1–4 and 6",
      "refs": [
       "DH1",
-      "DH2"
+      "DH2",
+      "DH6"
      ],
      "local": "excerpt",
      "verified": true
@@ -4631,6 +4785,17 @@
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "The Council leaves untouched the traditional doctrine on the moral duty of men and societies toward the true religion and the one Church of Christ."
+    },
+    {
+     "id": "b7-dh6",
+     "ref": "DH6",
+     "year": 1965,
+     "formal_object": "authentic",
+     "assent": "religious_submission",
+     "binding_status": "not_juridical",
+     "evidence": "D",
+     "quote": "special civil recognition is given to one religious community in the constitutional order of society",
+     "says": "Where, in view of peculiar circumstances, one religious community is given special civil recognition in the constitutional order, the right of all citizens and communities to religious freedom must also be recognized and made effective."
     }
    ],
    "matrix": [
@@ -4653,6 +4818,16 @@
      "same_subject": true,
      "same_sense": "disputed",
      "same_time": false
+    },
+    {
+     "a": "b7-id",
+     "b": "b7-dh6",
+     "level": "juridical",
+     "result": "no_conflict",
+     "why": "Leo XIII answers whether a Catholic State may tolerate other worships; Dignitatis Humanae 6 whether a State that gives one community special recognition must also secure immunity from coercion for all. The Council allows establishment and so does not require a religiously neutral State.",
+     "same_subject": true,
+     "same_sense": false,
+     "same_time": false
     }
    ],
    "edges": [
@@ -4665,6 +4840,11 @@
      "b7-id",
      "b7-dh",
      "contrasts_prudentially"
+    ],
+    [
+     "b7-dh",
+     "b7-dh6",
+     "specifies"
     ]
    ],
    "qualifications": "Immortale Dei: toleration \"to obtain some great blessing or to prevent an evil\". Dignitatis Humanae 6: special civil recognition of one community is permitted, provided religious freedom is respected.",
@@ -4677,14 +4857,8 @@
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "Dignitatis Humanae 6 on special civil recognition",
-     "source": "vatican.va",
-     "settles": "The Council's own allowance for establishment."
-    }
-   ],
-   "next_source": "Dignitatis Humanae 6.",
+   "gaps": [],
+   "next_source": "Immortale Dei and Libertas in the Latin of the Acta Leonis XIII.",
    "audio": {
     "taught": "Leo XIII and Pius XI taught that societies, not only individuals, owe honour to God and to Christ the King, while rulers may tolerate other religions. The Second Vatican Council taught a civil right to religious freedom and said it leaves that duty untouched.",
     "authority": "Encyclicals, and a conciliar declaration.",
@@ -4703,9 +4877,13 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added Dignitatis Humanae 6 to the collection. It allows special civil recognition of one religious community, provided the religious freedom of all is secured."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "1866",
@@ -4717,7 +4895,8 @@
     "2196",
     "2197",
     "DH1",
-    "DH2"
+    "DH2",
+    "DH6"
    ]
   },
   {
@@ -4767,11 +4946,18 @@
      "verified": true
     },
     {
-     "label": "Doctrine of the Faith, letter to the bishops on the revision (2 August 2018)",
-     "refs": [],
-     "local": "none",
-     "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/08/02/180802a.html",
-     "verified": false
+     "label": "Doctrine of the Faith, letter to the bishops on the revision (1 August 2018, published 2 August)",
+     "refs": [
+      "LDP2",
+      "LDP3",
+      "LDP7",
+      "LDP8"
+     ],
+     "local": "excerpt",
+     "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20180801_lettera-vescovi-penadimorte_en.html",
+     "verified": true,
+     "edition": "Vatican English edition.",
+     "checked": "No. 7 grounds inadmissibility in a dignity not lost by crime, together with a new understanding of penal sanctions and more efficient detention. No. 8 calls the revision an authentic development not in contradiction with prior teaching, which it explains by the duty to protect the common good when penal sanctions were understood differently."
     }
    ],
    "propositions": [
@@ -4819,6 +5005,28 @@
      "evidence": "D",
      "quote": "the death penalty is inadmissible because it is an attack on the inviolability and dignity of the person",
      "says": "The death penalty is inadmissible because it is an attack on the inviolability and dignity of the person."
+    },
+    {
+     "id": "c1-ldp7",
+     "ref": "LDP7",
+     "year": 2018,
+     "formal_object": "authentic",
+     "assent": "religious_submission",
+     "binding_status": "not_juridical",
+     "evidence": "D",
+     "quote": "situates itself in continuity with the preceding Magisterium while bringing forth a coherent development of Catholic doctrine",
+     "says": "The revision is in continuity with the preceding Magisterium and a coherent development; execution is inadmissible because it attacks a dignity not lost by crime, judged with the new understanding of penal sanctions and more efficient detention."
+    },
+    {
+     "id": "c1-ldp8",
+     "ref": "LDP8",
+     "year": 2018,
+     "formal_object": "authentic",
+     "assent": "religious_submission",
+     "binding_status": "not_juridical",
+     "evidence": "D",
+     "quote": "expresses an authentic development of doctrine that is not in contradiction with the prior teachings of the Magisterium",
+     "says": "The revision is an authentic development not in contradiction with prior teaching, which is explained by the public authority’s duty to protect the common good when penal sanctions were understood differently and it was harder to prevent a criminal from repeating his crime."
     }
    ],
    "matrix": [
@@ -4838,6 +5046,16 @@
      "level": "doctrinal",
      "result": "potential_contradiction",
      "why": "If \"attack on the inviolability and dignity of the person\" means that any execution is evil in its object, it denies what Innocent III required the Waldensians to profess. If \"inadmissible\" means \"not to be admitted under present conditions\", there is no conflict. The word inadmissibilis is not a term of the moral tradition and does not decide.",
+     "same_subject": true,
+     "same_sense": "disputed",
+     "same_time": false
+    },
+    {
+     "a": "c1-i3",
+     "b": "c1-ldp8",
+     "level": "doctrinal",
+     "result": "undetermined",
+     "why": "The Congregation denies a contradiction and explains the earlier teaching by its circumstances, which reads clauses like Innocent III’s as tied to conditions. It also gives dignity as the ground (LDP 7) and does not say whether the penalty is wrong in its object. The letter supports the hypothesis without deciding the question left open above.",
      "same_subject": true,
      "same_sense": "disputed",
      "same_time": false
@@ -4863,6 +5081,16 @@
      "c1-i3",
      "c1-ccc-b",
      "potential_contradiction"
+    ],
+    [
+     "c1-ccc-b",
+     "c1-ldp7",
+     "specifies"
+    ],
+    [
+     "c1-ldp8",
+     "c1-i3",
+     "qualifies"
     ]
    ],
    "qualifications": "1210: \"not in hatred but in judgment, not incautiously but advisedly\". 1995: \"absolute necessity\". 2018: \"Today, however ... Consequently\".",
@@ -4877,17 +5105,12 @@
    "stage": 9,
    "gaps": [
     {
-     "what": "The 2018 letter of the Doctrine of the Faith",
-     "source": "press.vatican.va, 2 August 2018",
-     "settles": "Whether the Congregation frames the change as application or as a new moral norm."
-    },
-    {
      "what": "The grade of the 1210 clause",
      "source": "The Waldensian profession in its setting; DH 795",
      "settles": "Whether it is definitive."
     }
    ],
-   "next_source": "The 2018 letter of the Doctrine of the Faith, nos. 7–8.",
+   "next_source": "The Waldensian profession of 1208–1210 in its setting, for the grade of the clause.",
    "audio": {
     "taught": "In 1210 Innocent III required converts to accept that the State may impose the death penalty without sin, if it judges justly. In 1995 John Paul II taught it should be used only in cases of absolute necessity. In 2018 the Catechism was changed to say that the death penalty is inadmissible because it attacks the dignity of the person.",
     "authority": "A papal profession of faith; an encyclical; a revision of the Catechism by papal rescript. None is a solemn definition.",
@@ -4908,15 +5131,30 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read the Congregation’s letter of 1 August 2018 on vatican.va, nos. 1–10; nos. 7–8 frame the revision as a development in continuity and explain the earlier teaching by its circumstances. Verdict unchanged: the letter does not decide whether the penalty is wrong in its object."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
+   "evidence_reviews": [
+    {
+     "question": "Does the Congregation frame the revision as an application or as a new moral norm?",
+     "finding": "Neither term is used. The letter calls it an authentic development not in contradiction with prior teaching (no. 8) and explains the earlier acceptance by changed penal understanding and conditions; it grounds inadmissibility in dignity together with those conditions (no. 7).",
+     "test": "The objection reads \"attack on dignity\" as naming an intrinsic evil. Test whether the letter’s explanation of the earlier teaching by circumstances is compatible with that reading; the letter does not settle it."
+    }
+   ],
    "refs": [
     "425",
     "EV56",
     "EV57",
-    "CCC2267"
+    "CCC2267",
+    "LDP2",
+    "LDP3",
+    "LDP7",
+    "LDP8"
    ]
   },
   {
@@ -5126,7 +5364,10 @@
      "label": "Nicholas V, Dum diversas (18 June 1452) and Romanus Pontifex (1455)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": false,
+     "edition": "Davenport, European Treaties I (1917): Romanus Pontifex in full, pp. 13–20 (Latin), with the operative clause of Dum diversas in the note on p. 17, quoted from Jordão, Bullarium patronatus Portugalliae, p. 22.",
+     "checked": "The clause of Dum diversas grants the King of Portugal faculty to invade, conquer and subjugate \"Sarracenos, et paganos, aliosque infideles, et Christi inimicos quoscunque, et ubicunque constitutos\", to reduce their persons to perpetual servitude and to take their lands and goods. Its stated motive is resistance to those who rise against the Catholic faith and seek to extinguish the Christian religion. Romanus Pontifex recites and confirms the grant. Dum diversas itself is read here only in this excerpt.",
+     "url": "https://archive.org/details/europeantreaties01daveuoft/page/17/mode/1up"
     },
     {
      "label": "Paul III, Sublimis Deus (2 June 1537)",
@@ -5165,9 +5406,9 @@
      "formal_object": "juridical",
      "assent": "obedience",
      "binding_status": "abrogated",
-     "evidence": "U",
-     "says": "Grant to the King of Portugal to invade, subdue and reduce to perpetual servitude Saracens and pagans.",
-     "note": "Text not on the site; wording to be verified.",
+     "evidence": "D",
+     "says": "Grant to the King of Portugal to invade, conquer and subjugate Saracens, pagans and other infidels and enemies of Christ wherever they are, to reduce their persons to perpetual servitude and to take their lands and goods; the motive stated is resistance to those who attack the faith. Confirmed in Romanus Pontifex (1455).",
+     "note": "Wording checked in the operative clause printed by Davenport (1917), p. 17, from Jordão’s Bullarium; the rest of Dum diversas is still to be read.",
      "ext": "Nicholas V, Dum diversas"
     },
     {
@@ -5211,7 +5452,7 @@
      "b": "c3-vs",
      "level": "doctrinal",
      "result": "undetermined",
-     "why": "If Dum diversas authorises an act intrinsically evil, a papal act commanded or permitted evil; if the servitude it grants is penal servitude after a just war, a different object is at issue. Neither can be decided until the bull is read in full.",
+     "why": "If Dum diversas authorises an act intrinsically evil, a papal act permitted evil; if the servitude it grants is penal servitude after a just war, a different object is at issue. The operative clause names a motive of war against those who attack the faith, but extends the grant to all infidels and enemies of Christ \"wherever they are\". Whether the rest of the bull limits it cannot be decided until the bull is read in full.",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
@@ -5256,9 +5497,9 @@
    "stage": 2,
    "gaps": [
     {
-     "what": "Dum diversas and Romanus Pontifex in full",
-     "source": "Bullarium patronatus Portugalliae; Davenport, European Treaties (1917)",
-     "settles": "What was granted, over whom, on what ground."
+     "what": "Dum diversas in full",
+     "source": "Jordão, Bullarium patronatus Portugalliae I (1868), p. 22; the narrative of the bull and any limiting clauses",
+     "settles": "Whether the bull itself limits the grant of servitude to enemies at war with Christians."
     },
     {
      "what": "Sublimis Deus and In supremo apostolatus",
@@ -5284,9 +5525,13 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read Romanus Pontifex and the operative clause of Dum diversas in Davenport (1917). The grant of perpetual servitude is confirmed in its wording and extends to infidels and enemies of Christ wherever they are; the narrative of Dum diversas is still to be read. Verdict unchanged."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "GS27",
@@ -5319,13 +5564,19 @@
      "label": "Nicholas I, Responsa ad consulta Bulgarorum 86 (866)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": true,
+     "edition": "MGH Epistolae VI (Epistolae Karolini aevi IV), p. 595, c. 86.",
+     "checked": "Chapter 86 answers the report that a judge beats a thief who denies the charge and pierces his sides with iron goads until he confesses: \"Quam rem nec divina lex nec humana prorsus admittit, cum non invita, sed spontanea debeat esse confessio, nec sit violenter elicienda, sed voluntarie proferenda.\" A false confession made under such pain is laid to the account of the one who compels it.",
+     "url": "https://www.dmgh.de/mgh_epp_6/index.htm#page/595/mode/1up"
     },
     {
      "label": "Innocent IV, Ad extirpanda (15 May 1252)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": true,
+     "edition": "Bullarium Romanum, Turin ed., III, the constitution beginning on p. 552; law 25 (§26) on p. 556. Dated 15 May 1252.",
+     "checked": "The constitution promulgates laws to be observed by secular magistrates. Law 25: \"Teneatur praeterea potestas, seu rector omnes haereticos, quos captos habuerit, cogere citra membri diminutionem, et mortis periculum, tamquam vere latrones, et homicidas animarum, et fures sacramentorum Dei, et fidei christianae, errores suos expresse fateri, et accusare alios haereticos ... sicut coguntur fures et latrones rerum temporalium, accusare suos complices, et fateri maleficia, quae fecerunt.\" The word torture does not occur.",
+     "url": "https://archive.org/details/bullarumdiplomat03cath/page/556/mode/1up"
     },
     {
      "label": "Leo X, Exsurge Domine, proposition 33 (1520)",
@@ -5353,9 +5604,9 @@
      "formal_object": "moral_application",
      "assent": "disputed",
      "binding_status": "not_juridical",
-     "evidence": "U",
-     "says": "Confession extracted by torture is against divine and human law; a confession must be voluntary.",
-     "ext": "Nicholas I to the Bulgarians, 86"
+     "evidence": "D",
+     "says": "Beating a suspect who denies a theft, and piercing him with iron goads until he confesses, is admitted by neither divine nor human law: confession must be spontaneous, not forced out by violence. A false confession made under such pain is the guilt of the one who compels it.",
+     "ext": "Nicholas I, Responsa ad consulta Bulgarorum, c. 86 (866)"
     },
     {
      "id": "c4-ae",
@@ -5364,9 +5615,10 @@
      "formal_object": "juridical",
      "assent": "obedience",
      "binding_status": "abrogated",
-     "evidence": "U",
-     "says": "The podestà may compel heretics by torture, short of loss of limb or danger of death, to confess and accuse accomplices.",
-     "ext": "Innocent IV, Ad extirpanda, law 25"
+     "evidence": "D",
+     "says": "The podestà or ruler is bound to compel captured heretics, short of loss of limb and danger of death, to confess their errors and to accuse other heretics and their supporters, as thieves and robbers of temporal goods are compelled to accuse accomplices and confess; the reason given is that heretics are truly thieves and murderers of souls.",
+     "ext": "Innocent IV, Ad extirpanda, law 25 (§26)",
+     "note": "The law does not name torture. That the coercion meant is the judicial torture then used on thieves is an inference from the comparison and the limit \"short of loss of limb and danger of death\"."
     },
     {
      "id": "c4-vs",
@@ -5385,7 +5637,7 @@
      "b": "c4-vs",
      "level": "doctrinal",
      "result": "undetermined",
-     "why": "A papal law permitting torture against a teaching that torture is intrinsically evil. If the law asserts that torture so limited is morally permissible, conflict; if it only regulated a practice of civil courts, the conflict is between a moral claim and a law, not between two moral claims. Undecided until the text is read.",
+     "why": "Ad extirpanda commands civil magistrates to compel confession, within a limit, and gives as its reason that heretics are to be treated like thieves and robbers. It states no general moral proposition that such coercion is good, but a command presupposes that what it commands may lawfully be done. Conflict with Veritatis Splendor if that presupposition counts as a moral claim of the papal act; if the act is judged only as the adoption of contemporary civil procedure, the conflict is between a later moral teaching and a law. The text does not settle which.",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
@@ -5398,6 +5650,16 @@
      "why": "Nicholas I and John Paul II reject coerced confession on the same ground.",
      "same_subject": true,
      "same_sense": true,
+     "same_time": false
+    },
+    {
+     "a": "c4-n1",
+     "b": "c4-ae",
+     "level": "doctrinal",
+     "result": "potential_contradiction",
+     "why": "Nicholas I: neither divine nor human law admits forcing a confession from a suspected thief by beating. Innocent IV: magistrates are bound to compel heretics to confess as thieves are compelled. Both concern coerced confession in criminal procedure; Nicholas I gives a moral reason, Innocent IV a procedural analogy.",
+     "same_subject": true,
+     "same_sense": "disputed",
      "same_time": false
     }
    ],
@@ -5416,6 +5678,11 @@
      "c4-ae",
      "c4-vs",
      "potential_contradiction"
+    ],
+    [
+     "c4-n1",
+     "c4-ae",
+     "potential_contradiction"
     ]
    ],
    "qualifications": "Ad extirpanda: \"citra membri diminutionem et mortis periculum\" (to be verified).",
@@ -5428,19 +5695,8 @@
    "verdict": "unresolved_tension",
    "confidence": "low",
    "stage": 2,
-   "gaps": [
-    {
-     "what": "Ad extirpanda, law 25",
-     "source": "Bullarium Romanum III; Tomassetti edition",
-     "settles": "What was permitted and on what ground."
-    },
-    {
-     "what": "Nicholas I, Responsa 86",
-     "source": "MGH Epistolae VI",
-     "settles": "The earlier condemnation."
-    }
-   ],
-   "next_source": "Ad extirpanda in the Bullarium.",
+   "gaps": [],
+   "next_source": "The later reissues of Ad extirpanda (Alexander IV, Clement IV) in the Turin Bullarium, for whether the law was renewed as procedure or with a moral reason.",
    "audio": {
     "taught": "In 866 Nicholas I said that confessions forced by torture are against God's law. In 1252 Innocent IV let civil courts use limited torture on heretics. The Second Vatican Council and John Paul II taught that torture is an infamy and intrinsically evil.",
     "authority": "A papal letter of guidance; a papal law, since abrogated; a conciliar constitution and an encyclical.",
@@ -5462,9 +5718,13 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read Responsa 86 in MGH Epistolae VI, p. 595, and law 25 of Ad extirpanda in the Turin Bullarium III, p. 556, from the page images. Nicholas I rejects coerced confession on moral grounds; Innocent IV binds magistrates to compel confession, short of mutilation and death, by analogy with thieves, without naming torture. Added the comparison between them. Verdict unchanged."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "773",
@@ -5511,13 +5771,23 @@
      "verified": false
     },
     {
-     "label": "Leo XIII, Immortale Dei (1885) and Libertas (1888)",
+     "label": "Leo XIII, Immortale Dei (1885)",
      "refs": [
-      "1874",
-      "1932"
+      "1874"
      ],
      "local": "excerpt",
      "verified": false
+    },
+    {
+     "label": "Leo XIII, Libertas praestantissimum 42 (20 June 1888)",
+     "refs": [
+      "1932"
+     ],
+     "local": "excerpt",
+     "verified": true,
+     "edition": "Vatican Latin text. Acta Sanctae Sedis 20 (1887–1888) not compared.",
+     "checked": "The Latin reads \"nequaquam licere petere, defendere, largiri, cogitandi, scribendi, docendi, itemque promiscuam religionum libertatem, veluti iura totidem, quae homini natura dederit\". There is no word for \"unconditional\": the qualifier is promiscua, indiscriminate, and it is attached to freedom of religions. The same section allows these freedoms to be tolerated for just cause.",
+     "url": "https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_20061888_libertas.html"
     },
     {
      "label": "Vatican II, Dignitatis Humanae 2–3",
@@ -5548,7 +5818,8 @@
      "assent": "religious_submission",
      "binding_status": "not_juridical",
      "evidence": "D",
-     "says": "It is by no means lawful to demand, defend or grant unconditional freedom of thought, speech, writing or worship as if these were rights given by nature."
+     "says": "It is by no means lawful to demand, defend or grant freedom of thought, writing and teaching, and an indiscriminate freedom of religions (promiscua religionum libertas), as if these were so many rights given by nature.",
+     "quote": "as if so many rights which nature has given to man"
     },
     {
      "id": "c5-dh",
@@ -5567,7 +5838,7 @@
      "b": "c5-dh",
      "level": "logical",
      "result": "potential_contradiction",
-     "why": "Libertas: unconditional freedom of worship is not a natural right. Dignitatis Humanae: immunity from coercion within due limits is a right founded in nature (dignity). Concord if \"unconditional\" and \"within due limits\" mark different propositions; conflict if the Council's right is the same freedom Leo denied.",
+     "why": "In the Latin, Libertas denies that freedom of thought, writing and teaching and an indiscriminate freedom of religions (promiscua religionum libertas) are rights given by nature; the \"unconditional\" of the Vatican English is not in the Latin. Dignitatis Humanae affirms a natural right to immunity from coercion within due limits. Concord if Leo’s object is a liberty that puts all religions on an equal footing as of right and the Council’s is immunity from coercion; conflict if the Council’s right is that same liberty.",
      "same_subject": true,
      "same_sense": "disputed",
      "same_time": false
@@ -5600,19 +5871,13 @@
    "contingency": "Partly: toleration is a prudential category; the right is not.",
    "development": "The Council adds a right the nineteenth-century texts did not assert; it denies a right they did not deny only if the propositions are the same.",
    "hypothesis": "Development: toleration and right answer different questions; the right the Council declares is not the unconditional freedom Leo XIII denied. (T)",
-   "objection": "Leo XIII denied that freedom of worship is a natural right; the Council affirms that it is. \"Unconditional\" is doing too much work.",
+   "objection": "Leo XIII denied that freedom of worship is a natural right; the Council affirms that it is. The Latin qualifier promiscua, not \"unconditional\", must carry the whole distinction, and the Council’s right extends to every religious community.",
    "rebuttal": "Leo's sentence denies a right to \"unconditional\" freedom of \"thought, speech, writing or worship\" as if all were equally natural rights; the Council affirms a limited immunity. The objection is strongest if the Council's \"due limits\" are only public order and not truth, which the Council itself does not claim to settle beyond DH 1.",
    "verdict": "plausible_concord",
    "confidence": "low",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "The Latin of Libertas 42",
-     "source": "ASS 20 (1887–1888)",
-     "settles": "The scope of \"unconditional\"."
-    }
-   ],
-   "next_source": "Libertas, Latin text.",
+   "gaps": [],
+   "next_source": "Immortale Dei in the Latin of the Acta Leonis XIII, for the clause on toleration.",
    "audio": {
     "taught": "Leo XIII said rulers may tolerate other religions for the common good, but that unconditional freedom of worship is not a natural right. The Second Vatican Council taught a natural right not to be coerced in religion, within due limits.",
     "authority": "Encyclicals; a conciliar declaration.",
@@ -5633,10 +5898,21 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read Libertas 42 in the Vatican Latin. The qualifier is promiscua (indiscriminate), not \"unconditional\"; the comparison and the objection now use the Latin. Verdict unchanged."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
+   "evidence_reviews": [
+    {
+     "question": "Does Libertas 42 deny an \"unconditional\" freedom of worship?",
+     "finding": "Not in those words. The Latin denies that freedom of thought, writing and teaching and \"promiscuam religionum libertatem\" are rights given by nature; \"unconditional\" is the Vatican translator’s word.",
+     "test": "Rephrase the comparison with promiscua. Test whether the Council’s immunity from coercion within due limits is a liberty that treats all religions alike as of right."
+    }
+   ],
    "refs": [
     "1613",
     "1614",
@@ -6392,10 +6668,14 @@
     },
     {
      "label": "Doctrine of the Faith, commentary on the Professio fidei, no. 11 (1998)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "DCPF11"
+     ],
+     "local": "excerpt",
      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_1998_professio-fidei_en.html",
-     "verified": false
+     "verified": true,
+     "edition": "Vatican English edition (1998), §11. AAS 90 (1998) 544–551 not compared.",
+     "checked": "Section 11 gives its examples \"without any intention of completeness\". Among truths connected to revelation by historical necessity, to be held definitively though they cannot be declared divinely revealed, it lists the legitimacy of a papal election or of an ecumenical council, canonizations (as dogmatic facts) and Leo XIII’s declaration in Apostolicae curae on the invalidity of Anglican ordinations."
     },
     {
      "label": "Benedict XVI, Anglicanorum Coetibus (2009)",
@@ -6430,14 +6710,14 @@
     },
     {
      "id": "d4-cdf",
-     "ref": null,
+     "ref": "DCPF11",
      "year": 1998,
      "formal_object": "authentic",
      "assent": "religious_submission",
      "binding_status": "not_juridical",
      "evidence": "D",
      "says": "The declaration of Leo XIII on the invalidity of Anglican ordinations is an example of a truth to be held definitively.",
-     "ext": "Commentary on the Professio fidei, no. 11"
+     "quote": "the declaration of Pope Leo XIII in the Apostolic Letter Apostolicae Curae on the invalidity of Anglican ordinations"
     },
     {
      "id": "d4-dt",
@@ -6467,7 +6747,7 @@
      "b": "d4-cdf",
      "level": "doctrinal",
      "result": "no_conflict",
-     "why": "The commentary places the declaration in the second paragraph of the Profession.",
+     "why": "The commentary lists the declaration among truths connected to revelation by historical necessity, to be held definitively though not declarable as divinely revealed: the second paragraph of the Profession. It gives the example without a further argument.",
      "same_subject": true,
      "same_sense": true,
      "same_time": false
@@ -6500,14 +6780,8 @@
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "The 1998 commentary's list of examples in full",
-     "source": "AAS 90 (1998) 544–551",
-     "settles": "The grade the Congregation gives."
-    }
-   ],
-   "next_source": "The 1998 commentary, no. 11.",
+   "gaps": [],
+   "next_source": "Apostolicae curae in the Latin of the Acta Sanctae Sedis 29, to verify the decisive sentence.",
    "audio": {
     "taught": "Leo XIII declared that ordinations in the Anglican rite are invalid, because the rite did not express the priesthood and the intention to confer it.",
     "authority": "A papal letter; the Doctrine of the Faith later gave it as an example of a truth held definitively.",
@@ -6525,15 +6799,20 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read §11 of the 1998 commentary on vatican.va. It places Apostolicae curae among truths connected to revelation by historical necessity, to be held definitively. The passage is now in the collection and d4-cdf quotes it."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "1963",
     "1964",
     "1965",
     "1966",
+    "DCPF11",
     "ANC"
    ]
   },
@@ -6594,10 +6873,20 @@
     },
     {
      "label": "International Theological Commission, The Hope of Salvation for Infants Who Die Without Being Baptised (2007)",
-     "refs": [],
-     "local": "none",
+     "refs": [
+      "HSI32",
+      "HSI37",
+      "HSI40",
+      "HSI41",
+      "HSI70",
+      "HSI102",
+      "HSI103"
+     ],
+     "local": "excerpt",
      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_en.html",
-     "verified": false
+     "verified": true,
+     "edition": "Vatican English edition. The preliminary note says Cardinal Levada approved it for publication after receiving the Pope’s approval in an audience of 19 January 2007.",
+     "checked": "No. 37 says the medieval statements on \"different punishments\" for those dying with original sin only do not oblige us to think that unbaptised infants necessarily die with it. Nos. 40–41 call privation of the vision the long-standing common doctrine, distinct from the faith, and limbo a possible theological opinion. Nos. 102–103 give grounds for prayerful hope, not sure knowledge, and do not qualify the necessity of Baptism."
     }
    ],
    "propositions": [
@@ -6634,14 +6923,36 @@
     },
     {
      "id": "d5-itc",
-     "ref": null,
+     "ref": "HSI102",
      "year": 2007,
      "formal_object": "opinion",
      "assent": "prudential_deference",
      "binding_status": "not_juridical",
      "evidence": "T",
-     "says": "There are serious theological and liturgical grounds for hope that unbaptised infants who die will be saved; limbo remains a possible theological opinion.",
-     "ext": "ITC 2007, n. 102–103"
+     "says": "There are serious theological and liturgical grounds for hope, not sure knowledge, that unbaptised infants who die will be saved.",
+     "quote": "serious theological and liturgical grounds for hope that unbaptised infants who die will be saved and enjoy the Beatific Vision"
+    },
+    {
+     "id": "d5-itc37",
+     "ref": "HSI37",
+     "year": 2007,
+     "formal_object": "opinion",
+     "assent": "prudential_deference",
+     "binding_status": "not_juridical",
+     "evidence": "T",
+     "quote": "These magisterial statements do not oblige us to think that these infants necessarily die with original sin",
+     "says": "The medieval statements that those dying with original sin only receive different punishments concerned the immediacy of judgment; they do not oblige us to think that these infants necessarily die with original sin."
+    },
+    {
+     "id": "d5-itc41",
+     "ref": "HSI41",
+     "year": 2007,
+     "formal_object": "opinion",
+     "assent": "prudential_deference",
+     "binding_status": "not_juridical",
+     "evidence": "T",
+     "quote": "which remains a possible theological opinion",
+     "says": "Limbo remains a possible theological opinion; other ways of integrating the principles of faith are possible."
     }
    ],
    "matrix": [
@@ -6649,15 +6960,15 @@
      "a": "d5-fl",
      "b": "d5-itc",
      "level": "doctrinal",
-     "result": "potential_contradiction",
-     "why": "Florence: those dying in original sin only are punished. ITC: hope that unbaptised infants are saved. Concord if the hope rests on the possibility that God frees them from original sin by means unknown to us (so they do not die \"in original sin only\"); conflict if the hope is that they are saved while dying in it.",
+     "result": "apparent",
+     "why": "Florence: those dying in original sin only are punished. ITC: hope that unbaptised infants are saved. Concord if the hope rests on the possibility that God frees them from original sin by means unknown to us (so they do not die \"in original sin only\"); conflict if the hope is that they are saved while dying in it. The Commission takes the first reading: infants are not saved without being freed from original sin by redemptive grace (HSI 32), and the medieval statements do not oblige us to think that these infants necessarily die with it (HSI 37).",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
     },
     {
      "a": "d5-p6",
-     "b": "d5-itc",
+     "b": "d5-itc41",
      "level": "doctrinal",
      "result": "no_conflict",
      "why": "Pius VI defended limbo as a permitted opinion against the charge of Pelagianism; the ITC keeps it as a possible opinion.",
@@ -6674,13 +6985,18 @@
     ],
     [
      "d5-p6",
-     "d5-itc",
+     "d5-itc41",
      "qualifies"
     ],
     [
      "d5-fl",
      "d5-itc",
      "disputed_reception"
+    ],
+    [
+     "d5-itc37",
+     "d5-itc",
+     "qualifies"
     ]
    ],
    "qualifications": "Pius VI: censures of the lighter class (\"false, rash, injurious to Catholic schools\"). ITC: \"hope\", \"not sure knowledge\".",
@@ -6693,14 +7009,8 @@
    "verdict": "plausible_concord",
    "confidence": "high",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "The ITC document, nos. 40–41, 70, 102–103",
-     "source": "vatican.va (2007)",
-     "settles": "How the Commission relates its hope to Florence."
-    }
-   ],
-   "next_source": "ITC 2007, nos. 40–41.",
+   "gaps": [],
+   "next_source": "Laetentur caeli in the Latin of the Conciliorum Oecumenicorum Decreta, for the clause on original sin only.",
    "audio": {
     "taught": "The Church teaches that original sin is real and baptism is necessary. Florence taught that those who die in original sin alone are deprived of heaven. Pius VI defended the idea of limbo against the charge of heresy. A theological commission in 2007 found serious grounds to hope that unbaptised infants are saved.",
     "authority": "Conciliar definitions; a papal censure; a study by a theological commission.",
@@ -6720,15 +7030,33 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Read nos. 32, 37, 40–41, 70 and 102–103 of the 2007 document on vatican.va and added them to the collection. No. 37 takes the reading that removes the conflict with Florence; the matrix result is now \"apparent\". Verdict unchanged."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
+   "evidence_reviews": [
+    {
+     "question": "How does the Commission relate its hope to Florence?",
+     "finding": "It reads the medieval statements on \"different punishments\" as concerning the immediacy of judgment, and says they do not oblige us to think that unbaptised infants necessarily die with original sin (no. 37). It holds that infants are not saved without being freed from original sin by grace (no. 32).",
+     "test": "The comparison with Florence now rests on the Commission’s own reading. Test it against the wording of Laetentur caeli in a critical edition."
+    }
+   ],
    "refs": [
     "410",
     "693",
     "791",
-    "1526"
+    "1526",
+    "HSI32",
+    "HSI37",
+    "HSI40",
+    "HSI41",
+    "HSI70",
+    "HSI102",
+    "HSI103"
    ]
   },
   {
@@ -6786,9 +7114,13 @@
     },
     {
      "label": "Vatican II, Sacrosanctum Concilium 55 (1963)",
-     "refs": [],
-     "local": "none",
-     "verified": false
+     "refs": [
+      "SC55"
+     ],
+     "local": "excerpt",
+     "verified": true,
+     "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html",
+     "edition": "Vatican English edition, 4 December 1963."
     }
    ],
    "propositions": [
@@ -6835,14 +7167,14 @@
     },
     {
      "id": "d6-sc",
-     "ref": null,
+     "ref": "SC55",
      "year": 1963,
      "formal_object": "juridical",
      "assent": "obedience",
      "binding_status": "in_force",
      "evidence": "D",
      "says": "The dogmatic principles of Trent remaining intact, Communion under both kinds may be granted in cases to be determined by the Holy See.",
-     "ext": "Sacrosanctum Concilium 55"
+     "quote": "The dogmatic principles which were laid down by the Council of Trent remaining intact"
     }
    ],
    "matrix": [
@@ -6899,14 +7231,8 @@
    "verdict": "plausible_concord",
    "confidence": "high",
    "stage": 9,
-   "gaps": [
-    {
-     "what": "Sacrosanctum Concilium 55 on the site",
-     "source": "vatican.va",
-     "settles": "Quote the clause from the text itself."
-    }
-   ],
-   "next_source": "Sacrosanctum Concilium 55.",
+   "gaps": [],
+   "next_source": "Trent, session 21, in the Conciliorum Oecumenicorum Decreta, for chapters 1–3 and canons 1–3.",
    "audio": {
     "taught": "Constance and Trent taught that the whole Christ is received under the form of bread alone, so receiving the chalice is not necessary, and that the Church had good reasons to give one kind. Vatican II allowed Communion under both kinds in certain cases.",
     "authority": "Conciliar definitions and canons; conciliar and papal discipline.",
@@ -6926,9 +7252,13 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added Sacrosanctum Concilium 55 to the collection and quoted the clause on the dogmatic principles of Trent."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "refs": [
     "626",
@@ -6939,7 +7269,8 @@
     "932",
     "934",
     "935",
-    "936"
+    "936",
+    "SC55"
    ]
   }
  ],

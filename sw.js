@@ -1,11 +1,11 @@
 /* Offline support for the Eodem Sensu reader.
    The reader's data files hold the whole collection, so caching them makes every entry readable offline.
    Entry pages are cached as they are visited; an uncached one opens the reader at that entry. */
-const VERSION = '2026-11-25-ab3d56d1';
+const VERSION = '2026-11-28-dff72d4b';
 const CACHE = 'denz-' + VERSION;
 const FONTS = 'denz-fonts';
 // the reader's app, styles, data and Latin carry a hash in their names, filled in by the build
-const CORE = ['./', 'assets/entry.css', 'editions/', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-180.png', "assets/styles.dc3998e3.css", "assets/reader.bf9f7b4e.json", "assets/app.80cec418.js", "assets/latin.38d1ea98.json"];
+const CORE = ['./', 'assets/entry.css', 'editions/', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-180.png', "assets/styles.dc3998e3.css", "assets/reader.8c315370.json", "assets/app.80cec418.js", "assets/latin.38d1ea98.json"];
 
 self.addEventListener('install', ev => {
   ev.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

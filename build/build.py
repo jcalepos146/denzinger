@@ -370,9 +370,13 @@ def cross_refs(E):
         if e.get('supplement'):
             continue
         found = []
-        for m in REF_RE.finditer(' '.join(e['text'])):
+        text = ' '.join(e['text'])
+        modern = re.match(r'[A-Z]{2}', e['id'])
+        for m in REF_RE.finditer(text):
             if m.group(2):
                 continue  # Kirch, Rouet de Journel etc. use their own numbers
+            if modern and re.search(r',\s*$', text[:m.start(3)]):
+                continue  # "Lumen Gentium, n. 8": an article of a named document, not a Denzinger number
             for n in NUM_RE.findall(m.group(4)):
                 t = resolve(n, by_id, by_base)
                 if t and t != e['id'] and t not in found:

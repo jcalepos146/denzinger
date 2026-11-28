@@ -82,7 +82,9 @@
       "DV18",
       "DV19",
       "DV21",
+      "DV22",
       "DV24",
+      "DV25",
       "DV26"
     ],
     "issuer": "Second Vatican Council",
@@ -115,9 +117,12 @@
       "SC2",
       "SC7",
       "SC10",
+      "SC36",
       "SC37",
       "SC38",
       "SC47",
+      "SC54",
+      "SC55",
       "SC59",
       "SC72",
       "SC73",
@@ -219,7 +224,8 @@
       "DH1",
       "DH2",
       "DH3",
-      "DH4"
+      "DH4",
+      "DH6"
     ],
     "issuer": "Second Vatican Council",
     "genre": "Declaration",
@@ -4640,5 +4646,102 @@
       "label": "Papal promulgation with a council",
       "note": "Pius IX promulgated the constitution with the approval of Vatican I. The defining passages and canons concern the institution and perpetuity of the primacy, papal jurisdiction and infallibility. The constitution also contains argument and historical evidence."
     }
+  },
+  {
+    "id": "b16-curia-2005",
+    "title": "Address to the Roman Curia offering them his Christmas greetings",
+    "entryIds": [
+      "AD20051222"
+    ],
+    "issuer": "Benedict XVI",
+    "genre": "Address",
+    "date": "2005-12-22",
+    "collection": "Selected documents",
+    "sourceLinks": [
+      {
+        "url": "https://www.vatican.va/content/benedict-xvi/en/speeches/2005/december/documents/hf_ben_xvi_spe_20051222_roman-curia.html",
+        "label": "Official full text",
+        "language": "en",
+        "scope": "full-document"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Holy See English translation",
+    "textVerification": "Passages taken from the official English page; not compared with a printed edition",
+    "rights": "Reuse permission not established; full text is linked externally",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-11-28",
+      "note": "Document identity and official source link checked; the local passages were taken from the official page on this date. This does not certify a doctrinal grade."
+    }
+  },
+  {
+    "id": "itc-unbaptised-infants",
+    "title": "The Hope of Salvation for Infants Who Die Without Being Baptised",
+    "entryIds": [
+      "HSI32",
+      "HSI37",
+      "HSI40",
+      "HSI41",
+      "HSI70",
+      "HSI102",
+      "HSI103"
+    ],
+    "issuer": "International Theological Commission",
+    "genre": "Document of the International Theological Commission",
+    "date": "2007-04-19",
+    "collection": "Selected documents",
+    "sourceLinks": [
+      {
+        "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_en.html",
+        "label": "Official full text",
+        "language": "en",
+        "scope": "full-document"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Holy See English translation",
+    "textVerification": "Passages taken from the official English page; not compared with a printed edition",
+    "rights": "Reuse permission not established; full text is linked externally",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-11-28",
+      "note": "Document identity and official source link checked; the local passages were taken from the official page on this date. This does not certify a doctrinal grade."
+    },
+    "totalSections": 103
+  },
+  {
+    "id": "crrj-gifts-and-calling",
+    "title": "The Gifts and the Calling of God are Irrevocable (Rom 11:29)",
+    "entryIds": [
+      "GCI35",
+      "GCI36",
+      "GCI37",
+      "GCI38",
+      "GCI39",
+      "GCI40"
+    ],
+    "issuer": "Commission for Religious Relations with the Jews",
+    "genre": "Reflection of the Commission (states that it is not a magisterial document)",
+    "date": "2015-12-10",
+    "collection": "Selected documents",
+    "sourceLinks": [
+      {
+        "url": "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/commissione-per-i-rapporti-religiosi-con-l-ebraismo-crre/documenti-della-commissione/en.html",
+        "label": "Official full text",
+        "language": "en",
+        "scope": "full-document"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Holy See English translation",
+    "textVerification": "Passages taken from the official English page; not compared with a printed edition",
+    "rights": "Reuse permission not established; full text is linked externally",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-11-28",
+      "note": "Document identity and official source link checked; the local passages were taken from the official page on this date. This does not certify a doctrinal grade."
+    },
+    "totalSections": 49
   }
 ]
