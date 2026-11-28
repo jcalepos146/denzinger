@@ -1,6 +1,6 @@
 # Deploy Eodem Sensu
 
-The reader is published at <https://jcalepos146.github.io/denzinger/>. The repository contains a generated site at its root for GitHub Pages branch publishing. Make edits under `src/` and regenerate the public files using the Python build.
+The reader is published at <https://jcalepos146.github.io/denzinger/>. The repository holds only the sources. GitHub Actions builds the site from them and publishes it; nothing generated is committed.
 
 ## Build and preview
 
@@ -14,9 +14,9 @@ Open <http://localhost:8000/> to preview the reader. The build output also conta
 
 ## Publish
 
-With **Deploy from a branch** selected in [Pages settings](https://github.com/jcalepos146/denzinger/settings/pages), GitHub serves the generated site at the root of `main`. After building, mirror the contents of `dist/` into the repository root, keeping the source directories and skipping the generated `.nojekyll` marker so Pages applies the exclusions in `_config.yml`. Review any removed entry or redirect pages and commit the generated changes alongside the source changes.
+[Pages settings](https://github.com/jcalepos146/denzinger/settings/pages) must have **GitHub Actions** selected as the source. The **Build and publish** workflow (`.github/workflows/pages.yml`) then runs the tests and the strict build on every pull request, and on every push to `main` it builds `dist/` and deploys it. To publish again without a change, run the workflow by hand from the Actions tab.
 
-For automatic builds, select **GitHub Actions** as the Pages publishing source and run **Build and publish** on `main`. It builds and deploys `dist/` directly.
+Do not commit `dist/` or copy it into the repository root: `.gitignore` excludes it, and a strict build failure in a pull request means the change would not publish.
 
 ## Local source archives and sealed research
 

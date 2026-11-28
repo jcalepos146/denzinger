@@ -32,7 +32,7 @@ jobs:
       - name: Check source integrity
         run: python3 -m unittest discover -s tests
       - name: Check the data and build the site
-        run: python3 build/build.py --repo "$GITHUB_REPOSITORY" --url "${{ steps.pages.outputs.base_url }}/"
+        run: python3 build/build.py --strict --repo "$GITHUB_REPOSITORY" --url "${{ steps.pages.outputs.base_url }}/"
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
