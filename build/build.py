@@ -772,7 +772,7 @@ def entry_pages(d, raw, derived, out, url):
         genre = WEIGHT_LABEL['papal-teaching' if e['weight'] == 'papal' else e['weight']]
         tags = [f'<span class="pill">{esc(genre[0])}</span>', pill] if hk is not None else [pill]
         if ds:
-            tags.insert(0, f'<span class="dsno">{"cf. " if e.get("dsHow") == "series" else ""}DS {esc(ds_range(ds))}</span>')
+            tags.insert(0, f'<span class="dsno" title="Denzinger-Schönmetzer number, kept unchanged by Denzinger-Hünermann">{"cf. " if e.get("dsHow") == "series" else ""}DS/DH {esc(ds_range(ds))}</span>')
         if 'censure' in e:
             c = d['censures'][e['censure']]
             tags.append(f'<span class="cens">Censured as {esc(", ".join(c["w"]))}{", respectively" if c.get("r") else ""}</span>')

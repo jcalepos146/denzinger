@@ -505,7 +505,7 @@ function renderHome() {
       <div>Type words to find entries that contain all of them: <code>grace merit</code></div>
       <div>Put an exact phrase in quotes: <code>"ex cathedra"</code></div>
       <div>Type a number to jump straight to it: <code>1839</code> or <code>n. 2333</code></div>
-      <div>Or a new number, after DS or DH: <code>DS 3074</code></div>
+      <div>Or a new number, after DS or DH: <code>DS 3074</code>, <code>DH 3074</code> (the same number), or a span: <code>dh:3000-3075</code></div>
       <div>Type a Scripture reference: <code>Matt 16:18</code> or <code>John 6</code></div>
       <div>Narrow by pope, council or date: <code>pope:"Pius IX"</code> <code>council:trent</code> <code>year:1850-1900</code> <code>before:800</code></div>
       <div>By document: <code>document:"Mediator Dei"</code>, issuing body: <code>issuer:"Doctrine of the Faith"</code>, or coverage: <code>coverage:excerpts</code></div>
@@ -623,7 +623,7 @@ function renderEra(er, focusId) {
     if (e.ses && e.ses !== ses) { html += `<div class="session">${esc(e.ses)}</div>`; ses = e.ses; topic = undefined; }
     if (e.topic !== topic || (e.src && e.src !== src)) {
       if (e.topic && e.topic !== topic) html += `<h2 class="topic">${renderText(e.topic, re)}</h2>`;
-      if (e.src && e.src !== src) { const dc = docOf(e.id); html += `<p class="src">${renderText(e.src, re)}${dc && DOCS.get(dc).length > 1 && DOCS.get(dc)[0] === e ? ` <a class="xref" href="#doc-${dc}">Read selected passages</a>` : ''}</p>`; }
+      if (e.src && e.src !== src) { const dc = docOf(e.id); html += `<p class="src">${renderText(e.src, re)}${dc && DOCS.get(dc).length > 1 && DOCS.get(dc)[0] === e ? ` <a class="xref" href="#doc-${dc}">${(LIBRARY.records.find(r => r.id === LIBRARY.entryMap[e.id]) || {}).coverage === 'full-text' ? 'Read the whole document' : 'Read selected passages'}</a>` : ''}</p>`; }
       topic = e.topic; src = e.src;
     }
     html += entryHtml(e, re);
@@ -701,7 +701,7 @@ function renderSource(id) {
   view.className = Latin.mode === 'side' ? 'col side' : 'col';
   view.innerHTML = `<header class="era-head"><div class="eyebrow"><a href="#library">Sources and coverage</a> · ${esc(r.collection)}</div>
     <h1>${esc(r.title)}</h1><p>${esc(r.issuer || 'Issuing body not yet established for this source group')}${r.date ? ' · ' + esc(r.date) : r.year ? ' · ' + r.year + (r.yearExact ? '' : ' (approximate)') : ''}${r.genre ? ' · ' + esc(r.genre) : ''}</p>
-    <p><b>${COVERAGE_LABEL[r.coverage]}.</b> ${entries.length} local entries.${r.totalSections ? ` ${new Set(entries.map(e => e.id.replace(/^[A-Z]+/, '').replace(/-\d+$/, '')).filter(n => /^\d+$/.test(n))).size} of ${r.totalSections} numbered sections represented; text within those sections may also be abridged.` : ''}</p>
+    <p><b>${COVERAGE_LABEL[r.coverage]}.</b> ${entries.length} local entries.${r.totalSections ? ` ${new Set(entries.map(e => e.id.replace(/^[A-Z]+/, '').replace(/-\d+$/, '')).filter(n => /^\d+$/.test(n))).size} of ${r.totalSections} numbered sections represented${r.coverage === 'full-text' ? '' : '; text within those sections may also be abridged'}.` : ''}</p>
     ${r.coverage !== 'full-text' && entries.length ? '<p>This view presents the material included in this collection. Read the complete source for its surrounding argument, notes and omitted passages.</p>' : ''}
     ${r.sourceLinks.length ? `<p class="source-links">${sourceLinks(r)}</p>` : '<p>No document-level full-text link has been verified for this group yet.</p>'}
     ${entries.length ? `<div class="era-tools">${latinSeg()}</div>` : ''}
@@ -875,7 +875,7 @@ const dsText = e => e.ds.length ? (e.dsHow === 'series' ? 'cf. DS ' : 'DS ') + d
 function dsTag(e) {
   if (!e.ds.length) return '';
   const h = DS_HOW[e.dsHow];
-  return `<a class="dsno${h ? ' inf' : ''}" href="#concordance" title="${h ? esc(h[1]) : 'Number in Denzinger-Schönmetzer (1963), kept by Denzinger-Hünermann'}">DS ${esc(dsRange(e.ds))}${h ? ` · ${h[0]}` : ''}</a>`;
+  return `<a class="dsno${h ? ' inf' : ''}" href="#concordance" title="${h ? esc(h[1]) : 'Number in Denzinger-Schönmetzer (1963), kept unchanged by Denzinger-Hünermann'}">DS/DH ${esc(dsRange(e.ds))}${h ? ` · ${h[0]}` : ''}</a>`;
 }
 function dsNeighbors(e) {
   let before = null, after = null;
@@ -925,7 +925,7 @@ function scriptureQuery(q) {
 /* ---------- search ---------- */
 /* Trent's later sessions are printed under Julius III and Pius IV; count them as Trent */
 const assembly = e => kind(e.era) === 'Council' ? e.era.name : (e.ses && /^Session [IVXLC]+/i.test(e.ses) && e.year >= 1545 && e.year <= 1563 ? 'Council of Trent' : null);
-const FILTER_KEYS = new Set(['pope', 'council', 'era', 'weight', 'grade', 'level', 'kind', 'year', 'before', 'after', 'latin', 'topic', 'ds', 'document', 'doc', 'issuer', 'coverage']);
+const FILTER_KEYS = new Set(['pope', 'council', 'era', 'weight', 'grade', 'level', 'kind', 'year', 'before', 'after', 'latin', 'topic', 'ds', 'dh', 'document', 'doc', 'issuer', 'coverage']);
 function splitQuery(q) {
   const terms = [], neg = [], filters = [];
   q.replace(/(-?)(?:([A-Za-z]+):)?(?:"([^"]*)"?|(\S+))/g, (m, minus, key, ph, w) => {
@@ -985,7 +985,7 @@ function filterTest(f) {
     case 'year': { const r = yearRange(v); if (!r) return { error: `Give a year or a span, like year:1854 or year:1850-1900.` }; return e => e.year >= r[0] && e.year <= r[1]; }
     case 'before': { const r = yearRange(v); if (!r) return { error: 'Give a year, like before:800.' }; return e => e.year < r[0]; }
     case 'after': { const r = yearRange(v); if (!r) return { error: 'Give a year, like after:1800.' }; return e => e.year > r[1]; }
-    case 'ds': { const r = yearRange(v); if (!r) return { error: 'Give a DS number or span, like ds:3000-3075.' }; return e => e.ds.some(n => +n >= r[0] && +n <= r[1]); }
+    case 'ds': case 'dh': { const r = yearRange(v); if (!r) return { error: `Give a ${f.key.toUpperCase()} number or span, like ${f.key}:3000-3075.` }; return e => e.ds.some(n => +n >= r[0] && +n <= r[1]); }
     case 'latin': {
       const words = nv.split(' ').filter(Boolean);
       const phrase = /\s/.test(v.trim()) ? ' ' + nv : null;
@@ -994,7 +994,7 @@ function filterTest(f) {
   }
   return null;
 }
-const FILTER_LABEL = { pope: 'Pope', council: 'Council', era: 'Pope or council', weight: 'Weight', grade: 'Weight', level: 'Weight', kind: 'Kind', year: 'Year', before: 'Before', after: 'After', latin: 'Latin', topic: 'Heading', ds: 'DS', document: 'Document', doc: 'Document', issuer: 'Issuing body', coverage: 'Local coverage' };
+const FILTER_LABEL = { pope: 'Pope', council: 'Council', era: 'Pope or council', weight: 'Weight', grade: 'Weight', level: 'Weight', kind: 'Kind', year: 'Year', before: 'Before', after: 'After', latin: 'Latin', topic: 'Heading', ds: 'DS', dh: 'DH (= DS)', document: 'Document', doc: 'Document', issuer: 'Issuing body', coverage: 'Local coverage' };
 function numberQuery(q) {
   const d = dsQuery(q);
   if (d !== null) return (byDS.get(d) || [])[0] || null;
@@ -1092,7 +1092,9 @@ function renderResults() {
   const dq = !state.topic && plain ? dsQuery(state.query) : null;
   if (dq !== null && num) html += `<div class="jump">DS ${dq} is <a class="xref" href="#n${esc(num.id)}"><b>${esc(nlab(num.id))}</b></a> in the older numbering${(byDS.get(dq) || []).length > 1 ? ` (also ${byDS.get(dq).slice(1).map(x => `<a class="xref" href="#n${esc(x.id)}">${esc(nlab(x.id))}</a>`).join(', ')})` : ''} · ${esc(num.era.name)}${num.dsHow ? ` · ${DS_HOW[num.dsHow][0]}` : ''}</div>`;
   else if (dq !== null) { const nb = dsNearest(dq); html += `<div class="jump">DS ${dq} has no counterpart in this collection${nb.length ? `. Nearest: ${nb.map(nbLink).join('; ')}` : ''}. <a class="xref" href="#concordance">Old and new numbers</a></div>`; }
-  else if (num) html += `<div class="jump">Go to <a class="xref" href="#n${esc(num.id)}"><b>${esc(nlab(num.id))}</b></a>${num.ds.length ? ' (' + esc(dsText(num)) + ')' : ''} · ${esc(num.era.name)}${num.topic ? ' · ' + esc(num.topic) : ''}</div>`;
+  const dhq = !state.topic && plain && state.query.trim().match(/^dh\.?\s*(\d{1,2})$/i);
+  if (dq !== null && dhq && byId.has('DH' + dhq[1])) html += `<div class="jump">Or did you mean Dignitatis Humanae ${dhq[1]}? <a class="xref" href="#nDH${dhq[1]}"><b>DH ${dhq[1]}</b></a> · Vatican II</div>`;
+  if (dq === null && num) html += `<div class="jump">Go to <a class="xref" href="#n${esc(num.id)}"><b>${esc(nlab(num.id))}</b></a>${num.ds.length ? ' (' + esc(dsText(num)) + ')' : ''} · ${esc(num.era.name)}${num.topic ? ' · ' + esc(num.topic) : ''}</div>`;
   const sq = !state.topic && plain && scriptureQuery(state.query);
   if (sq) {
     const ch = sq.book.refs.get(sq.ch);
@@ -2760,7 +2762,7 @@ function renderConcordance() {
   const st = cwStats();
   const chip = (f, label, n) => `<button class="chip" data-cwf="${f}" aria-pressed="${CW.f === f}">${label}<span>${fmt(n)}</span></button>`;
   view.innerHTML = `<div class="eyebrow">Index</div><h1 class="page-h">Old and new numbers</h1>
-    <p class="lede">This site uses the older Denzinger numbers, from before the 32nd edition of 1963. Most books now cite the numbers of Denzinger-Schönmetzer (DS), which Denzinger-Hünermann (DH) keeps for the same texts. Each entry below is paired with its DS number, and the Latin text can be shown under any entry.</p>
+    <p class="lede">This site uses the older Denzinger numbers, from before the 32nd edition of 1963. Most books now cite the numbers of Denzinger-Schönmetzer (DS), which Denzinger-Hünermann (DH) keeps unchanged for the same texts, so a DS number is also its DH number. DH numbers its texts after 1963 from 4000 on; this site does not give those, since it cites later documents by their own articles (<code>LG 25</code>). Each entry below is paired with its DS number, and the Latin text can be shown under any entry.</p>
     <form class="cmpbar" id="cwForm"><input id="cwQ" aria-label="Look up a number" placeholder="1839, or DS 3074"><button class="btn small primary" type="submit">Look up</button></form>
     <div class="jump" id="cwOut" hidden></div>
     <div class="tips" style="font-size:.92rem">
