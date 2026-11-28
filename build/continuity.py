@@ -162,6 +162,17 @@ def validate_continuity(d, order, P):
         for i, item in enumerate(c.get('evidence_reviews', []), 1):
             if any(not item.get(key) for key in ('question', 'finding', 'test')):
                 P.add(where, f'evidence review {i} requires a question, finding and test')
+        for i, r in enumerate(c.get('reviews') or [], 1):
+            if any(not r.get(key) for key in ('reviewer', 'date', 'scope', 'assessment', 'summary')):
+                P.add(where, f'outside review {i} requires a reviewer, date, scope, assessment and summary')
+            if r.get('assessment') not in ('agrees', 'disagrees', 'mixed', 'comments'):
+                P.add(where, f'outside review {i}: assessment is agrees, disagrees, mixed or comments')
+            if not DATE.fullmatch(str(r.get('date', ''))):
+                P.add(where, f'outside review {i}: date must be YYYY-MM-DD')
+            if r.get('consent') is not True:
+                P.add(where, f'outside review {i}: record only with the reviewer\'s consent ("consent": true)')
+            if r.get('url') and urlparse(r['url']).scheme != 'https':
+                P.add(where, f'outside review {i}: the link must be HTTPS')
         for i, item in enumerate(c.get('research_sources', []), 1):
             if any(not item.get(key) for key in ('title', 'role', 'citation', 'note')):
                 P.add(where, f'research source {i} requires a title, role, citation and note')

@@ -45,7 +45,7 @@ const BOOKS = RAW.books.map(([name, test, aliases], i) => ({ i, name, test, alia
 const ERAS = RAW.eras.map((e, i) => ({ i, name: e.n, dates: e.d, sub: e.s, year: e.y, app: !!e.a, sup: !!e.sup, entries: [] }));
 const ENTRIES = RAW.entries.map((r, k) => {
   const f = r[6] || {};
-  return { documentId: f.doc, k, id: r[0], era: ERAS[r[1]], ses: r[2], topic: r[3], src: r[4], paras: r[5], note: !!f.n, kinds: f.k || [], sc: f.s || [], weight: f.w || 'papal', cens: f.c === undefined ? null : f.c, cur: f.h === undefined ? null : f.h, sup: !!f.sup, links: f.L || [], ds: f.x || [], dsHow: f.xh || '', year: Math.abs(f.y || 0), yearExact: f.y > 0, citedBy: f.cb || [], rc: f.rc || [] };
+  return { documentId: f.doc, k, id: r[0], era: ERAS[r[1]], ses: r[2], topic: r[3], src: r[4], paras: r[5], note: !!f.n, kinds: f.k || [], sc: f.s || [], weight: f.w || 'papal', cens: f.c === undefined ? null : f.c, cur: f.h === undefined ? null : f.h, sup: !!f.sup, links: f.L || [], ds: f.x || [], lx: !!f.lx, dsHow: f.xh || '', year: Math.abs(f.y || 0), yearExact: f.y > 0, citedBy: f.cb || [], rc: f.rc || [] };
 });
 const byId = new Map(), byBase = new Map(), byDS = new Map();
 for (const e of ENTRIES) {
@@ -505,7 +505,7 @@ function renderHome() {
       <div>Type words to find entries that contain all of them: <code>grace merit</code></div>
       <div>Put an exact phrase in quotes: <code>"ex cathedra"</code></div>
       <div>Type a number to jump straight to it: <code>1839</code> or <code>n. 2333</code></div>
-      <div>Or a new number, after DS or DH: <code>DS 3074</code></div>
+      <div>Or a new number, after DS or DH: <code>DS 3074</code>, <code>DH 3074</code> (the same number), or a span: <code>dh:3000-3075</code></div>
       <div>Type a Scripture reference: <code>Matt 16:18</code> or <code>John 6</code></div>
       <div>Narrow by pope, council or date: <code>pope:"Pius IX"</code> <code>council:trent</code> <code>year:1850-1900</code> <code>before:800</code></div>
       <div>By document: <code>document:"Mediator Dei"</code>, issuing body: <code>issuer:"Doctrine of the Faith"</code>, or coverage: <code>coverage:excerpts</code></div>
@@ -623,7 +623,7 @@ function renderEra(er, focusId) {
     if (e.ses && e.ses !== ses) { html += `<div class="session">${esc(e.ses)}</div>`; ses = e.ses; topic = undefined; }
     if (e.topic !== topic || (e.src && e.src !== src)) {
       if (e.topic && e.topic !== topic) html += `<h2 class="topic">${renderText(e.topic, re)}</h2>`;
-      if (e.src && e.src !== src) { const dc = docOf(e.id); html += `<p class="src">${renderText(e.src, re)}${dc && DOCS.get(dc).length > 1 && DOCS.get(dc)[0] === e ? ` <a class="xref" href="#doc-${dc}">Read selected passages</a>` : ''}</p>`; }
+      if (e.src && e.src !== src) { const dc = docOf(e.id); html += `<p class="src">${renderText(e.src, re)}${dc && DOCS.get(dc).length > 1 && DOCS.get(dc)[0] === e ? ` <a class="xref" href="#doc-${dc}">${(LIBRARY.records.find(r => r.id === LIBRARY.entryMap[e.id]) || {}).coverage === 'full-text' ? 'Read the whole document' : 'Read selected passages'}</a>` : ''}</p>`; }
       topic = e.topic; src = e.src;
     }
     html += entryHtml(e, re);
@@ -701,7 +701,7 @@ function renderSource(id) {
   view.className = Latin.mode === 'side' ? 'col side' : 'col';
   view.innerHTML = `<header class="era-head"><div class="eyebrow"><a href="#library">Sources and coverage</a> · ${esc(r.collection)}</div>
     <h1>${esc(r.title)}</h1><p>${esc(r.issuer || 'Issuing body not yet established for this source group')}${r.date ? ' · ' + esc(r.date) : r.year ? ' · ' + r.year + (r.yearExact ? '' : ' (approximate)') : ''}${r.genre ? ' · ' + esc(r.genre) : ''}</p>
-    <p><b>${COVERAGE_LABEL[r.coverage]}.</b> ${entries.length} local entries.${r.totalSections ? ` ${new Set(entries.map(e => e.id.replace(/^[A-Z]+/, '').replace(/-\d+$/, '')).filter(n => /^\d+$/.test(n))).size} of ${r.totalSections} numbered sections represented; text within those sections may also be abridged.` : ''}</p>
+    <p><b>${COVERAGE_LABEL[r.coverage]}.</b> ${entries.length} local entries.${r.totalSections ? ` ${new Set(entries.map(e => e.id.replace(/^[A-Z]+/, '').replace(/-\d+$/, '')).filter(n => /^\d+$/.test(n))).size} of ${r.totalSections} numbered sections represented${r.coverage === 'full-text' ? '' : '; text within those sections may also be abridged'}.` : ''}</p>
     ${r.coverage !== 'full-text' && entries.length ? '<p>This view presents the material included in this collection. Read the complete source for its surrounding argument, notes and omitted passages.</p>' : ''}
     ${r.sourceLinks.length ? `<p class="source-links">${sourceLinks(r)}</p>` : '<p>No document-level full-text link has been verified for this group yet.</p>'}
     ${entries.length ? `<div class="era-tools">${latinSeg()}</div>` : ''}
@@ -852,6 +852,7 @@ function loadLatin() {
   }
   return latinLoading;
 }
+const latKeys = e => e.ds.length ? e.ds : e.lx ? [e.id] : [];  // DS numbers, or the article for official Latin after 1958
 const latinText = n => { if (!LATIN) { loadLatin(); if (!LATIN) return undefined; } return LATIN[n]; };
 function latinArrived() {
   if (state.view === 'read' || state.view === 'source') { document.querySelectorAll('.entry').forEach(x => refreshEntry(x.id.slice(1))); return; }
@@ -875,7 +876,7 @@ const dsText = e => e.ds.length ? (e.dsHow === 'series' ? 'cf. DS ' : 'DS ') + d
 function dsTag(e) {
   if (!e.ds.length) return '';
   const h = DS_HOW[e.dsHow];
-  return `<a class="dsno${h ? ' inf' : ''}" href="#concordance" title="${h ? esc(h[1]) : 'Number in Denzinger-Schönmetzer (1963), kept by Denzinger-Hünermann'}">DS ${esc(dsRange(e.ds))}${h ? ` · ${h[0]}` : ''}</a>`;
+  return `<a class="dsno${h ? ' inf' : ''}" href="#concordance" title="${h ? esc(h[1]) : 'Number in Denzinger-Schönmetzer (1963), kept unchanged by Denzinger-Hünermann'}">DS/DH ${esc(dsRange(e.ds))}${h ? ` · ${h[0]}` : ''}</a>`;
 }
 function dsNeighbors(e) {
   let before = null, after = null;
@@ -885,12 +886,17 @@ function dsNeighbors(e) {
 }
 const nbLink = x => `<a class="xref" href="#n${esc(x.id)}">${esc(nlab(x.id))}</a> = DS ${esc(dsRange(x.ds))}`;
 function latinHtml(e) {
+  if (!e.ds.length && e.lx) {
+    const t = latinText(e.id);
+    return `<div class="latin"><div class="lh">Latin · official text</div><div lang="la"><p>${t ? esc(t) : '<i>Loading the Latin…</i>'}</p></div><div class="lstat">The Holy See’s Latin text, from its page on vatican.va; footnote numbers left out; not proofread.</div></div>`;
+  }
   if (!e.ds.length) {
     const nb = dsNeighbors(e);
     return `<div class="latin none">This entry has no number on the Latin page${e.weight === 'note' ? ' (it is an editorial note)' : ''}.${nb.length ? ` Nearest numbered entries: ${nb.map(nbLink).join('; ')}.` : ''}</div>`;
   }
   const h = DS_HOW[e.dsHow], lc = RAW.latinChecked || {}, ok = e.ds.every(n => lc[n]);
-  const status = ok ? `Proofread against ${esc(lc[e.ds[0]].against)} (${esc(lc[e.ds[0]].date)}).` : 'Not yet proofread: as the source page gives it.';
+  const c0 = ok ? lc[e.ds[0]] : null, machine = ok && e.ds.some(n => lc[n].method === 'machine');
+  const status = !ok ? 'Not yet proofread: as the source page gives it.' : machine ? `Agrees word for word with ${esc(c0.against)}, compared by machine (${esc(c0.date)}); not yet proofread by an editor.` : `Proofread against ${esc(c0.against)} (${esc(c0.date)}).`;
   const report = PAGES && SITE.repo ? ` <a href="${esc(issueUrl('Latin: ' + nlab(e.id) + ' (' + dsText(e) + ')', nlab(e.id) + ', ' + dsText(e), pageUrl(e)))}" target="_blank" rel="noopener">Report an error in the Latin ↗</a>` : '';
   return `<div class="latin"><div class="lh">Latin · ${esc(dsText(e))}${h ? ` · ${h[0]}` : ''}</div><div lang="la">${e.ds.map(n => { const t = latinText(n); return `<p><span class="dsn">${esc(n)}</span>${t ? esc(t) : LATIN ? '<i>The Latin page gives no text under this number.</i>' : '<i>Loading the Latin…</i>'}</p>`; }).join('')}</div><div class="lstat">${status}${report}</div></div>`;
 }
@@ -925,7 +931,7 @@ function scriptureQuery(q) {
 /* ---------- search ---------- */
 /* Trent's later sessions are printed under Julius III and Pius IV; count them as Trent */
 const assembly = e => kind(e.era) === 'Council' ? e.era.name : (e.ses && /^Session [IVXLC]+/i.test(e.ses) && e.year >= 1545 && e.year <= 1563 ? 'Council of Trent' : null);
-const FILTER_KEYS = new Set(['pope', 'council', 'era', 'weight', 'grade', 'level', 'kind', 'year', 'before', 'after', 'latin', 'topic', 'ds', 'document', 'doc', 'issuer', 'coverage']);
+const FILTER_KEYS = new Set(['pope', 'council', 'era', 'weight', 'grade', 'level', 'kind', 'year', 'before', 'after', 'latin', 'topic', 'ds', 'dh', 'document', 'doc', 'issuer', 'coverage']);
 function splitQuery(q) {
   const terms = [], neg = [], filters = [];
   q.replace(/(-?)(?:([A-Za-z]+):)?(?:"([^"]*)"?|(\S+))/g, (m, minus, key, ph, w) => {
@@ -950,7 +956,7 @@ function yearRange(v) {
 let LAT_HAY = null;
 function latinHay(e) {
   if (!LAT_HAY) LAT_HAY = new Map();
-  if (!LAT_HAY.has(e.id)) LAT_HAY.set(e.id, ' ' + norm(e.ds.map(n => latinText(n) || '').join(' ')) + ' ');
+  if (!LAT_HAY.has(e.id)) LAT_HAY.set(e.id, ' ' + norm(latKeys(e).map(n => latinText(n) || '').join(' ')) + ' ');
   return LAT_HAY.get(e.id);
 }
 /* one test per filter; returns null if the value means nothing, with a message */
@@ -985,16 +991,16 @@ function filterTest(f) {
     case 'year': { const r = yearRange(v); if (!r) return { error: `Give a year or a span, like year:1854 or year:1850-1900.` }; return e => e.year >= r[0] && e.year <= r[1]; }
     case 'before': { const r = yearRange(v); if (!r) return { error: 'Give a year, like before:800.' }; return e => e.year < r[0]; }
     case 'after': { const r = yearRange(v); if (!r) return { error: 'Give a year, like after:1800.' }; return e => e.year > r[1]; }
-    case 'ds': { const r = yearRange(v); if (!r) return { error: 'Give a DS number or span, like ds:3000-3075.' }; return e => e.ds.some(n => +n >= r[0] && +n <= r[1]); }
+    case 'ds': case 'dh': { const r = yearRange(v); if (!r) return { error: `Give a ${f.key.toUpperCase()} number or span, like ${f.key}:3000-3075.` }; return e => e.ds.some(n => +n >= r[0] && +n <= r[1]); }
     case 'latin': {
       const words = nv.split(' ').filter(Boolean);
       const phrase = /\s/.test(v.trim()) ? ' ' + nv : null;
-      return e => { if (!e.ds.length) return false; const h = latinHay(e); return phrase ? h.includes(phrase) : words.every(w => h.includes(' ' + w)); };
+      return e => { if (!latKeys(e).length) return false; const h = latinHay(e); return phrase ? h.includes(phrase) : words.every(w => h.includes(' ' + w)); };
     }
   }
   return null;
 }
-const FILTER_LABEL = { pope: 'Pope', council: 'Council', era: 'Pope or council', weight: 'Weight', grade: 'Weight', level: 'Weight', kind: 'Kind', year: 'Year', before: 'Before', after: 'After', latin: 'Latin', topic: 'Heading', ds: 'DS', document: 'Document', doc: 'Document', issuer: 'Issuing body', coverage: 'Local coverage' };
+const FILTER_LABEL = { pope: 'Pope', council: 'Council', era: 'Pope or council', weight: 'Weight', grade: 'Weight', level: 'Weight', kind: 'Kind', year: 'Year', before: 'Before', after: 'After', latin: 'Latin', topic: 'Heading', ds: 'DS', dh: 'DH (= DS)', document: 'Document', doc: 'Document', issuer: 'Issuing body', coverage: 'Local coverage' };
 function numberQuery(q) {
   const d = dsQuery(q);
   if (d !== null) return (byDS.get(d) || [])[0] || null;
@@ -1092,7 +1098,9 @@ function renderResults() {
   const dq = !state.topic && plain ? dsQuery(state.query) : null;
   if (dq !== null && num) html += `<div class="jump">DS ${dq} is <a class="xref" href="#n${esc(num.id)}"><b>${esc(nlab(num.id))}</b></a> in the older numbering${(byDS.get(dq) || []).length > 1 ? ` (also ${byDS.get(dq).slice(1).map(x => `<a class="xref" href="#n${esc(x.id)}">${esc(nlab(x.id))}</a>`).join(', ')})` : ''} · ${esc(num.era.name)}${num.dsHow ? ` · ${DS_HOW[num.dsHow][0]}` : ''}</div>`;
   else if (dq !== null) { const nb = dsNearest(dq); html += `<div class="jump">DS ${dq} has no counterpart in this collection${nb.length ? `. Nearest: ${nb.map(nbLink).join('; ')}` : ''}. <a class="xref" href="#concordance">Old and new numbers</a></div>`; }
-  else if (num) html += `<div class="jump">Go to <a class="xref" href="#n${esc(num.id)}"><b>${esc(nlab(num.id))}</b></a>${num.ds.length ? ' (' + esc(dsText(num)) + ')' : ''} · ${esc(num.era.name)}${num.topic ? ' · ' + esc(num.topic) : ''}</div>`;
+  const dhq = !state.topic && plain && state.query.trim().match(/^dh\.?\s*(\d{1,2})$/i);
+  if (dq !== null && dhq && byId.has('DH' + dhq[1])) html += `<div class="jump">Or did you mean Dignitatis Humanae ${dhq[1]}? <a class="xref" href="#nDH${dhq[1]}"><b>DH ${dhq[1]}</b></a> · Vatican II</div>`;
+  if (dq === null && num) html += `<div class="jump">Go to <a class="xref" href="#n${esc(num.id)}"><b>${esc(nlab(num.id))}</b></a>${num.ds.length ? ' (' + esc(dsText(num)) + ')' : ''} · ${esc(num.era.name)}${num.topic ? ' · ' + esc(num.topic) : ''}</div>`;
   const sq = !state.topic && plain && scriptureQuery(state.query);
   if (sq) {
     const ch = sq.book.refs.get(sq.ch);
@@ -1768,6 +1776,12 @@ function contGraph() {
     <div class="tablewrap"><table class="wtable"><thead><tr><th>Relation</th><th>Count</th></tr></thead><tbody>${types.map(t => `<tr><td>${edgeLegend([t])}</td><td>${counts[t] || 0}</td></tr>`).join('')}</tbody></table></div>
     <details class="cdetails"><summary>Cases that share texts (${shared.length} pairs)</summary><div class="tips">${shared.map(([a, b, n, rel]) => `<div><a href="#case-${a.id}">${a.id}</a> and <a href="#case-${b.id}">${b.id}</a>: ${n.length ? n.map(r => esc(nlab(r))).join(', ') : ''}${rel.length ? `${n.length ? '; ' : ''}disputed: ${rel.map(x => esc((DISP_BY_ID.get(x) || {}).title || x)).join(', ')}` : ''}</div>`).join('')}</div></details>`;
 }
+const REVIEW_LABEL = { agrees: 'agrees with the verdict', disagrees: 'disagrees with the verdict', mixed: 'agrees in part', comments: 'comments' };
+function reviewIssue(caseId) {
+  if (!PAGES || !SITE.repo) return '';
+  const q = new URLSearchParams({ template: 'scholarly-review.yml', title: `Review of case ${caseId}`, case: caseId });
+  return `<p><a class="xref" href="https://github.com/${SITE.repo}/issues/new?${q.toString()}" target="_blank" rel="noopener">Offer a scholarly review of this case ↗</a></p>`;
+}
 function sourceIssue(caseId, what) {
   if (!PAGES || !SITE.repo) return '';
   const q = new URLSearchParams({ template: 'research-source.yml', title: `Source for ${caseId || 'protocol'}: ${what}`.slice(0, 120), case: caseId || '', item: what });
@@ -1853,7 +1867,7 @@ function renderCase(id) {
     <h1 class="page-h">${esc(c.id)}. ${esc(c.title)}</h1>
     ${SEALED_TARGETS.has('case-' + c.id) ? '<div class="cnotice" role="note"><b>Sealed research, open in this tab only.</b> Untested and not for citation. <a href="#sealed">Lock it again</a>.</div>' : ''}
     <div class="cnotice" role="note"><b>${c.provisional ? 'Provisional research verdict' : 'Research verdict'} of this site, not Church teaching.</b> ${c.hard_gate ? 'The synthesis tested here is a novel and disputed theological hypothesis (label N), not an official interpretation.' : 'Verdicts and confidence describe the state of the research, not the authority of any text.'}</div>
-    <div class="doc cdoc" style="border:0;padding-top:.2rem"><div class="meta">${verdictPill(c.verdict)}<span>confidence ${esc(c.confidence)}</span><span>stage ${c.stage} of 11 ${stageBar(c.stage)}</span><span>${c.source_verified ? 'primary sources verified' : 'primary source review incomplete'}</span><span>last reviewed ${esc(c.last_reviewed)}</span></div>
+    <div class="doc cdoc" style="border:0;padding-top:.2rem"><div class="meta">${verdictPill(c.verdict)}<span>confidence ${esc(c.confidence)}</span><span>stage ${c.stage} of 11 ${stageBar(c.stage)}</span><span>${c.source_verified ? 'primary sources verified' : 'primary source review incomplete'}</span><span>last reviewed ${esc(c.last_reviewed)}</span><span>${c.reviews?.length ? `<a href="#case-${esc(c.id)}">outside reviews: ${c.reviews.length}</a>` : 'no outside review yet'}</span></div>
     <p class="q">${esc(c.question)}</p></div>
     <h2 class="sect-h">In brief</h2>
     <p>${renderText(c.summary, null)}</p>
@@ -1906,6 +1920,11 @@ function renderCase(id) {
         <div class="cite">${renderText(r.citation, null)}</div><div>${renderText(r.note, null)}</div>
         <a class="xref" href="${esc(r.url)}" target="_blank" rel="noopener">Read source ↗</a></div>`).join('')}</div>
       </details>` : ''}
+    <h2 class="sect-h" id="case-review">Outside review</h2>
+    ${c.reviews?.length ? `<div class="tips">${c.reviews.map(r => `<div><b>${esc(r.reviewer)}</b>${r.standing ? `, ${esc(r.standing)}` : ''} <span class="tag">${esc(REVIEW_LABEL[r.assessment] || r.assessment)}</span> <span class="cite">${esc(r.date)} · ${esc(r.scope)}</span>
+        <div>${renderText(r.summary, null)}</div>${r.url ? `<a class="xref" href="${esc(r.url)}" target="_blank" rel="noopener">Read the review ↗</a>` : ''}</div>`).join('')}</div>`
+      : `<p class="cite">No outside scholar has reviewed this case yet. Its verdict is this site's research, checked only against the sources listed.</p>`}
+    ${reviewIssue(c.id)}
     <h2 class="sect-h">Verdict</h2>
     <p>${verdictPill(c.verdict)} ${esc((CV.verdict[c.verdict] || '').split(': ').slice(1).join(': '))} Confidence: ${esc(c.confidence)}.</p>
     ${(c.verdict_history || []).length > 1 ? `<div class="tablewrap"><table class="wtable"><thead><tr><th>Protocol</th><th>Verdict</th><th>Why</th></tr></thead><tbody>${c.verdict_history.map(h => `<tr><td>v${esc(h.protocol)}</td><td>${verdictPill(h.verdict)}<div class="cite">confidence ${esc(h.confidence || '')}</div></td><td>${esc(h.why)}</td></tr>`).join('')}</tbody></table></div>` : ''}
@@ -2464,8 +2483,8 @@ function buildPrompt(question, ents, ctx, mode, o = {}) {
   const cap = Math.max(full ? 1500 : 650, Math.min(full ? 9000 : 2600, Math.floor(budget / Math.max(1, ents.length))));
   const texts = ents.map(e => {
     let s = askHeader(e, full) + '\n\n' + askText(e, cap);
-    if (o.latin && e.ds.length) {
-      const lat = e.ds.map(n => latinText(n)).filter(Boolean).join(' ');
+    if (o.latin && latKeys(e).length) {
+      const lat = latKeys(e).map(n => latinText(n)).filter(Boolean).join(' ');
       if (lat) s += `\n\nLatin (DS ${dsRange(e.ds)}): ${lat.length > cap ? lat.slice(0, cap).replace(/\s+\S*$/, '') + ' …' : lat}`;
     }
     return s;
@@ -2669,7 +2688,7 @@ function renderEdition() {
       <div><a class="xref" href="${esc(SITE.url)}data/entries.json">entries.json</a> · every entry with its text, DS numbers, year, weight, grade, censure, cross-references and Roman Catechism chapters</div>
       <div><a class="xref" href="${esc(SITE.url)}data/crosswalk.csv">crosswalk.csv</a> · old and DS numbers, with how each pair was matched</div>
       <div><a class="xref" href="${esc(SITE.url)}data/weights.csv">weights.csv</a> · the hand-checked weight ranges and their notes</div>
-      <div><a class="xref" href="${esc(SITE.url)}data/latin.json">latin.json</a> · the Latin text by DS number, not proofread</div>
+      <div><a class="xref" href="${esc(SITE.url)}data/latin.json">latin.json</a> · the Latin text by DS number; passages that agree word for word with the 1911 printed edition say so</div>
       <div><a class="xref" href="${esc(SITE.url)}data/roman-catechism.json">roman-catechism.json</a> and <a class="xref" href="${esc(SITE.url)}data/guides.json">guides.json</a> · the Roman Catechism map and the guides</div>
     </div>
     <p style="font-size:.95rem;color:var(--muted)">The English translation's copyright status is uncertain; the data files carry the same text as the site.</p>` : ''}
@@ -2760,7 +2779,7 @@ function renderConcordance() {
   const st = cwStats();
   const chip = (f, label, n) => `<button class="chip" data-cwf="${f}" aria-pressed="${CW.f === f}">${label}<span>${fmt(n)}</span></button>`;
   view.innerHTML = `<div class="eyebrow">Index</div><h1 class="page-h">Old and new numbers</h1>
-    <p class="lede">This site uses the older Denzinger numbers, from before the 32nd edition of 1963. Most books now cite the numbers of Denzinger-Schönmetzer (DS), which Denzinger-Hünermann (DH) keeps for the same texts. Each entry below is paired with its DS number, and the Latin text can be shown under any entry.</p>
+    <p class="lede">This site uses the older Denzinger numbers, from before the 32nd edition of 1963. Most books now cite the numbers of Denzinger-Schönmetzer (DS), which Denzinger-Hünermann (DH) keeps unchanged for the same texts, so a DS number is also its DH number. DH numbers its texts after 1963 from 4000 on; this site does not give those, since it cites later documents by their own articles (<code>LG 25</code>). Each entry below is paired with its DS number, and the Latin text can be shown under any entry.</p>
     <form class="cmpbar" id="cwForm"><input id="cwQ" aria-label="Look up a number" placeholder="1839, or DS 3074"><button class="btn small primary" type="submit">Look up</button></form>
     <div class="jump" id="cwOut" hidden></div>
     <div class="tips" style="font-size:.92rem">

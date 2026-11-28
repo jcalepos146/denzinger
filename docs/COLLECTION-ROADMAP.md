@@ -6,6 +6,14 @@ All 16 Vatican II documents have document-level records and official complete-te
 
 Four existing preconciliar selections now have explicit full-source records: Rerum Novarum, Quas Primas, Mediator Dei and Humani Generis. Seven previously absent papal documents have external full-source records: Lumen Fidei, Sacramentum Caritatis, Salvifici Doloris, Vita Consecrata, Rosarium Virginis Mariae, Laudate Deum and Dilexit Nos.
 
+## Complete documents and selections
+
+**Held in full.** Lumen Gentium, Dei Verbum, Sacrosanctum Concilium, Gaudium et Spes and Dignitatis Humanae: every article, from the Holy See's English page, one entry per article. Footnotes and the promulgation formula are left out; chapter and section headings become the entries' topics. The splitting (`tools/sources/full_docs.py`) is strict: an article is recognised only when its number is the next expected, and a misprint on the official page (SC 87, printed "81.") is corrected and recorded. Each record's `completenessEvidence` says how the text was compared.
+
+**Selections.** Every other document after 1958 is a selection, as inherited from Neuner–Dupuis, *The Christian Faith*, or chosen because a guide or a continuity case cites it. A selection is not a judgment that the rest of the document matters less.
+
+**What is completed next.** A document is completed when (1) it is cited by a hand-checked weight, a disputed question or a continuity case often enough that readers need the context, (2) an official text exists that can be split article by article, and (3) its reuse has been considered. In that order: the remaining Vatican II documents with selections (Unitatis Redintegratio, Nostra Aetate, Ad Gentes, Apostolicam Actuositatem, Presbyterorum Ordinis, Orientalium Ecclesiarum), then the encyclicals cited most by the continuity cases (Veritatis Splendor, Evangelium Vitae, Humanae Vitae).
+
 ## Next bounded collections
 
 1. Review the identity and provenance of inferred source groups used most often by readers; correct ambiguous titles and dates against primary texts.

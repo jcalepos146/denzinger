@@ -44,7 +44,7 @@ LLMS = """# Eodem Sensu: Sources of Catholic Dogma
 
 - [entries.json]({url}data/entries.json): every entry: id, text, DS numbers, era, year, weight (kind of document), hand-checked grade with its reason, censure, cross-references.
 - [documents.json]({url}data/documents.json): source inventory, local coverage, provenance, review status and full-text links. An excerpt view is not a complete document.\n- [weights.csv]({url}data/weights.csv): the hand-checked grades and the reason for each.
-- [latin.json]({url}data/latin.json): the Latin text by DS number.
+- [latin.json]({url}data/latin.json): the Latin text by DS number, and the official Latin of the documents held complete after 1958 by article (LG25).
 - [guides.json]({url}data/guides.json): the disputed questions, the guide to documents since 1950, the doctrinal threads, and the principles of hermeneutics.
 - [continuity.json]({url}data/continuity.json): the hermeneutic of ecclesial continuity, a research layer: principles P1-P8 and 24 cases with propositions, contradiction matrices, provisional verdicts and evidence gaps. Not Church teaching.
 - A page for each entry: {url}n/<id>/
@@ -245,6 +245,8 @@ def check(d):
         if not isinstance(c.get('ds'), list) or not c['ds'] or not c.get('against') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', c.get('date', '')):
             P.add(where, 'each check needs "ds" (a list of DS numbers), "against" (the edition compared) and "date" (YYYY-MM-DD)')
             continue
+        if c.get('method', 'proofread') not in ('proofread', 'machine'):
+            P.add(where, '"method" is "proofread" (read by an editor) or "machine" (agreement found by tools/latin_compare.py)')
         for n in c['ds']:
             if str(n) not in d['latin']:
                 P.add(where, f'DS {n} has no Latin text to check')
@@ -298,12 +300,9 @@ def warnings(d, order):
     for e in E:
         if e.get('supplement'):
             continue
-        for m in REF_RE.finditer(' '.join(e['text'])):
-            if m.group(2):
-                continue
-            for n in NUM_RE.findall(m.group(4)):
-                if not resolve(n, by_id, by_base) and f'{e["id"]} n. {n}' not in KNOWN_NOTES:
-                    W.append(f'entry {e["id"]}: "n. {n}" points to no entry')
+        for n in denzinger_refs(e):
+            if not resolve(n, by_id, by_base) and f'{e["id"]} n. {n}' not in KNOWN_NOTES:
+                W.append(f'entry {e["id"]}: "n. {n}" points to no entry')
         for l in e.get('links', []):
             if not re.match(r'https?://[^\s/]+\.[^\s]+$', l.get('url', '')):
                 W.append(f'entry {e["id"]}: link "{l.get("url")}" is not a web address')
@@ -317,7 +316,7 @@ def warnings(d, order):
         if len(ids) > 1 and f'DS {n}' not in KNOWN_NOTES:
             W.append(f'DS {n} is given to more than one entry: {", ".join(sorted(ids))}')
     all_ds = {str(n) for e in E for n in e.get('ds', [])}
-    orphans = [n for n in d['latin'] if n not in all_ds]
+    orphans = [n for n in d['latin'] if n not in all_ds and n not in by_id]
     if orphans:
         W.append(f'{len(orphans)} Latin texts belong to no entry (DS {", ".join(orphans[:10])}{"…" if len(orphans) > 10 else ""})')
     h = curated_index(E, d['weights'], order)
@@ -328,6 +327,49 @@ def warnings(d, order):
     for s in d['since']:
         if not re.match(r'https://', s.get('url', '')):
             W.append(f'since1950.json, {s["id"]}: the official link should be https')
+    W += date_notes(d, by_id) + readme_notes(d)
+    return W
+
+
+MONTHS = {m: i for i, m in enumerate(('jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'), 1)}
+# entries whose source line rightly gives the date of another act than the catalogued document's
+KNOWN_DATES = {'LGNP', 'CCC2267', 'FSPR1'}
+
+
+def date_notes(d, by_id):
+    """A catalogued document's date should be the date its entries' source lines give."""
+    W = []
+    for r in d['document_metadata']:
+        for eid in r['entryIds'] if r.get('date') else []:
+            m = re.search(r'([A-Z][a-z]+)\.? (\d{1,2}), (\d{4})\]?\s*$', by_id[eid].get('source', ''))
+            mon = MONTHS.get(m.group(1)[:3].lower()) if m else None
+            if mon and eid not in KNOWN_DATES and f'{m.group(3)}-{mon:02d}-{int(m.group(2)):02d}' != r['date']:
+                W.append(f'entry {eid}: its source line dates it {m.group(0).strip(" ]")}, but documents.json ({r["id"]}) gives {r["date"]}')
+    return W
+
+
+def readme_notes(d):
+    """The counts stated in README.md, checked against the data so they cannot fall behind."""
+    path = os.path.join(ROOT, 'README.md')
+    if not os.path.exists(path):
+        return []
+    text = open(path, encoding='utf-8').read()
+    E = d['entries']
+    modern = {i for i, er in enumerate(d['eras']) if 1958 <= er['year'] and not er.get('appendix') and not er.get('supplement')}
+    facts = [
+        (r'\*\*The full text:\*\* (\d[\d,]*) entries', sum(1 for e in E if not e.get('supplement') and e['era'] not in modern), 'entries before 1958'),
+        (r'\*\*After 1958:\*\* (\d[\d,]*) entries', sum(1 for e in E if e['era'] in modern), 'entries after 1958'),
+        (r'checked by hand in (\d[\d,]*) ranges', len(d['weights']), 'hand-checked weight ranges'),
+        (r'\*\*Supplement:\*\* (\d[\d,]*) texts', sum(1 for e in E if e.get('supplement')), 'supplement texts'),
+        (r'(\d[\d,]*) doctrinal threads', len(d['threads']), 'doctrinal threads'),
+        (r'\*Since 1950\*, (\d[\d,]*) points', len(d['since']), 'Since 1950 items'),
+        (r'(\d[\d,]*) disputed questions', len(d['disputed']), 'disputed questions'),
+    ]
+    W = []
+    for pat, actual, what in facts:
+        for m in re.finditer(pat, text):
+            if int(m.group(1).replace(',', '')) != actual:
+                W.append(f'README.md says {m.group(1)} {what}; the data has {actual:,}')
     return W
 
 
@@ -357,6 +399,34 @@ def resolve(num, by_id, by_base):
         return None
 
 
+OFFICIAL_LATIN = 'The Holy See’s Latin text, from its page on vatican.va; footnote numbers left out; not proofread.'
+
+
+def latin_status(checks):
+    """The line under a Latin text: proofread by an editor, agreeing with a printed edition by machine, or neither."""
+    if not checks or not all(checks):
+        return 'Not yet proofread: as the source page gives it.'
+    c = checks[0]
+    if any(x.get('method') == 'machine' for x in checks):
+        return f'Agrees word for word with {esc(c["against"])}, compared by machine ({esc(c["date"])}); not yet proofread by an editor.'
+    return f'Proofread against {esc(c["against"])} ({esc(c["date"])}).'
+
+
+def denzinger_refs(e):
+    """The numbers in an entry's text that point to Denzinger entries ("see n. 1824").
+
+    After 1958 an entry cites the articles of its own and other documents ("Lumen Gentium, n. 8",
+    "n. 2267" of the Catechism), so there only an editorial "(cf. n. ...)" or "[see n. ...]" counts."""
+    text = ' '.join(e['text'])
+    modern = re.match(r'[A-Z]{2}', e['id'])
+    for m in REF_RE.finditer(text):
+        if m.group(2):
+            continue  # Kirch, Rouet de Journel etc. use their own numbers
+        if modern and not re.search(r'[(\[]\s*(?:cf\.|see)\s*$', text[:m.start(3)]):
+            continue
+        yield from NUM_RE.findall(m.group(4))
+
+
 def cross_refs(E):
     """Numbers an entry's text points to ("see n. 1824"), and the reverse."""
     by_id = {e['id']: e for e in E}
@@ -370,17 +440,10 @@ def cross_refs(E):
         if e.get('supplement'):
             continue
         found = []
-        text = ' '.join(e['text'])
-        modern = re.match(r'[A-Z]{2}', e['id'])
-        for m in REF_RE.finditer(text):
-            if m.group(2):
-                continue  # Kirch, Rouet de Journel etc. use their own numbers
-            if modern and re.search(r',\s*$', text[:m.start(3)]):
-                continue  # "Lumen Gentium, n. 8": an article of a named document, not a Denzinger number
-            for n in NUM_RE.findall(m.group(4)):
-                t = resolve(n, by_id, by_base)
-                if t and t != e['id'] and t not in found:
-                    found.append(t)
+        for n in denzinger_refs(e):
+            t = resolve(n, by_id, by_base)
+            if t and t != e['id'] and t not in found:
+                found.append(t)
         if found:
             cites[e['id']] = found
             for t in found:
@@ -433,6 +496,7 @@ def compact(d, order):
         if e.get('supplement'): f['sup'] = 1
         if e.get('links'): f['L'] = e['links']
         if e.get('ds'): f['x'] = e['ds']
+        elif e['id'] in d['latin']: f['lx'] = 1  # official Latin keyed by the article (LG25)
         if e.get('dsHow'): f['xh'] = e['dsHow']
         f['y'] = y if exact else -y
         if e['id'] in cited: f['cb'] = cited[e['id']]
@@ -444,7 +508,7 @@ def compact(d, order):
         if er.get('supplement'): o['sup'] = 1
         era_rows.append(o)
     cat = {k: v for k, v in d['catechism'].items()}
-    lc = {str(n): {'against': c['against'], 'date': c['date']} for c in d['latin_checked'] for n in c['ds']}
+    lc = {str(n): {'against': c['against'], 'date': c['date'], 'method': c.get('method', 'proofread')} for c in d['latin_checked'] for n in c['ds']}
     raw = {'eras': era_rows, 'entries': rows, 'books': d['books'], 'censures': d['censures'],
            'curated': d['weights'], 'quality': d['quality'], 'rc': cat, 'latinChecked': lc}
     return raw, {'h': h, 'cites': cites, 'cited': cited, 'rc': rc}
@@ -724,7 +788,7 @@ def entry_pages(d, raw, derived, out, url):
         genre = WEIGHT_LABEL['papal-teaching' if e['weight'] == 'papal' else e['weight']]
         tags = [f'<span class="pill">{esc(genre[0])}</span>', pill] if hk is not None else [pill]
         if ds:
-            tags.insert(0, f'<span class="dsno">{"cf. " if e.get("dsHow") == "series" else ""}DS {esc(ds_range(ds))}</span>')
+            tags.insert(0, f'<span class="dsno" title="Denzinger-Schönmetzer number, kept unchanged by Denzinger-Hünermann">{"cf. " if e.get("dsHow") == "series" else ""}DS/DH {esc(ds_range(ds))}</span>')
         if 'censure' in e:
             c = d['censures'][e['censure']]
             tags.append(f'<span class="cens">Censured as {esc(", ".join(c["w"]))}{", respectively" if c.get("r") else ""}</span>')
@@ -733,10 +797,10 @@ def entry_pages(d, raw, derived, out, url):
         parts.append('</div>\n')
         if ds:
             lat = ''.join(f'<p><span class="dsn">{esc(n)}</span>{esc(d["latin"][str(n)]) if str(n) in d["latin"] else "<i>The Latin page gives no text under this number.</i>"}</p>' for n in ds)
-            lc = [c for c in d['latin_checked'] if set(map(str, ds)) <= set(map(str, c['ds']))]
-            status = (f'Proofread against {esc(lc[0]["against"])} ({esc(lc[0]["date"])}).' if lc else
-                      'Not yet proofread: as the source page gives it.')
+            status = latin_status([next((c for c in d['latin_checked'] if str(n) in map(str, c['ds'])), None) for n in ds])
             parts.append(f'<details class="latin"><summary>Latin text · DS {esc(ds_range(ds))}</summary><div lang="la">{lat}</div><p class="lstat">{status}</p></details>\n')
+        elif eid in d['latin']:
+            parts.append(f'<details class="latin"><summary>Latin text · official</summary><div lang="la"><p>{esc(d["latin"][eid])}</p></div><p class="lstat">{OFFICIAL_LATIN}</p></details>\n')
         if hk is not None:
             w = weights[hk]
             rng = f' ({esc(n_label(w["from"]))}–{esc(disp_id(w["to"]))})' if w['to'] != w['from'] else ''
@@ -890,7 +954,7 @@ def open_data(d, raw, derived, out, url, built):
         ('entries.json', 'Every entry with its text, DS numbers, era, year, weight, hand-checked grade, censure, cross-references and Roman Catechism chapters.'),
         ('crosswalk.csv', 'Old number, DS number and how the pair was matched (printed, series = inferred, checked = by hand, none).'),
         ('weights.csv', 'The hand-checked weight ranges with the note on each.'),
-        ('latin.json', 'The Latin text by DS number, as the source page gives it (not proofread).'),
+        ('latin.json', 'The Latin text by DS number, as the source page gives it, with plain mistranscriptions corrected; see latin-checked in the reader data for passages that agree with the 1911 printed edition.'),
         ('roman-catechism.json', 'The chapters of the Roman Catechism with the entries matched to each.'),
         ('guides.json', 'Since 1950, the disputed questions, the doctrinal threads and the principles of hermeneutics.'),
         ('continuity.json', 'The hermeneutic of ecclesial continuity: principles P1-P8 and the 24 research cases with propositions, comparisons, verdicts and evidence gaps. A research layer, not Church teaching.'),

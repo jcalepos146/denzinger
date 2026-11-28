@@ -40,12 +40,13 @@ class SourceInventoryTests(unittest.TestCase):
         self.assertIn('LGNP',self.records['lg']['entryIds'])
 
     def test_unknown_extent_is_not_presented_as_complete(self):
-        self.assertTrue(all(r['coverage'] != 'full-text' for r in self.records.values()))
+        self.assertTrue(all(r.get('completenessEvidence') for r in self.records.values() if r['coverage'] == 'full-text'))
         self.assertTrue(all(r['review']['status']=='unreviewed' for r in self.records.values() if r['grouping']=='inferred'))
 
     def test_full_text_requires_evidence(self):
         data=copy.deepcopy(self.data)
         data['document_metadata'][0]['coverage']='full-text'
+        data['document_metadata'][0].pop('completenessEvidence',None)
         problems=Problems();validate_library(data,self.order,problems)
         self.assertTrue(any('completenessEvidence' in p for p in problems))
 
