@@ -1776,6 +1776,12 @@ function contGraph() {
     <div class="tablewrap"><table class="wtable"><thead><tr><th>Relation</th><th>Count</th></tr></thead><tbody>${types.map(t => `<tr><td>${edgeLegend([t])}</td><td>${counts[t] || 0}</td></tr>`).join('')}</tbody></table></div>
     <details class="cdetails"><summary>Cases that share texts (${shared.length} pairs)</summary><div class="tips">${shared.map(([a, b, n, rel]) => `<div><a href="#case-${a.id}">${a.id}</a> and <a href="#case-${b.id}">${b.id}</a>: ${n.length ? n.map(r => esc(nlab(r))).join(', ') : ''}${rel.length ? `${n.length ? '; ' : ''}disputed: ${rel.map(x => esc((DISP_BY_ID.get(x) || {}).title || x)).join(', ')}` : ''}</div>`).join('')}</div></details>`;
 }
+const REVIEW_LABEL = { agrees: 'agrees with the verdict', disagrees: 'disagrees with the verdict', mixed: 'agrees in part', comments: 'comments' };
+function reviewIssue(caseId) {
+  if (!PAGES || !SITE.repo) return '';
+  const q = new URLSearchParams({ template: 'scholarly-review.yml', title: `Review of case ${caseId}`, case: caseId });
+  return `<p><a class="xref" href="https://github.com/${SITE.repo}/issues/new?${q.toString()}" target="_blank" rel="noopener">Offer a scholarly review of this case ↗</a></p>`;
+}
 function sourceIssue(caseId, what) {
   if (!PAGES || !SITE.repo) return '';
   const q = new URLSearchParams({ template: 'research-source.yml', title: `Source for ${caseId || 'protocol'}: ${what}`.slice(0, 120), case: caseId || '', item: what });
@@ -1861,7 +1867,7 @@ function renderCase(id) {
     <h1 class="page-h">${esc(c.id)}. ${esc(c.title)}</h1>
     ${SEALED_TARGETS.has('case-' + c.id) ? '<div class="cnotice" role="note"><b>Sealed research, open in this tab only.</b> Untested and not for citation. <a href="#sealed">Lock it again</a>.</div>' : ''}
     <div class="cnotice" role="note"><b>${c.provisional ? 'Provisional research verdict' : 'Research verdict'} of this site, not Church teaching.</b> ${c.hard_gate ? 'The synthesis tested here is a novel and disputed theological hypothesis (label N), not an official interpretation.' : 'Verdicts and confidence describe the state of the research, not the authority of any text.'}</div>
-    <div class="doc cdoc" style="border:0;padding-top:.2rem"><div class="meta">${verdictPill(c.verdict)}<span>confidence ${esc(c.confidence)}</span><span>stage ${c.stage} of 11 ${stageBar(c.stage)}</span><span>${c.source_verified ? 'primary sources verified' : 'primary source review incomplete'}</span><span>last reviewed ${esc(c.last_reviewed)}</span></div>
+    <div class="doc cdoc" style="border:0;padding-top:.2rem"><div class="meta">${verdictPill(c.verdict)}<span>confidence ${esc(c.confidence)}</span><span>stage ${c.stage} of 11 ${stageBar(c.stage)}</span><span>${c.source_verified ? 'primary sources verified' : 'primary source review incomplete'}</span><span>last reviewed ${esc(c.last_reviewed)}</span><span>${c.reviews?.length ? `<a href="#case-${esc(c.id)}">outside reviews: ${c.reviews.length}</a>` : 'no outside review yet'}</span></div>
     <p class="q">${esc(c.question)}</p></div>
     <h2 class="sect-h">In brief</h2>
     <p>${renderText(c.summary, null)}</p>
@@ -1914,6 +1920,11 @@ function renderCase(id) {
         <div class="cite">${renderText(r.citation, null)}</div><div>${renderText(r.note, null)}</div>
         <a class="xref" href="${esc(r.url)}" target="_blank" rel="noopener">Read source ↗</a></div>`).join('')}</div>
       </details>` : ''}
+    <h2 class="sect-h" id="case-review">Outside review</h2>
+    ${c.reviews?.length ? `<div class="tips">${c.reviews.map(r => `<div><b>${esc(r.reviewer)}</b>${r.standing ? `, ${esc(r.standing)}` : ''} <span class="tag">${esc(REVIEW_LABEL[r.assessment] || r.assessment)}</span> <span class="cite">${esc(r.date)} · ${esc(r.scope)}</span>
+        <div>${renderText(r.summary, null)}</div>${r.url ? `<a class="xref" href="${esc(r.url)}" target="_blank" rel="noopener">Read the review ↗</a>` : ''}</div>`).join('')}</div>`
+      : `<p class="cite">No outside scholar has reviewed this case yet. Its verdict is this site's research, checked only against the sources listed.</p>`}
+    ${reviewIssue(c.id)}
     <h2 class="sect-h">Verdict</h2>
     <p>${verdictPill(c.verdict)} ${esc((CV.verdict[c.verdict] || '').split(': ').slice(1).join(': '))} Confidence: ${esc(c.confidence)}.</p>
     ${(c.verdict_history || []).length > 1 ? `<div class="tablewrap"><table class="wtable"><thead><tr><th>Protocol</th><th>Verdict</th><th>Why</th></tr></thead><tbody>${c.verdict_history.map(h => `<tr><td>v${esc(h.protocol)}</td><td>${verdictPill(h.verdict)}<div class="cite">confidence ${esc(h.confidence || '')}</div></td><td>${esc(h.why)}</td></tr>`).join('')}</tbody></table></div>` : ''}

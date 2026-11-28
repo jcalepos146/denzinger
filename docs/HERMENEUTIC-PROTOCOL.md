@@ -66,6 +66,17 @@ Test the wording of a decree separately from its occasion and its application to
 
 When a change affects the method, record the earlier test and apply the revised test to the case. Preserve the previous verdict and show the effect of the change.
 
+## Outside review
+
+Every verdict is the site's own until a scholar outside the project has examined it. A case records each outside review in `reviews[]`: `reviewer`, `standing` (optional), `date`, `scope` (what was examined), `assessment` (`agrees`, `disagrees`, `mixed` or `comments`, about the site's verdict), `summary` (the reviewer's words), `url` (optional, HTTPS) and `consent: true`. The build refuses a review without consent or without its summary.
+
+1. A reviewer offers a review with the **Review a continuity case** form, linked from each case page, or by writing to the editor.
+2. The editor records the summary as written, without softening a disagreement, and adds a `log` line.
+3. If the review shows an error of fact or a missed source, the case is revised under "Working on a case". A changed verdict keeps the earlier one in `verdict_history`.
+4. A review is not an endorsement by the reviewer's institution, and a favourable review does not make a verdict Church teaching.
+
+Secondary scholarship read for a case goes in `research_sources[]` (title, role, citation, note, HTTPS link). Include the strongest work against the site's reading, and say in `role` which side it argues.
+
 ## The regression subset
 
 The ten cases of the earlier guide *Reading a condemnation* (`READING_CASES` in `app.js`) are kept unchanged and listed in `regression`, with the new cases that take them further. Eckhart, Fénelon and Rosmini have no new case yet.

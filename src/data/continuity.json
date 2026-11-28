@@ -3414,10 +3414,30 @@
     {
      "date": "2026-11-28",
      "change": "Checked that the site’s excerpt of DH 1 includes the sentence on traditional doctrine and quoted it. Added the relevant passages of Benedict XVI’s address of 22 December 2005 to the collection."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis, including work that argues against the site's reading."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "J. T. Noonan, Development in Moral Doctrine",
+     "role": "Historical argument that the teaching changed (against the site's reading)",
+     "citation": "Theological Studies 54 (1993), pp. 662–677, the section on religious freedom, pp. 667–669.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/54.4.3.pdf",
+     "note": "Noonan sets out more than twelve centuries of support for coercing heretics, records that Leo XIII condemned religious liberty, and reads Dignitatis Humanae as a change of moral doctrine rather than an application of one principle."
+    },
+    {
+     "title": "A. Dulles, Development or Reversal?",
+     "role": "Review of Noonan arguing for development, not reversal (supports the site's reading)",
+     "citation": "First Things, October 2005, reviewing J. T. Noonan, A Church That Can and Cannot Change (2005).",
+     "url": "https://www.firstthings.com/article/2005/10/development-or-reversal",
+     "note": "Dulles reads the change as an adaptation to a pluralist society in which the principle against coercing consciences stays constant, and argues that the nineteenth-century popes condemned anticlerical laicism rather than every system of religious liberty."
+    }
+   ]
   },
   {
    "id": "B2",
@@ -4948,6 +4968,10 @@
     {
      "date": "2026-11-28",
      "change": "Read the Congregation’s letter of 1 August 2018 on vatican.va, nos. 1–10; nos. 7–8 frame the revision as a development in continuity and explain the earlier teaching by its circumstances. Verdict unchanged: the letter does not decide whether the penalty is wrong in its object."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -4957,6 +4981,15 @@
      "question": "Does the Congregation frame the revision as an application or as a new moral norm?",
      "finding": "Neither term is used. The letter calls it an authentic development not in contradiction with prior teaching (no. 8) and explains the earlier acceptance by changed penal understanding and conditions; it grounds inadmissibility in dignity together with those conditions (no. 7).",
      "test": "The objection reads \"attack on dignity\" as naming an intrinsic evil. Test whether the letter’s explanation of the earlier teaching by circumstances is compatible with that reading; the letter does not settle it."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "A. Dulles, Catholicism and Capital Punishment",
+     "role": "Theological argument that the principle is unchanged (supports the site's hypothesis; written before 2018)",
+     "citation": "First Things 112 (April 2001), pp. 30–35.",
+     "url": "https://firstthings.com/?p=24983",
+     "note": "Dulles argues that the magisterium has never advocated unqualified abolition and treats John Paul II's opposition as a prudential application of an unchanged principle. The essay predates the 2018 revision of Catechism 2267, which the case must still test against it."
     }
    ]
   },
@@ -5127,10 +5160,30 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis, including work that argues against the site's reading."
     }
    ],
-   "last_reviewed": "2026-11-18",
-   "gate": null
+   "last_reviewed": "2026-11-28",
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "J. T. Noonan, Development in Moral Doctrine",
+     "role": "Historical argument that the teaching changed (against the site's reading)",
+     "citation": "Theological Studies 54 (1993), pp. 662–664, on usury.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/54.4.3.pdf",
+     "note": "Noonan argues that profit on a loan was once the mortal sin of usury and that today a just title to profit is simply assumed, so that the old rule survives only if it is read very narrowly."
+    },
+    {
+     "title": "A. Dulles, Development or Reversal?",
+     "role": "Review of Noonan arguing for development, not reversal (supports the site's reading)",
+     "citation": "First Things, October 2005, reviewing J. T. Noonan, A Church That Can and Cannot Change (2005).",
+     "url": "https://www.firstthings.com/article/2005/10/development-or-reversal",
+     "note": "Dulles accepts Noonan's history of usury but reads the allowance of compensation to lenders as a refinement of the old teaching, noting that unjust or exorbitant interest is still condemned."
+    }
+   ]
   },
   {
    "id": "C3",
@@ -5323,10 +5376,30 @@
     {
      "date": "2026-11-28",
      "change": "Read Romanus Pontifex and the operative clause of Dum diversas in Davenport (1917). The grant of perpetual servitude is confirmed in its wording and extends to infidels and enemies of Christ wherever they are; the narrative of Dum diversas is still to be read. Verdict unchanged."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis, including work that argues against the site's reading."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "J. T. Noonan, Development in Moral Doctrine",
+     "role": "Historical argument that the teaching changed (against the site's reading)",
+     "citation": "Theological Studies 54 (1993), pp. 665–667, on slavery.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/54.4.3.pdf",
+     "note": "Noonan argues that the Church long accepted slavery as an institution, that Gregory XVI's In supremo apostolatus (1839) condemned the trade without clearly reaching sales by owners, and that the Holy Office in 1866 held the buying and selling of slaves not contrary to natural law (Collectanea I, n. 1293)."
+    },
+    {
+     "title": "A. Dulles, Development or Reversal?",
+     "role": "Review of Noonan arguing for development, not reversal (supports the site's reading)",
+     "citation": "First Things, October 2005, reviewing J. T. Noonan, A Church That Can and Cannot Change (2005).",
+     "url": "https://www.firstthings.com/article/2005/10/development-or-reversal",
+     "note": "Dulles argues that no pope or council condemned slavery as such in absolute terms, and distinguishes, after Maritain, absolute bondage, never justifiable, from milder servitude that declined gradually."
+    }
+   ]
   },
   {
    "id": "C4",
@@ -5512,10 +5585,23 @@
     {
      "date": "2026-11-28",
      "change": "Read Responsa 86 in MGH Epistolae VI, p. 595, and law 25 of Ad extirpanda in the Turin Bullarium III, p. 556, from the page images. Nicholas I rejects coerced confession on moral grounds; Innocent IV binds magistrates to compel confession, short of mutilation and death, by analogy with thieves, without naming torture. Added the comparison between them. Verdict unchanged."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "J. Blötzer, Inquisition",
+     "role": "Historical survey (Catholic Encyclopedia, 1910)",
+     "citation": "The Catholic Encyclopedia VIII (New York, 1910), section on torture.",
+     "url": "https://www.newadvent.org/cathen/08026a.htm",
+     "note": "Blötzer reads Ad extirpanda (15 May 1252) as the first papal authorisation of torture, notes its limit citra membri diminutionem et mortis periculum, and records its confirmation by Alexander IV (30 November 1259) and Clement IV (3 November 1265), the reissues the case names as its next source."
+    }
+   ]
   },
   {
    "id": "C5",
@@ -6221,9 +6307,13 @@
     {
      "date": "2026-11-18",
      "change": "Checked the two replies, the conciliar judgment and acclamations, the published Latin and Greek confirmation and Leo II’s letter to the Spanish bishops. Applied the criteria in Pastor aeternus."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "evidence_reviews": [
     {
@@ -6240,6 +6330,15 @@
      "question": "Do the letters meet Vatican I’s conditions?",
      "finding": "The letters address a doctrinal dispute and direct bishops. Their stated aim and audience give no evidence of a definition of doctrine to be held by the whole Church.",
      "test": "Apply the criteria to the stated action and addressees. The doctrinal subject and the pope’s official capacity do not establish the form or universal scope of a definition."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "J. Chapman, Pope Honorius I",
+     "role": "Historical study (Catholic Encyclopedia, 1910)",
+     "citation": "The Catholic Encyclopedia VII (New York, 1910).",
+     "url": "https://www.newadvent.org/cathen/07452b.htm",
+     "note": "Chapman gives Leo II's confirmation, in which Honorius is anathematized for having permitted the purity of the Apostolic Church to be polluted, treats the confirmation rather than the council's decree as decisive, and surveys the later controversies, including Hefele's change of view after 1870."
     }
    ]
   },
@@ -6377,10 +6476,23 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis."
     }
    ],
-   "last_reviewed": "2026-11-18",
-   "gate": null
+   "last_reviewed": "2026-11-28",
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "J. P. Kirsch, Pope John XXII",
+     "role": "Historical survey (Catholic Encyclopedia, 1910)",
+     "citation": "The Catholic Encyclopedia VIII (New York, 1910).",
+     "url": "https://www.newadvent.org/cathen/08431a.htm",
+     "note": "Kirsch records that John XXII taught in his sermons that the blessed do not see God before the Last Judgment, that he told the King of France the question was open while the Holy See had not decided it, and that the Paris theologians answered that the pope had given only a personal opinion."
+    }
+   ]
   },
   {
    "id": "D4",
@@ -6551,10 +6663,23 @@
     {
      "date": "2026-11-28",
      "change": "Read §11 of the 1998 commentary on vatican.va. It places Apostolicae curae among truths connected to revelation by historical necessity, to be held definitively. The passage is now in the collection and d4-cdf quotes it."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added secondary scholarship to the sources for the synthesis."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "S. F. Smith, Anglican Orders",
+     "role": "Historical and theological survey (Catholic Encyclopedia, 1907)",
+     "citation": "The Catholic Encyclopedia I (New York, 1907).",
+     "url": "https://www.newadvent.org/cathen/01491a.htm",
+     "note": "Smith sets out the arguments over the Edwardine Ordinal on both sides, the practice of reordaining convert clergy from Mary's reign onward, and Leo XIII's decision in Apostolicae curae, which he dates by its publication, 18 September 1896."
+    }
+   ]
   },
   {
    "id": "D5",

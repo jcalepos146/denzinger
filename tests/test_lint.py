@@ -52,6 +52,16 @@ class LintTests(unittest.TestCase):
         self.assertTrue(B.latin_status([editor]).startswith('Proofread'))
         self.assertIn('Not yet', B.latin_status([machine, None]))
 
+    def test_an_outside_review_needs_consent_and_a_summary(self):
+        d = copy.deepcopy(self.data)
+        case = next(c for c in d['continuity']['cases'] if c['id'] == 'C4')
+        case['reviews'] = [{'reviewer': 'A. Scholar', 'date': '2026-11-28', 'scope': 'whole case', 'assessment': 'disagrees', 'summary': 'x'}]
+        _, problems = B.check(d)
+        self.assertTrue(any('consent' in p for p in problems))
+        case['reviews'][0]['consent'] = True
+        _, problems = B.check(d)
+        self.assertFalse(any('outside review' in p for p in problems))
+
 
 if __name__ == '__main__':
     unittest.main()

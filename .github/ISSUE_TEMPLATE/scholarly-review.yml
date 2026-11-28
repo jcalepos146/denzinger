@@ -1,0 +1,68 @@
+name: Review a continuity case
+description: An assessment of one of the continuity research cases by a theologian, historian or canonist, for publication on the case page.
+title: "Review of case "
+labels: ["outside review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The continuity cases are this site's research, not Church teaching. An outside review is recorded on the case page with your name, your standing, the date, what you reviewed and a summary in your words. A review that disagrees with the site's verdict is as welcome as one that agrees, and is published the same way.
+  - type: input
+    id: case
+    attributes:
+      label: Which case?
+      description: A1 to D6. Filled in when you come from the site.
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Your name, as it should appear
+    validations:
+      required: true
+  - type: input
+    id: standing
+    attributes:
+      label: Your standing
+      description: For example "Professor of Church History, University of …" or "Doctoral candidate in canon law". Leave empty if you prefer.
+  - type: input
+    id: scope
+    attributes:
+      label: What you reviewed
+      description: For example "the whole case", "the propositions and matrix", "the reading of Ad extirpanda only".
+    validations:
+      required: true
+  - type: dropdown
+    id: assessment
+    attributes:
+      label: Your assessment of the site's verdict
+      options:
+        - agrees
+        - disagrees
+        - mixed
+        - comments
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary for the case page
+      description: A few sentences in your own words. Cite the sources your judgment rests on.
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Detailed comments (optional)
+      description: Errors of fact, sources the case missed, or a better reading. These guide revisions; only the summary is published unless you link a longer review.
+  - type: input
+    id: url
+    attributes:
+      label: Link to a longer review (optional, https)
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication
+      options:
+        - label: I agree that my name, standing, scope, assessment and summary are published on the case page.
+          required: true
