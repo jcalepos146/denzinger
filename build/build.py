@@ -298,12 +298,9 @@ def warnings(d, order):
     for e in E:
         if e.get('supplement'):
             continue
-        for m in REF_RE.finditer(' '.join(e['text'])):
-            if m.group(2):
-                continue
-            for n in NUM_RE.findall(m.group(4)):
-                if not resolve(n, by_id, by_base) and f'{e["id"]} n. {n}' not in KNOWN_NOTES:
-                    W.append(f'entry {e["id"]}: "n. {n}" points to no entry')
+        for n in denzinger_refs(e):
+            if not resolve(n, by_id, by_base) and f'{e["id"]} n. {n}' not in KNOWN_NOTES:
+                W.append(f'entry {e["id"]}: "n. {n}" points to no entry')
         for l in e.get('links', []):
             if not re.match(r'https?://[^\s/]+\.[^\s]+$', l.get('url', '')):
                 W.append(f'entry {e["id"]}: link "{l.get("url")}" is not a web address')
@@ -328,6 +325,49 @@ def warnings(d, order):
     for s in d['since']:
         if not re.match(r'https://', s.get('url', '')):
             W.append(f'since1950.json, {s["id"]}: the official link should be https')
+    W += date_notes(d, by_id) + readme_notes(d)
+    return W
+
+
+MONTHS = {m: i for i, m in enumerate(('jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'), 1)}
+# entries whose source line rightly gives the date of another act than the catalogued document's
+KNOWN_DATES = {'LGNP', 'CCC2267', 'FSPR1'}
+
+
+def date_notes(d, by_id):
+    """A catalogued document's date should be the date its entries' source lines give."""
+    W = []
+    for r in d['document_metadata']:
+        for eid in r['entryIds'] if r.get('date') else []:
+            m = re.search(r'([A-Z][a-z]+)\.? (\d{1,2}), (\d{4})\]?\s*$', by_id[eid].get('source', ''))
+            mon = MONTHS.get(m.group(1)[:3].lower()) if m else None
+            if mon and eid not in KNOWN_DATES and f'{m.group(3)}-{mon:02d}-{int(m.group(2)):02d}' != r['date']:
+                W.append(f'entry {eid}: its source line dates it {m.group(0).strip(" ]")}, but documents.json ({r["id"]}) gives {r["date"]}')
+    return W
+
+
+def readme_notes(d):
+    """The counts stated in README.md, checked against the data so they cannot fall behind."""
+    path = os.path.join(ROOT, 'README.md')
+    if not os.path.exists(path):
+        return []
+    text = open(path, encoding='utf-8').read()
+    E = d['entries']
+    modern = {i for i, er in enumerate(d['eras']) if 1958 <= er['year'] and not er.get('appendix') and not er.get('supplement')}
+    facts = [
+        (r'\*\*The full text:\*\* (\d[\d,]*) entries', sum(1 for e in E if not e.get('supplement') and e['era'] not in modern), 'entries before 1958'),
+        (r'\*\*After 1958:\*\* (\d[\d,]*) entries', sum(1 for e in E if e['era'] in modern), 'entries after 1958'),
+        (r'checked by hand in (\d[\d,]*) ranges', len(d['weights']), 'hand-checked weight ranges'),
+        (r'\*\*Supplement:\*\* (\d[\d,]*) texts', sum(1 for e in E if e.get('supplement')), 'supplement texts'),
+        (r'(\d[\d,]*) doctrinal threads', len(d['threads']), 'doctrinal threads'),
+        (r'\*Since 1950\*, (\d[\d,]*) points', len(d['since']), 'Since 1950 items'),
+        (r'(\d[\d,]*) disputed questions', len(d['disputed']), 'disputed questions'),
+    ]
+    W = []
+    for pat, actual, what in facts:
+        for m in re.finditer(pat, text):
+            if int(m.group(1).replace(',', '')) != actual:
+                W.append(f'README.md says {m.group(1)} {what}; the data has {actual:,}')
     return W
 
 
@@ -357,6 +397,21 @@ def resolve(num, by_id, by_base):
         return None
 
 
+def denzinger_refs(e):
+    """The numbers in an entry's text that point to Denzinger entries ("see n. 1824").
+
+    After 1958 an entry cites the articles of its own and other documents ("Lumen Gentium, n. 8",
+    "n. 2267" of the Catechism), so there only an editorial "(cf. n. ...)" or "[see n. ...]" counts."""
+    text = ' '.join(e['text'])
+    modern = re.match(r'[A-Z]{2}', e['id'])
+    for m in REF_RE.finditer(text):
+        if m.group(2):
+            continue  # Kirch, Rouet de Journel etc. use their own numbers
+        if modern and not re.search(r'[(\[]\s*(?:cf\.|see)\s*$', text[:m.start(3)]):
+            continue
+        yield from NUM_RE.findall(m.group(4))
+
+
 def cross_refs(E):
     """Numbers an entry's text points to ("see n. 1824"), and the reverse."""
     by_id = {e['id']: e for e in E}
@@ -370,17 +425,10 @@ def cross_refs(E):
         if e.get('supplement'):
             continue
         found = []
-        text = ' '.join(e['text'])
-        modern = re.match(r'[A-Z]{2}', e['id'])
-        for m in REF_RE.finditer(text):
-            if m.group(2):
-                continue  # Kirch, Rouet de Journel etc. use their own numbers
-            if modern and re.search(r',\s*$', text[:m.start(3)]):
-                continue  # "Lumen Gentium, n. 8": an article of a named document, not a Denzinger number
-            for n in NUM_RE.findall(m.group(4)):
-                t = resolve(n, by_id, by_base)
-                if t and t != e['id'] and t not in found:
-                    found.append(t)
+        for n in denzinger_refs(e):
+            t = resolve(n, by_id, by_base)
+            if t and t != e['id'] and t not in found:
+                found.append(t)
         if found:
             cites[e['id']] = found
             for t in found:
