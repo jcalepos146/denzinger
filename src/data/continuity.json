@@ -755,7 +755,7 @@
    "development": "Orange II and Trent teach the priority of grace for faith and justification. Trent affirms the reality of free cooperation, the possibility of refusing divine inspiration and the communication of Christ’s merits. Catechism §605 reiterates that Christ died for everyone.",
    "hypothesis": "A genuinely universal atonement and a particular reception of its benefits agree with Trent and the fifth censure. This point can be shared by hypothetical universalism when it means that Christ’s death was truly offered for all. Its wider account of how grace is given and received must be tested separately.",
    "objection": "A theory may grant that the sacrifice has infinite value while holding that it was offered only for the elect. It may also call reception conditional while restricting justifying grace to the finally predestined. Either move would affect the claimed agreement with Trent. On the grace side, an account of infallible efficacy still has to explain how the act remains free.",
-   "rebuttal": "The test is whether all are included in the saving scope of Christ’s death and whether receipt of its merits is a further claim. Davenant’s distinction between universal sufficiency by divine ordination and an application through faith illustrates that first distinction. Trent separately requires prevenient grace, real cooperation and the possibility of refusal. Canon 17 rejects the restriction of justifying grace to the predestined in the stated sense, and chapter 15 says that justifying grace can be lost. Infallible efficacy can be compared with the third proposition only after the proposed kind of necessity is identified.",
+   "rebuttal": "The test is whether all are included in the saving scope of Christ’s death and whether receipt of its merits is a further claim. Davenant’s distinction between universal sufficiency by divine ordination and an application through faith illustrates that first distinction. The application of Davenant’s account to the fifth censure is the site’s own comparison. Lynch’s study establishes the structure of Davenant’s account and leaves Trent and the Jansenist censures outside its scope. Trent separately requires prevenient grace, real cooperation and the possibility of refusal. Canon 17 rejects the restriction of justifying grace to the predestined in the stated sense, and chapter 15 says that justifying grace can be lost. Infallible efficacy can be compared with the third proposition only after the proposed kind of necessity is identified.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 11,
@@ -800,9 +800,13 @@
     {
      "date": "2026-11-18",
      "change": "Checked Cum occasione and Alexander VII’s confirmation in the Latin Bullarium. Corrected the date and restored dumtaxat in the English fifth censure. Added Trent on the scope and reception of the atonement and the comparisons for propositions 3 and 4."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Identified the comparison between Davenant and the fifth censure as the site’s inference and added Lynch."
     }
    ],
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "gate": null,
    "research_sources": [
     {
@@ -825,6 +829,13 @@
      "citation": "Augustinus, Louvain (1640), vol. III, De gratia Christi Salvatoris III.21, especially cols. 381–382.",
      "url": "https://digital.ub.uni-paderborn.de/download/pdf/893411.pdf",
      "note": "Jansenius reports the explanation that Christ paid a sufficient price for all. He then says that offering a ransom for someone implies directing it to that person’s liberation, and the direction cannot be in vain. He reads all as the Church throughout the world, drawn from every kind of person."
+    },
+    {
+     "title": "M. J. Lynch, John Davenant's Hypothetical Universalism",
+     "role": "Historical study of hypothetical universalism (supports the site's comparison; does not discuss the Catholic censures)",
+     "citation": "Oxford: Oxford University Press, 2021. DOI 10.1093/oso/9780197555149.001.0001.",
+     "url": "https://academic.oup.com/book/39281",
+     "note": "Lynch places Davenant in an Augustinian line built on the formula that Christ died sufficiently for all and effectually for the elect, and traces it from the early Church through Gottschalk to the seventeenth century. The book does not discuss Jansenism or Trent, so the link to the fifth censure remains the site's own inference."
     }
    ],
    "evidence_reviews": [
@@ -1011,8 +1022,8 @@
    "contingency": "The formulary was a disciplinary measure and has lapsed. The judgment of fact is not contingent in that way.",
    "development": "The category was clarified, not changed, by the 1998 commentary.",
    "hypothesis": "Ad sacram is a judgment of dogmatic fact, binding with definitive assent according to the common theological reading, and consistent with the 1998 commentary. (T)",
-   "objection": "Whether a sentence is in a book, and in what sense its author meant it, is a historical question that revelation does not contain. To demand interior assent to it is to extend the Church's protection beyond faith and morals (P7). Modern historians also argue that some propositions are not verbatim in the Augustinus.",
-   "rebuttal": "Alexander VII affirms that the propositions come from the book and names Jansenius’s intended sense. Clement XI explicitly requires rejection of the condemned sense even in the heart. That establishes the practical obligation. How the propositions were formulated, where their sense is found in the book, and the precise theological grade of the attribution require their own evidence.",
+   "objection": "The objection has two parts. First, the five propositions do not all appear word for word in Augustinus. Second, Ceyssens and Tans argue that the book’s intended teaching is Augustine’s orthodox sense. Even if the Church can judge the doctrinal sense of a book under P7, identifying that sense and identifying it as heterodox are distinct judgments.",
+   "rebuttal": "Coghlan’s account addresses the first objection: the relevant dogmatic fact concerns the book’s doctrinal sense, so literal occurrence is unnecessary. Alexander VII identifies the intended sense and Clement XI explicitly requires its rejection in the heart. These acts establish a practical obligation. Whether the sense in dispute is Augustine’s and what grade of assent attaches to this particular judgment remain open.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 11,
@@ -1030,7 +1041,7 @@
    ],
    "next_source": "Read the passages in Augustinus bearing on the first four propositions beside the submissions to Rome and the papal acts.",
    "audio": {
-    "taught": "Alexander VII declared that the five condemned propositions really are in Jansen's book and were condemned in the sense he meant. Clement XI added that keeping a respectful silence about this is not enough.",
+    "taught": "Alexander VII attributed the condemned propositions to Jansen’s book and identified the sense in which they were condemned. Clement XI then ruled that respectful silence was insufficient.",
     "authority": "Papal constitutions; a formulary of submission imposed by law. The judgment is what theologians call a dogmatic fact.",
     "permanence": "Permanent, on the common view: that the Church can judge which books teach a condemned doctrine. Lapsed: the obligation to sign the formulary."
    },
@@ -1061,6 +1072,10 @@
     {
      "date": "2026-11-28",
      "change": "Added the commentary’s list of examples (§11) to the collection and quoted the reference to dogmatic facts from it."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added scholarship and distinguished the issue of verbatim wording from the dispute over the book’s doctrinal sense."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -1080,6 +1095,43 @@
      "question": "How does the fifth proposition relate to Jansenius’s argument?",
      "finding": "Jansenius sets out the sufficient-price reading and then argues that Christ’s offering for someone is directed to that person’s liberation. He reads all as the worldwide Church. This gives a textual basis for comparing his argument with the restricted sense in Innocent X’s censure.",
      "test": "Read both parts of the chapter. Distinguish the unlimited worth Jansenius reports from his explanation of whom the offering was directed to save. Check the wording of the submitted proposition before judging how closely it follows the book."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "D. Coghlan, Dogmatic Facts",
+     "role": "Theological account of dogmatic facts (supports the site's reading)",
+     "citation": "The Catholic Encyclopedia V (New York, 1909).",
+     "url": "https://www.newadvent.org/cathen/05092a.htm",
+     "note": "Coghlan separates the authorship of a book, which the Church cannot define, from its doctrinal sense, which it can judge by ordinary rules of interpretation, and holds that such judgments require internal assent. He admits that theologians disagree on whether the assent is divine or ecclesiastical faith and on how certain the infallibility is. On his account the fact that matters is the heterodox sense of the book, not whether every sentence is printed in it."
+    },
+    {
+     "title": "Jansenius and Jansenism",
+     "role": "Reference article on the formulary and respectful silence (supports the site's reading)",
+     "citation": "The Catholic Encyclopedia, New Advent online edition; the page gives no author, volume or year.",
+     "url": "https://www.newadvent.org/cathen/08285a.htm",
+     "note": "The article treats Arnauld's distinction of right and fact, and his respectful silence, as an expedient that denied the Church's doctrinal authority. It reports that the formulary of Alexander VII demanded sincere condemnation, and that the Jansenists wrongly read the Peace of Clement IX (1669) as accepting their distinction."
+    },
+    {
+     "title": "B. Neveu, Juge suprême et docteur infaillible",
+     "role": "Historical argument that the formulary confused government with teaching (against the site's reading)",
+     "citation": "Mélanges de l'École française de Rome. Moyen-Âge, Temps modernes 93/1 (1981), pp. 215–275 (in French). DOI 10.3406/mefr.1981.2594.",
+     "url": "https://www.persee.fr/doc/mefr_0223-5110_1981_num_93_1_2594",
+     "note": "Neveu argues that from 1643 to 1794 theologians often merged the pope's powers of government and of teaching, so that primacy of jurisdiction seemed to carry infallibility with it. He reads the quarrel over right and fact as exposing this confusion between the pope as supreme judge and as infallible teacher. On this reading the formulary may express binding church law more than a definitive act of teaching."
+    },
+    {
+     "title": "N. Piqué, Arnauld, Rome et la tradition: l'enjeu historique de la distinction du fait et du droit",
+     "role": "Intellectual history of the distinction of right and fact (complicates the site's reading)",
+     "citation": "Pp. 169–184 (in French), published by the Société des Amis de Port-Royal; probably Chroniques de Port-Royal, issue and year to be confirmed.",
+     "url": "https://www.amisdeportroyal.org/societe/wp-content/uploads/2017/04/130-_Arnauld_Rome_et_la_tradition_-_L_enjeu_historique_de_la_distinction_du_fait_et_du_droit_par_Nicolas_PIQUE.pdf",
+     "note": "Piqué traces how Arnauld built the distinction of right and fact, appealing to cases such as Honorius to argue that popes have erred on facts, and grounding it in a division between reason, divine faith and human faith. On this account whether a sentence is in a book belongs to reason and human testimony, not to revelation, which is the root of the site's objection."
+    },
+    {
+     "title": "J. M. Gres-Gayer, Jansenism",
+     "role": "Reference article (context for both readings)",
+     "citation": "New Catholic Encyclopedia, reproduced at encyclopedia.com; the page gives no edition or volume.",
+     "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jansenism",
+     "note": "Gres-Gayer records that Cum occasione did not name the source of the propositions, and that Arnauld held only the first to be in the Augustinus word for word. He reports that Regiminis apostolici (1665) claimed the Church can judge both the presence of the propositions and the author's meaning, and that the Peace of 1669 allowed respectful silence."
     }
    ]
   },
@@ -1388,7 +1440,7 @@
    "development": "Lumen Gentium §16 describes grace at work among people who have not heard the Gospel. Dei Verbum §§22 and 25 call for easy access to Scripture and invite all the faithful to read it with prayer and pastoral guidance. Proposition 80 remains the closest comparison on Scripture.",
    "hypothesis": "Quesnel’s defense offers a possible account of the scope of proposition 13. The glosses on Acts show that Quesnel both commends broad reading and insists on ecclesial instruction. Each comparison must still account for the wording of the operative censure and the evidence about its rationale. (T)",
    "objection": "Proposition 13 echoes Augustine closely. Proposition 80 appears to say what Vatican II later urges. What evidence shows which sense or implication drew either censure?",
-   "rebuttal": "The Roman record supports a Catholic reading of proposition 13 as a live possibility at the preliminary stage. Quesnel’s defense explains why he thought his account differed from a denial of the power of resistance. His proposition was still censured. The force of “necessary” in proposition 79 explains its distance from Dei Verbum §25. For proposition 80, the original gloss explicitly values ecclesial teaching. The precise ground for the censure remains open.",
+   "rebuttal": "The Roman record supports a Catholic reading of proposition 13 as a live possibility at the preliminary stage. Quesnel’s defense explains why he thought his account differed from a denial of the power of resistance. His proposition was still censured. The force of “necessary” in proposition 79 explains its distance from Dei Verbum §25. For proposition 80, the original gloss explicitly values ecclesial teaching. The precise ground for the censure remains open. The case rates concord on proposition 13 low. Icard’s study of the 13e proposition strengthens the objection that later theological frameworks were brought to Augustine’s treatment of efficacious grace. The reading of proposition 79 beside Dei Verbum has medium confidence because the texts make different claims about obligation. Confidence for proposition 80 is low because the original gloss overlaps with the council’s teaching and the grounds of its censure remain unidentified.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 11,
@@ -1429,6 +1481,10 @@
     {
      "date": "2026-11-28",
      "change": "Added Dei Verbum 22 and 25 to the collection; a3-dv now quotes DV 22."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added Icard and assessed proposition 13 separately from the distinct problems posed by propositions 79 and 80."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -1441,7 +1497,7 @@
     },
     {
      "question": "Does proposition 13 condemn Augustine’s teaching on efficacious grace?",
-     "finding": "Quesnel applies the healing of the leper to the Church’s ministry. In 1712 he invoked absolutely efficacious grace and stated that a grace may be resisted as to its further effect. Gres-Gayer reports Clement’s preliminary suspension of judgment. The proposition was included in the final list.",
+     "finding": "Quesnel applies the healing of the leper to the Church’s ministry. In 1712 he invoked absolutely efficacious grace and stated that a grace may be resisted as to its further effect. Gres-Gayer reports Clement’s preliminary suspension of judgment. The proposition was included in the final list. Icard’s study of the 13e proposition strengthens the objection that modern theological categories shaped the reading of Augustine. A reconciliation is still low-confidence.",
      "test": "Compare Quesnel’s own account of sufficient grace with Trent and the second Jansenist proposition. Use the Roman votes to assess what drew censure. Quesnel’s defense records his position in the controversy."
     },
     {
@@ -1451,7 +1507,7 @@
     },
     {
      "question": "Does the censure of propositions 79 and 80 conflict with Vatican II on Scripture?",
-     "finding": "Proposition 79 asserts an unrestricted necessity. The gloss behind proposition 80 commends reading even among those occupied with public affairs. The comment on Acts 8:31 calls for the help of the Church’s teachers. Dei Verbum §25 also joins wide access to pastoral instruction.",
+     "finding": "Proposition 79 asserts an unrestricted necessity. The gloss behind proposition 80 commends reading even among those occupied with public affairs. The comment on Acts 8:31 calls for the help of the Church’s teachers. Dei Verbum §25 also joins wide access to pastoral instruction. Confidence in the distinction for proposition 79 is medium. Confidence in a reconciliation for proposition 80 is low.",
      "test": "Auctorem fidei 67 confirms that an obligation with virtually no exceptions was at issue in the reception of Quesnel. It gives no Unigenitus proposition number. Check the Roman and early reception evidence for the specific objection to proposition 80."
     }
    ],
@@ -1462,6 +1518,13 @@
      "citation": "Theological Studies 49 (1988), pp. 259–282, especially pp. 267–270.",
      "note": "The study reports Clement’s preliminary suspension on proposition 13, the discussions of other selected propositions, and the collective censure of the final bull.",
      "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/49.2.2.pdf"
+    },
+    {
+     "title": "S. Icard, La bulle Unigenitus a-t-elle condamné saint Augustin? Le cas de la 13e proposition",
+     "role": "Historical-theological study arguing that proposition 13 is Augustinian (against the site's reading)",
+     "citation": "Chroniques de Port-Royal 64 (2014), pp. 13–25 (in French); the link is the issue's author abstracts.",
+     "url": "https://www.amisdeportroyal.org/societe/wp-content/uploads/2015/10/No64-_FR.pdf",
+     "note": "Icard notes that proposition 13 presents itself as a quotation from Augustine's De correptione et gratia on resistance to grace. He concludes that modern theologians imposed their own frameworks on passages in which Augustine denies that the human will can obstruct God's will. On this reading the censure struck a genuinely Augustinian sense."
     }
    ]
   },
@@ -1747,6 +1810,10 @@
     {
      "date": "2026-11-28",
      "change": "Added Sacrosanctum Concilium 36 and 54 and Dei Verbum 22 and 25 to the collection; a4-sc and a4-dv now quote them."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -1766,6 +1833,43 @@
      "question": "What does the note on Scripture add to Pistoia’s main text?",
      "finding": "Article 11 denies that reading is necessary for every individual to be saved and insists on deference to Church authority. Its note makes only true inability an excuse from reading and ascribes doctrinal obscurity to neglect.",
      "test": "Compare that note with Auctorem fidei 67, Quesnel’s propositions 79 and 80, and Dei Verbum. A censure of the note does not by itself assign a grade or rationale to Quesnel’s proposition 80."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "S. Blanchard, The Ghost of Pistoia: Evocations of Auctorem Fidei in the Debate over Episcopal Collegiality at Vatican II",
+     "role": "Historical study of how Vatican II read Auctorem fidei (supports the site's method)",
+     "citation": "Theological Studies 79.1 (2018), pp. 60–85. DOI 10.1177/0040563917744651.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2023/02/3-Blanchard-The-Ghost-of-Pistoia.pdf",
+     "note": "Blanchard shows that when a minority bishop cited Auctorem fidei against collegiality, others answered that each censure condemned a specific claim read in its Gallican and episcopalist context, and that this contextual reading prevailed. He concludes that the final texts did not technically violate the bull's ecclesiological censures. The article touches liturgy only in passing, so it supports the site's method rather than its liturgical conclusion."
+    },
+    {
+     "title": "J. Lamberts, De synode van Pistoia (1786) en de volksdevoties",
+     "role": "Liturgical-historical study (supports a conditioned reading of the bull; also notes later fulfilment)",
+     "citation": "Jaarboek voor liturgie-onderzoek 6 (1990), pp. 25–45 (in Dutch, with a French summary).",
+     "url": "https://ugp.rug.nl/jvlo/article/view/38541",
+     "note": "Lamberts describes Pius VI's condemnation of 85 propositions as very nuanced, and notes that Ricci accepted it in 1805 insofar as the bull interpreted his propositions. He also argues that Pistoia's wish for more vernacular, wider use of Scripture and active participation was realised only after Vatican II. The article is mainly about popular devotions."
+    },
+    {
+     "title": "C. A. Bolton, Church Reform in 18th Century Italy: The Synod of Pistoia",
+     "role": "Historical study of the synod's aims (supports reading the censures against its premises)",
+     "citation": "The Hague: Martinus Nijhoff, 1969, chapter The Synod of Pistoia, pp. 55–114. DOI 10.1007/978-94-010-3365-7_3.",
+     "url": "https://rd.springer.com/chapter/10.1007/978-94-010-3365-7_3",
+     "note": "Bolton stresses the anti-curial aims of Leopold and Ricci and the Gallican and antiquarian sources of the synod. That supports reading the bull's liturgical censures against the synod's ecclesiological premises rather than against particular practices."
+    },
+    {
+     "title": "S. Blanchard, The Synod of Pistoia and Vatican II: Jansenism and the Struggle for Catholic Reform",
+     "role": "Historical argument that Vatican II adopted much of what Pius VI condemned (against the site's reading)",
+     "citation": "New York: Oxford University Press, 2019. DOI 10.1093/oso/9780190947798.001.0001.",
+     "url": "https://academic.oup.com/book/32403",
+     "note": "Blanchard argues that although Pius VI condemned most of the synod's reforms, many Pistoian ideas, among them a more intelligible vernacular liturgy, lay Bible reading and a larger role for bishops, were later taken up at Vatican II. He tests Pistoia against Congar's criteria for true reform and argues that the case complicates Benedict XVI's hermeneutic of reform."
+    },
+    {
+     "title": "F. Ferrante, A Jansenist case for translation: Religious reform and translation practices in 18th-century Italy",
+     "role": "Historical study of Pistoia's translation programme (complicates the site's reading)",
+     "citation": "World Literature Studies 18.1 (2026), pp. 69–81. DOI 10.31577/WLS.2026.18.1.6.",
+     "url": "https://www.sav.sk/journals/uploads/04170748WLS_1_2026_FERRANTE.pdf",
+     "note": "Ferrante documents Ricci's programme of translated devotional books, Italian versions of Quesnel's New Testament, bilingual editions and vernacular aids for the Mass, and notes that the synod wrote its decrees in Italian. Pistoia's actual policy was thus bilingual texts and guided reading rather than replacing Latin, which is the premise of the site's objection."
     }
    ]
   },
@@ -2416,10 +2520,10 @@
    "contingency": "The act’s doctrinal censures and its disciplinary restrictions on disputation carry different kinds of force.",
    "development": "The Catechism §1264 repeats Trent’s teaching that concupiscence cannot harm those who resist it by grace. Humani generis §26 specifies a limit for theology of the supernatural order by rejecting any requirement that God call every intellectual creature to the beatific vision.",
    "hypothesis": "The distinction between inclination and culpable consent clarifies the relation to Trent. The distinction between a natural desire and a claim of entitlement clarifies the relation to later theology of grace. Which censures apply to specific propositions and which words the concession governs require separate evidence. (T) The Augustine test (19 November 2026): the condemned senses are absent from Augustine once his own qualifications govern his strongest sentence (Contra Iulianum V.3.8, restricted by VI.19.60–61 and read with Estius); proposition 75 differs from Augustine by the distinction between not fulfilling and transgressing a commandment.",
-   "objection": "If proposition 75 denies imputation as sin, what exactly drew censure? If the human intellect naturally desires God, does that desire make supernatural elevation due? Augustine himself wrote \"concupiscentia carnis … et peccatum est\" (Contra Iulianum V.3.8), and that the non-consenting man \"non implet … Non concupiscas\" (De nuptiis I.29.32). Baius could fairly claim both; the line between \"is sin\" and \"is called sin\", and between \"not fulfilled\" and \"transgressed\", was drawn by the interpreters, not by Augustine. A stronger form, put to the site on 19 November 2026: read 74 of the second-first motions in the baptized who are in mortal sin; since mortal sin expels charity, the will is conformed to the law of concupiscence and these motions are sins.",
+   "objection": "If proposition 75 denies imputation as sin, what exactly drew censure? If the human intellect naturally desires God, does that desire make supernatural elevation due? Augustine himself wrote \"concupiscentia carnis … et peccatum est\" (Contra Iulianum V.3.8), and that the non-consenting man \"non implet … Non concupiscas\" (De nuptiis I.29.32). Baius could fairly claim both; the line between \"is sin\" and \"is called sin\", and between \"not fulfilled\" and \"transgressed\", was drawn by the interpreters, not by Augustine. A stronger form, put to the site on 19 November 2026: read 74 of the second-first motions in the baptized who are in mortal sin; since mortal sin expels charity, the will is conformed to the law of concupiscence and these motions are sins. The punctuation supplies an independent objection. As Cognet reports, van Eijl argues that the reading more favourable to Baius reflects Pius V’s intent. On that reading, the concession allows that some propositions can be defended even in the intended sense of their authors. Orcibal traces how the dispute carried into the Jansenist controversy.",
    "rebuttal": "The site can identify the question raised by calling involuntary experience a transgression. The individual censure remains unstated. A desire for God and an obligation on God are distinct claims. The named propositions and Humani generis give evidence for assessing the second claim. The first requires a further theological argument. Augustine drew the first line himself, in the same work (VI.19.60–61) and earlier (De nuptiis I.23.25: \"in regeneratis non sit ipsa peccatum\"). The second is drawn by his reason for the commandment: it is to be fulfilled in immortality, \"nisi enim quandoque perficiendum esset, numquam iubendum esset\", which excludes a standing transgression by the just. The objection is right that 75 is close, and the graded censures of 1080 allow for it. To that form: it no longer defends 74, which speaks of the habit. Second-first motions can be venial sins, but by their partial voluntariness, in anyone (Aquinas, I-II q. 74 a. 3). To make them sins because charity is absent contradicts Augustine (De civitate Dei I.25: without fault in the non-consenting, as in the sleeper) and relies on the principle of Baius 35 and 27, which Trent's canon 7 on justification also excludes.",
    "verdict": "plausible_concord",
-   "confidence": "high",
+   "confidence": "medium",
    "stage": 11,
    "gaps": [
     {
@@ -2501,6 +2605,10 @@
     {
      "date": "2026-11-28",
      "change": "Read Aquinas, I-II q. 74 aa. 3–4 in the Latin online; the proposition a5-aq agrees with it. The Leonine edition is still to be checked."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Lowered confidence to medium and added the van Eijl punctuation objection, with Cognet, Bradley and Orcibal."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -2529,6 +2637,27 @@
      "citation": "Revue des sciences religieuses 36 (1962), pp. 140–153.",
      "note": "Boissard examines how a censure can stand even if a proposition once had a defensible proper sense in a different linguistic or theological setting.",
      "url": "https://www.persee.fr/doc/rscir_0035-2217_1962_num_36_2_2316"
+    },
+    {
+     "title": "L. J. Cognet, Comma Pianum",
+     "role": "Reference article on the punctuation dispute (complicates the site's reading)",
+     "citation": "New Catholic Encyclopedia, reproduced at encyclopedia.com.",
+     "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/comma-pianum",
+     "note": "Cognet sets out the two ways of punctuating the bull's final clause: one condemns the propositions in the authors' intended sense, while the other allows that some are tenable in that sense. He reports that Urban VIII and Louvain fixed the first reading, but that van Eijl reopened the question and argued that the second better reflects Pius V's intent."
+    },
+    {
+     "title": "D. J. M. Bradley, review of L. Feingold, The Natural Desire to See God according to St. Thomas Aquinas and His Interpreters",
+     "role": "Review of the main contemporary case that innate natural desire would make grace owed (complicates the site's reading)",
+     "citation": "Theological Studies, book review, pp. 238–239, reviewing the 2nd ed. (Naples, FL: Sapientia Press, 2010); volume and year to be confirmed.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/11/18-Bradley-The-Natural-Desire.pdf",
+     "note": "Bradley reports that Feingold holds the natural desire to see God compatible with gratuity only as the baroque commentators explained it, as a desire elicited on the basis of obediential potency, with Cajetan as ally and de Lubac as opponent. On that line the distinction between natural desire and entitlement is the disputed point, not a settled clarification."
+    },
+    {
+     "title": "J. Orcibal, De Baius à Jansénius : le « Comma Pianum »",
+     "role": "Historical study of the disputed punctuation and its reception",
+     "citation": "Revue des sciences religieuses 36.2 (1962), pp. 115–139. DOI 10.3406/rscir.1962.2320.",
+     "url": "https://www.persee.fr/doc/rscir_0035-2217_1962_num_36_2_2320",
+     "note": "Orcibal traces the dispute over the closing clause of Pius V’s censure from the Louvain controversy over Baius to the controversies surrounding Jansenius."
     }
    ],
    "verdict_history": [
@@ -2545,6 +2674,13 @@
      "confidence": "high",
      "date": "2026-11-19",
      "why": "The Augustine test: the condemned senses of 74 are absent from Augustine once his own restriction governs Contra Iulianum V.3.8, and the same reading is held independently by Aquinas, Estius (Louvain–Douai, of the Augustinian school) and Scheeben (of the Roman school, the leading German defender of Vatican I). Confidence rises because readers of opposed schools converge on the same distinction, which shows it is the received reading and not one devised for this case; not because of any one author's standing. It stays plausible, not demonstrated: proposition 75 remains a close case, and the Estius and Scheeben quotations still need their pages checked."
+    },
+    {
+     "protocol": "0.4.1",
+     "verdict": "plausible_concord",
+     "confidence": "medium",
+     "date": "2026-11-28",
+     "why": "The natural-desire and entitlement distinction remains contested, and van Eijl’s reading of the Comma Pianum adds evidence for the interpretation more favourable to Baius."
     }
    ]
   },
@@ -2831,11 +2967,45 @@
    "stage": 11,
    "provisional": true,
    "source_verified": true,
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "log": [
     {
      "date": "2026-11-18",
      "change": "Compared Quierzy and Valence against the MGH Latin and checked Trent and the fifth Jansenist censure. Kept Valence’s explicit rejection as an unresolved point."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "J. M. O'Donnell, Gottschalk of Orbais",
+     "role": "Reference article on how the dispute was closed (supports the site's verdict)",
+     "citation": "New Catholic Encyclopedia, reproduced at encyclopedia.com.",
+     "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gottschalk-orbais",
+     "note": "O'Donnell reports that the synods of Savonnières (859) and Tusey (860) ended the controversy with generally acceptable principles, avoiding explicit reference to the predestination of the reprobate. He adds that Gottschalk limited the saving efficacy of Christ's sufferings to the predestined, and that the exact sense of his theses is open to interpretation."
+    },
+    {
+     "title": "R. Kay, Valence, Councils of",
+     "role": "Reference article on the standing of the Valence canons (complicates the site's verdict)",
+     "citation": "New Catholic Encyclopedia, reproduced at encyclopedia.com.",
+     "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/valence-councils",
+     "note": "Kay reports that the metropolitans of Lyon, Vienne and Arles met at Valence after Remigius of Lyon had condemned Hincmar's four chapters, and that the first six canons set out Remigius's doctrine. Nicholas I may have approved them, and the Jansenists later insisted that he had. The authority of canon 4 is therefore itself uncertain."
+    },
+    {
+     "title": "G. Montejo, review of V. Genke and F. X. Gumerlock, Gottschalk and a Medieval Predestination Controversy",
+     "role": "Review of a translated source collection (supports a reconciling route, against the site's verdict)",
+     "citation": "Catholic Books Review (2011), reviewing Milwaukee: Marquette University Press, 2010.",
+     "url": "https://catholicbooksreview.org/2011/genke.htm",
+     "note": "Montejo reports that the editors caution against reading later Reformation views of predestination into Gottschalk, and that Prudentius of Troyes defended the Augustinian pedigree of his doctrine. If Gottschalk's restriction concerns the efficacy rather than the sufficiency of redemption, the Lyon and Valence position can more easily be read with Quierzy."
+    },
+    {
+     "title": "M. B. Gillis, Heresy and Dissent in the Carolingian Empire: The Case of Gottschalk of Orbais",
+     "role": "Historical monograph (context; complicates a purely doctrinal harmonisation)",
+     "citation": "Oxford: Oxford University Press, 2017. DOI 10.1093/acprof:oso/9780198797586.001.0001.",
+     "url": "https://academic.oup.com/book/12614",
+     "note": "Gillis treats the theology largely as a dispute over how to read Augustine and shows how limited Hincmar's power was against a determined dissenter. The councils of 853 and 855 appear as moves in a contest between churchmen as much as finished doctrinal statements."
     }
    ]
   },
@@ -3193,11 +3363,59 @@
    "stage": 11,
    "provisional": true,
    "source_verified": true,
-   "last_reviewed": "2026-11-18",
+   "last_reviewed": "2026-11-28",
    "log": [
     {
      "date": "2026-11-18",
      "change": "Read selected Latin passages in Molina and Báñez, the Roman acts on the controversy, and Quesnel’s treatment of immediate and further effects."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added scholarship on both sides of the premotion debate and identified William Matthew Diem’s reply to Osborne."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "T. M. Osborne, Thomist Premotion and Contemporary Philosophy of Religion",
+     "role": "Philosophical defence of the Thomist account of efficacious grace (supports the site's reading)",
+     "citation": "Nova et Vetera (English edition) 4.3 (2006), pp. 607–632.",
+     "url": "https://dc2.philarchive.org/rec/OSBTPA",
+     "note": "Osborne explains the Thomist distinctions about necessity and premotion, and argues that many critics misunderstand necessity and contingency as the Thomists use them. He holds that premotion explains how God moves the will without simply begging the question of its compatibility with freedom."
+    },
+    {
+     "title": "T. M. Osborne, How Sin Escapes Premotion: The Development of Thomas Aquinas's Thought by Spanish Thomists",
+     "role": "Historical study of the Dominican account of failure to consent (supports the site's reading)",
+     "citation": "In S. A. Long, R. W. Nutt and T. J. White (eds.), Thomism and Predestination (Ave Maria, FL: Sapientia Press, 2016), pp. 192–213.",
+     "url": "https://api.philpapers.org/rec/OSBHSE",
+     "note": "Osborne shows that Álvarez and Lemos, both active at the Congregatio de Auxiliis, held that God premoves the material side of a sinful act but not its defect, so that failure to consent has its own explanation in the creature. They thought this known by reason and did not count the Molinist denial of it as heretical."
+    },
+    {
+     "title": "R. J. Matava, Divine Causality and Human Free Choice: Domingo Báñez, Physical Premotion and the Controversy de Auxiliis Revisited",
+     "role": "Historical and philosophical monograph (complicates the site's reading)",
+     "citation": "Leiden: Brill, 2016 (Brill's Studies in Intellectual History 252).",
+     "url": "https://www.degruyterbrill.com/document/isbn/9789004310315/html",
+     "note": "Matava reconstructs Báñez's doctrine of physical premotion and finds the Bañezian and Molinist critiques of each other convincing, tracing both to shared presuppositions that trapped the two sides in an insoluble dilemma. He proposes instead an account drawn from the doctrine of creation. If each side's critique succeeds, a concord that keeps both accounts is weaker than it looks."
+    },
+    {
+     "title": "J. R. Brotherton, The Integrity of Nature in the Grace–Freedom Dynamic: Lonergan's Critique of Bañezian Thomism",
+     "role": "Theological critique of the Bañezian account (complicates the site's reading)",
+     "citation": "Theological Studies 75.3 (2014), pp. 537–563.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/11/4-Brotherton-The-Integrity-of-Nature.pdf",
+     "note": "Brotherton presents Lonergan's critique of Bañezian Thomism and his defence of the natural integrity of created freedom as a balanced answer to the de auxiliis question. The critique bears on whether an infallibly efficacious aid leaves room for dissent."
+    },
+    {
+     "title": "D. Torrijos, De Auxiliis Controversy",
+     "role": "Reference article (background to both accounts)",
+     "citation": "Conimbricenses.org Encyclopedia, ed. J. Rebalde and P. Oliveira e Silva (2022). DOI 10.5281/zenodo.7098166.",
+     "url": "https://philarchive.org/archive/TORDAC-3",
+     "note": "Torrijos sets out Molina's simultaneous and indifferent concurrence, with grace made efficacious in those foreseen to use it well, beside Báñez's view that sufficient and efficacious grace are really distinct. The entry does not discuss Trent's canon on the power to dissent."
+    },
+    {
+     "title": "W. M. Diem, Why not to be a ‘Thomist’",
+     "role": "Philosophical reply to Osborne (argues against the Thomist reconciliation)",
+     "citation": "International Journal of Systematic Theology 22.2 (2020), pp. 191–218. DOI 10.1111/ijst.12407.",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1111/ijst.12407",
+     "note": "Diem grants the distinctions Osborne invokes and argues that Bañezian premotion still cannot account for the freedom required for guilt. The article directly addresses the case’s objection concerning responsibility for sin."
     }
    ]
   },
@@ -3556,7 +3774,7 @@
     ]
    ],
    "qualifications": "Dignitatis Humanae: \"within due limits\"; it speaks of \"any human power\".",
-   "reception": "On the Day of Pardon (12 March 2000) John Paul II asked forgiveness for the use of violence in the service of truth. Pink argues for a jurisdictional reading; Murray for development; others for a reversal of a moral judgment.",
+   "reception": "On the Day of Pardon (12 March 2000) John Paul II asked forgiveness for the use of violence in the service of truth. Pink applies his jurisdictional reading to Lateran IV in his 2011 critique of Rhonheimer and explicitly cites constitution 3 in note 22 of his 2013 Nova et Vetera reply. His 2012 First Things essay explains the general argument. King and Miller read the older teaching on coercion as fallible and revisable.",
    "contingency": "The law is plainly contingent and abrogated. The test does not reach the question whether it was ever just, which is a moral claim (stage 6 forbids using contingency as an escape here).",
    "development": "Undetermined until the canon's text and the Council's scope are compared.",
    "hypothesis": "Two candidate readings, neither established: jurisdiction over the baptised (Pink), or a fallible conciliar law whose moral premise the Church later corrected. (U)",
@@ -3599,10 +3817,58 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the two readings’ scholarship and verified Pink’s citation of Lateran IV, constitution 3, in his 2013 reply."
     }
    ],
-   "last_reviewed": "2026-11-18",
-   "gate": null
+   "last_reviewed": "2026-11-28",
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "T. Pink, Conscience and Coercion",
+     "role": "Theological argument that Dignitatis Humanae concerns state coercion only (supports reading (a))",
+     "citation": "First Things 225 (August/September 2012), about pp. 45–51.",
+     "url": "https://firstthings.com/article/2012/08/conscience-and-coercion",
+     "note": "Pink argues that pre-conciliar teaching from Suárez to Immortale Dei placed coercive authority in religion with the Church, over the baptised, and that the Council changed only the policy of using the state as the Church's agent. He concedes that the Church's jurisdiction over the baptised lacks an adequate theology today. This essay does not itself cite Lateran IV."
+    },
+    {
+     "title": "Religious Liberty and Tradition, Part II",
+     "role": "Defence of Pink's reading against Rhonheimer (supports reading (a))",
+     "citation": "The Josias, 1 January 2015; part of an unsigned four-part series.",
+     "url": "https://thejosias.com/2015/01/01/vatican-ii-and-religious-liberty-ii",
+     "note": "The series argues that the history of Church–state relations supports Pink's reading, citing Aquinas and Pius VI's Quod aliquantulum (1791) on compelling baptised heretics. It summarises Rhonheimer's contrary view that the right to use state power against heretics has no basis in Scripture or the Fathers. Part II does not mention Lateran IV."
+    },
+    {
+     "title": "W. H. Marshner, Dignitatis Humanae and Traditional Teaching on Church and State",
+     "role": "Theological argument that penalties for heresy are compatible with dignity (partly supports reading (a))",
+     "citation": "Faith & Reason (Christendom Press), Fall 1983, pp. 222–248; reprinted in the CatholicCulture library.",
+     "url": "https://www.catholicculture.org/culture/library/view.cfm?id=8778",
+     "note": "Marshner treats ecclesiastical and civil penalties for heresy as compatible with human dignity, on the view that they inform deliberation rather than coerce belief. He separates the choice of penal policy from doctrine."
+    },
+    {
+     "title": "L. King and R. T. Miller, On Integralism, Religious Liberty, and the Authority of the Church",
+     "role": "Argument that the older teaching was fallible and was changed (supports reading (b))",
+     "citation": "Public Discourse, 2 February 2019.",
+     "url": "https://www.thepublicdiscourse.com/?p=49141",
+     "note": "King and Miller class the older teaching on state punishment of heresy as authoritative but not infallible, and so changed by the Council. They argue that Pink's agency model fails because the Church traditionally forbade itself bloody means and so could not delegate them to the state."
+    },
+    {
+     "title": "J. R. T. Lamont, Catholic Teaching on Religion and the State",
+     "role": "Theological argument that the Council's rejection of coercion is a matter of principle (against reading (a))",
+     "citation": "New Blackfriars (2015), pp. 675–698. DOI 10.1111/nbfr.12139.",
+     "url": "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/29C74866A00F86122D37BF3FB3902D5F/S0028428900007824a.pdf/catholic-teaching-on-religion-and-the-state.pdf",
+     "note": "Lamont holds that the Council repudiated coercion as a matter of principle, so that the Church no longer has the right to use the state to make the baptised keep their baptismal promises. He calls Suárez's view on coercing inner belief morally outrageous. He does not discuss Lateran IV."
+    },
+    {
+     "title": "T. Pink, The Interpretation of Dignitatis Humanae: A Reply to Martin Rhonheimer",
+     "role": "Direct discussion of Lateran IV, constitution 3 (supports reading (a))",
+     "citation": "Nova et Vetera, English edition, 11.1 (2013), pp. 77–121, especially n. 22.",
+     "url": "https://novaetvetera.stpaulcenter.com/articles/the-interpretation-of-dignitatis-humanae-a-reply-to-martin-rhomheimer",
+     "note": "Pink cites constitution 3 as evidence that the council understood the duty of Christian rulers to suppress heresy as arising under ecclesiastical authority. He reads civil enforcement in that case as assistance to the Church."
+    }
+   ]
   },
   {
    "id": "B3",
@@ -3951,6 +4217,10 @@
     {
      "date": "2026-11-28",
      "change": "Linked Dominus Iesus 20–22, already in the collection, and quoted DI 20 for b3-di."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -3970,6 +4240,43 @@
      "question": "How did Vatican II receive this explanation?",
      "finding": "Lumen Gentium §14 affirms necessity and warns against knowing refusal and loss of charity. Sections 15 and 16 consider distinct groups and bonds. Section 16 cites the Holy Office letter.",
      "test": "Compare the council’s conditions and its citation with Dominus Iesus §§20–22. Avoid inferring indifference between paths from the possibility of grace outside visible membership."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "S. Bullivant, Sine Culpa? Vatican II and Inculpable Ignorance",
+     "role": "Historical-theological argument for developmental continuity (supports the site's reading)",
+     "citation": "Theological Studies 72 (2011), pp. 70–86.",
+     "url": "https://theologicalstudies.net/articles/sine-culpa-vatican-ii-and-inculpable-ignorance/",
+     "note": "Bullivant traces how invincible ignorance entered the magisterium through Pius IX's Singulari quadam and Quanto conficiamur, notes that the 1949 Holy Office letter repeats this teaching and is cited in a footnote to Lumen Gentium 16, and argues for the developmental continuity of the terms. He stresses that the conciliar optimism covers only those inculpably ignorant, and that the Council left open who actually counts as such."
+    },
+    {
+     "title": "A. R. Cross, review of F. A. Sullivan, Salvation Outside the Church? Tracing the History of the Catholic Response",
+     "role": "Review of the standard history of the axiom (supports the site's reading, with a concession the objection can use)",
+     "citation": "Themelios 20.2, reviewing New York/Mahwah: Paulist Press, 1992.",
+     "url": "https://www.thegospelcoalition.org/themelios/review/salvation-outside-the-church-tracing-the-history-of-the-catholic-response/",
+     "note": "Cross reports Sullivan's thesis that what changed in the history of the axiom was the Church's judgment about the guilt of outsiders, not its belief that the Church is necessary for salvation. He also reports Sullivan's suggestion that the old verdict of guilt may not have been correct, and finds the argument for consistency only partly convincing."
+    },
+    {
+     "title": "J. L. Fredericks, review of G. D'Costa, Vatican II: Catholic Doctrines on Jews and Muslims",
+     "role": "Review reporting D'Costa's continuity reading and O'Collins's contrary view (supports the site's reading; records the objection)",
+     "citation": "Studies in Christian-Jewish Relations 10 (2015), pp. 1–5, reviewing Oxford: Oxford University Press, 2014.",
+     "url": "https://ejournals.bc.edu/index.php/scjr/article/view/8853",
+     "note": "Fredericks reports that D'Costa rejects Gerald O'Collins's claim that Vatican II conflicts with Florence, on the ground that Florence presumed Jews had knowingly rejected the faith while the Council treats them as inculpably ignorant. He also reports O'Collins's view that the Council's teaching stands in direct conflict with Florence."
+    },
+    {
+     "title": "A. Yong, review of R. Martin, Will Many Be Saved?",
+     "role": "Review of an argument that the conditions of Lumen Gentium 16 are often unmet (complicates the site's reading)",
+     "citation": "Pneuma Review, Winter 2014, reviewing Grand Rapids: Eerdmans, 2012.",
+     "url": "https://pneumareview.com/ralph-martin-will-many-be-saved-reviewed-by-amos-yong/",
+     "note": "Yong reports Martin's argument that Lumen Gentium 16 is usually read only for the possibility of salvation, neglecting its closing statement that the conditions are very often not met, and his warning against a creeping universalism. Martin narrows the concord without denying it."
+    },
+    {
+     "title": "G. R. P. Stacey and T. D. McNabb, Salvation through Implicit Faith: A New Defence",
+     "role": "Defence of implicit faith that documents its Catholic critics (complicates the site's reading)",
+     "citation": "New Blackfriars 106.2 (2025), pp. 114–129. DOI 10.1017/nbf.2024.62.",
+     "url": "https://www.cambridge.org/core/product/C056E2F9535AC27794875EE6C0D6176C/core-reader",
+     "note": "Stacey and McNabb note that the thesis of salvation through implicit faith has lost favour, and answer the Catholic critics Crean, DiNoia, D'Costa and Bullivant. That the sufficiency of implicit faith is contested among Catholic theologians bears directly on whether implicit desire meets Florence's requirement of union."
     }
    ]
   },
@@ -4181,6 +4488,10 @@
     {
      "date": "2026-11-28",
      "change": "Read §§35–40 of the 2015 document on the Holy See’s site and added them to the collection. Section 35 denies a separate way; section 40 declines an institutional mission while keeping witness. Verdict and confidence unchanged: the meaning of \"never revoked\" remains the open question."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -4190,6 +4501,36 @@
      "question": "Does the 2015 document assert a separate way of salvation for Jews?",
      "finding": "No. Section 35 says there cannot be different paths to salvation and that a Jewish path without Christ would endanger the foundations of Christian faith. Section 40 declines institutional mission work but keeps witness.",
      "test": "The second limb of the objection rested on the document’s practice. Test the first limb, the sense of \"never revoked\", against Romans 11:29 and Florence’s \"ceased\"."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "G. D'Costa, Response from the Author",
+     "role": "Author's defence of a continuity reading of Cantate Domino (supports the site's reading)",
+     "citation": "Studies in Christian-Jewish Relations 15.1 (2020), pp. 1–18, responding to a panel on his Catholic Doctrines on the Jewish People after Vatican II (Oxford, 2019).",
+     "url": "https://ejournals.bc.edu/index.php/scjr/article/view/13385",
+     "note": "D'Costa grants that the teaching of Cantate Domino carries full magisterial authority and appears to show discontinuity, but argues that its Jews are people presumed to deny knowingly a Christ they recognise, while Vatican II presumes no such denial. He reads Florence as protesting observance after Christ that denies his coming. He calls his own position a soft supersessionism or fulfilment and rejects a dual-covenant view."
+    },
+    {
+     "title": "P. A. Cunningham and A. Gregerman, Genuine Brotherhood without Remorse: A Commentary on Joseph Ratzinger's Comments on De Iudaeis",
+     "role": "Critique of Benedict XVI's continuity strategy (against the site's reading)",
+     "citation": "Studies in Christian-Jewish Relations 14.1 (2019), pp. 1–29.",
+     "url": "https://ejournals.bc.edu/index.php/scjr/article/view/11925",
+     "note": "Cunningham and Gregerman report that Benedict XVI accepts the never-revoked covenant only in a certain sense and keeps a limited replacement of the Temple cult by the Eucharist. They judge his claim that supersessionism was never Church teaching highly questionable and his Temple argument circular, while granting that he denies any replacement of Jewish covenanting as a whole."
+    },
+    {
+     "title": "P. A. Cunningham, review of G. D'Costa, Catholic Doctrines on the Jewish People after Vatican II",
+     "role": "Argument that Nostra Aetate was a doctrinal reversal (against the site's reading)",
+     "citation": "Studies in Christian-Jewish Relations 15.1 (2020), pp. 1–14.",
+     "url": "https://ejournals.bc.edu/index.php/scjr/article/view/13115",
+     "note": "Cunningham disputes D'Costa's narrow reading of Nostra Aetate 4 and invokes Gregory Baum's judgment that its recognition of Judaism was the most dramatic doctrinal turn-about in the ordinary magisterium. He agrees that a dual-covenant model is unacceptable, but proposes Christians and Jews as co-covenanting companions."
+    },
+    {
+     "title": "P. A. Cunningham, Gifts and Calling: Coming to Terms with Jews as Covenantal Partners",
+     "role": "Reading of the 2015 document as non-supersessionist (complicates the site's reading)",
+     "citation": "Studies in Christian-Jewish Relations 12.1 (2017), pp. 1–18.",
+     "url": "https://ejournals.bc.edu/index.php/scjr/article/view/9796",
+     "note": "Cunningham reads Gifts and Calling as a non-supersessionist text whose key terms are under-defined, noting that it allows a response to God's word in either tradition to open access to God. He also records Albert Vanhoye's 1994 view that only the Abrahamic covenant endures, a possible harmonising strategy for Florence."
     }
    ]
   },
@@ -4212,7 +4553,7 @@
     "Vatican II",
     "John Paul II"
    ],
-   "summary": "In 1927 the Holy Office forbade Catholics to take part in meetings that aimed to unite all who call themselves Christians on a single agreement, and Pius XI's Mortalium animos (1928) explained why: such meetings presumed that the Church of Christ does not yet exist and that unity is to be built out of the denominations, which is indifferentism. Vatican II's Unitatis Redintegratio encouraged Catholic participation in the ecumenical movement while warning against false irenicism and teaching a hierarchy of truths. The principle is the same, unity in the one Church and in the whole truth; the practice changed, and the Council explains why: the movement itself had changed, and Catholics were to take part without accepting its earlier premise.",
+   "summary": "In 1927 the Holy Office forbade Catholic participation in meetings aimed at uniting all who call themselves Christians on a common agreement. In Mortalium animos (1928) Pius XI rejected schemes that would build unity from the denominations on terms that treated doctrine as negotiable. Vatican II’s Unitatis Redintegratio encouraged Catholic ecumenical participation, taught a hierarchy of truths and warned against false irenicism. The WCC’s 1950 Toronto Statement already gave member churches room to retain their own ecclesiology. The continuity claim concerns Catholic participation under Catholic conditions.",
    "texts": [
     {
      "label": "Holy Office, decree of 8 July 1927",
@@ -4250,6 +4591,15 @@
      "verified": true,
      "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html",
      "edition": "Vatican English edition, 25 May 1995."
+    },
+    {
+     "label": "World Council of Churches, Toronto Statement (1950)",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "WCC Central Committee, The Church, the Churches and the World Council of Churches, 15 July 1950, §§III–IV.",
+     "checked": "The WCC rejects a single presupposed ecclesiology, relativising members’ own ecclesiologies, and requiring churches to recognise one another as churches in the full sense.",
+     "url": "https://oikoumene.org/resources/documents/toronto-statement"
     }
    ],
    "propositions": [
@@ -4356,8 +4706,8 @@
    "contingency": "Passes: the prohibition was a prudential and juridical determination tied to the premises of the movements of the 1920s.",
    "development": "What survives: the one Church; unity as communion in the whole faith; rejection of indifferentism.",
    "hypothesis": "One principle (unity in the truth of the one Church), two determinations under different conditions. (T)",
-   "objection": "The ecumenical movement Catholics joined after 1964 is the same World Council lineage Pius XI refused, and its premise did not change; so the practice now presumes what Mortalium animos condemned.",
-   "rebuttal": "Unitatis Redintegratio states Catholic participation on Catholic premises (UR 3, 4, 11), and Dominus Iesus (2000) restated the doctrine that Pius XI defended. Whether every ecumenical practice keeps to that is a question of prudence, not of contradiction between the texts.",
+   "objection": "The modern ecumenical movement inherited institutions and practices from the conferences Rome opposed. Could participation in particular dialogues still imply that the existing churches are interchangeable or that the Church of Christ has yet to be constituted? The Toronto Statement rejects the claim that ecclesiological relativism was a formal premise of WCC membership in 1950.",
+   "rebuttal": "Toronto Statement III and IV distinguish membership from acceptance of a single ecclesiology or the obligation to recognise fellow members as churches in the full sense. Unitatis Redintegratio §§3, 4 and 11 sets Catholic terms for participation, which Dominus Iesus later restates. These texts leave room for criticism of whether particular practices observe those terms.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
@@ -4387,10 +4737,44 @@
     {
      "date": "2026-11-28",
      "change": "Read Mortalium animos in full on vatican.va and stated its premises from §§2, 7–8 and 10. Linked Ut Unum Sint 18 and 36, already in the collection, and compared them with it."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added scholarship and checked the ecclesiological terms of participation against the 1950 Toronto Statement."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "S. Marotta, The Holy See and the Question of Sending Observers to the World Conferences of the International Ecumenical Movement",
+     "role": "Archival history of the Roman prohibitions (supports the site's reading)",
+     "citation": "Journal of Modern and Contemporary Christianity 3.1 (2024), pp. 195–226. DOI 10.30687/JoMaCC/2785-6046/2024/01/007. CC BY 4.0.",
+     "url": "https://edizionicafoscari.it/media/pdf/article/journal-of-modern-and-contemporary-christianity/2024/1/art-10.30687-JoMaCC-2785-6046-2024-01-007.pdf",
+     "note": "Marotta shows that the 1919 and 1927 decrees rested on Holy Office rulings going back to the Oxford Movement, and that Pius XI himself privately arranged for Jesuit observers at Edinburgh in 1937. She concludes that under Pius XII there was no opposition in principle to observers, and that refusals were driven by the World Council's development and by Roman fear of a superchurch."
+    },
+    {
+     "title": "P. Pielka, Yves Congar as a Precursor to Catholic Principles of Ecumenism",
+     "role": "Study of Catholic ecumenism framed within Pius XI's principle (supports the site's reading)",
+     "citation": "Ecumeny and Law 10.1 (2022), pp. 33–44. DOI 10.31261/EaL.2022.10.1.02.",
+     "url": "https://journals.us.edu.pl/index.php/EL/article/view/13564",
+     "note": "Pielka reads Congar's Chrétiens désunis (1937) as the first Catholic theological definition of ecumenism, replacing individual conversion with integration into the Church's unity, while the reunited Church would be no other body than the Catholic Church made more complete. The same ecclesiological principle thus carried a Catholic ecumenism a decade after the 1927 decree."
+    },
+    {
+     "title": "T. F. Cranny, Mortalium Animos",
+     "role": "Reference article (supports continuity of principle)",
+     "citation": "New Catholic Encyclopedia, reproduced at encyclopedia.com.",
+     "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mortalium-animos",
+     "note": "Cranny lists Pius XI's objections to the pan-Christian premises: that the Church of Christ does not yet visibly exist, that reunion is possible without doctrinal unity, and that the Catholic Church is one community among many. He holds that the encyclical's principles prepared the way for Catholic ecumenical activity, citing the Holy Office instruction of 1949."
+    },
+    {
+     "title": "P. Neuner, Das Konzil und die Ökumene",
+     "role": "Historical-theological argument that the Council newly evaluated the ecumenical movement (against the site's reading)",
+     "citation": "Münchener Theologische Zeitschrift 54 (2003), no. 2, pp. 141–155 (in German).",
+     "url": "https://mthz.ub.uni-muenchen.de/MThZ/article/download/2003H2S141-155/3484/5219",
+     "note": "Neuner holds that the Catholic Church was openly hostile to the ecumenical movement until Vatican II, and contrasts Mortalium animos with Unitatis Redintegratio 4, which says the movement arose under the grace of the Holy Spirit, as a completely new evaluation. He reads Pius XI's ecclesiology as holding that returning Christians bring nothing the Church lacked, the premise the site's objection says never changed."
+    }
+   ]
   },
   {
    "id": "B6",
@@ -4411,7 +4795,7 @@
     "Vatican II",
     "Paul VI"
    ],
-   "summary": "Vatican I defined that the pope has full and supreme jurisdiction over the whole Church, ordinary and immediate. Lumen Gentium 22 teaches that the order of bishops, together with its head and never without him, is also the subject of supreme and full power, which it cannot exercise without the pope's consent. The Preliminary Note of Explanation, added by Paul VI's order, says that the pope can always exercise his power freely and that the college never acts without its head. The texts were written to fit, and the Note is the authoritative key. The theological question of whether there are one or two subjects of supreme power remains open, but neither answer denies Vatican I.",
+   "summary": "Vatican I defined that the pope has full and supreme jurisdiction over the whole Church, ordinary and immediate. Lumen Gentium 22 teaches that the order of bishops, together with its head and never without him, is also the subject of supreme and full power, which it cannot exercise without the pope's consent. The Preliminary Note of Explanation, added by Paul VI's order, says that the pope can always exercise his power freely and that the college never acts without its head. The texts were written to fit, and the Note is the authoritative key. The theological question of whether there are one or two subjects of supreme power remains open, but neither answer denies Vatican I. The Vatican II constitution itself cites Zinelli’s report on papal primacy and Kleutgen’s report on the unpromulgated Vatican I schema when it describes the episcopal college with its head.",
    "texts": [
     {
      "label": "Vatican I, Pastor aeternus 3",
@@ -4435,6 +4819,24 @@
      "edition": "Latin of the Nota explicativa praevia in the Holy See’s Latin text of Lumen Gentium (vatican.va). The pagination of AAS 57 (1965) 72–75 is not checked.",
      "checked": "No. 4 reads: \"Summus Pontifex, utpote Pastor Supremus Ecclesiae, suam potestatem omni tempore ad placitum exercere potest, sicut ab ipso suo munere requiritur.\" No. 3 says the distinction is between the Roman Pontiff taken separately and the Roman Pontiff together with the bishops.",
      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_lt.html"
+    },
+    {
+     "label": "Federico Maria Zinelli, relatio on Pastor aeternus, chapter III",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "Mansi, Sacrorum Conciliorum nova et amplissima collectio, vol. 52, cols. 1109–1110, especially 1109 C and 1110 A (Latin).",
+     "checked": "Zinelli speaks of “eamdem vere plenam et supremam potestatem” in the head joined to the members. He affirms the pope’s full power as head and the same power in the pope together with the bishops.",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k51639x/f566.item"
+    },
+    {
+     "label": "Joseph Kleutgen, relatio on the revised schema Tametsi Deus",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "Mansi, Sacrorum Conciliorum nova et amplissima collectio, vol. 53, col. 321, especially 321 B (Latin).",
+     "checked": "Kleutgen writes that “supremi muneris docendi et gubernandi universam Ecclesiam Episcopi expertes non sunt”. The bishops share in this office with their head and exercise real judgment in council. This report accompanied a draft.",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k516404/f172.item"
     }
    ],
    "propositions": [
@@ -4510,12 +4912,12 @@
     ]
    ],
    "qualifications": "\"Together with its head ... and never without this head\"; \"with the consent of the Roman Pontiff\".",
-   "reception": "Rahner held one subject (the college with its head), the pope acting as its head; others hold two inadequately distinct subjects. Both are within the Note.",
+   "reception": "Lumen Gentium §22 nn. 63–64 cites the Vatican I reports. Tillard reads Zinelli as affirming one and the same supreme power in the pope as head and in the head acting with the bishops. Later theologians have proposed either one subject or two inadequately distinct subjects under the Preliminary Note.",
    "contingency": "Not applicable.",
    "development": "Homogeneous: Vatican I's planned constitution on the Church was never finished; Lumen Gentium completes it.",
    "hypothesis": "The two councils teach compatible propositions, and the Note fixes their relation. (D/T)",
    "objection": "A college with supreme power, even with its head, is a second sovereign; Vatican I's \"full\" leaves no room for one.",
-   "rebuttal": "Vatican I itself says papal power \"asserts, confirms and vindicates\" episcopal power (n. 1828). A college that cannot act without the pope's consent takes nothing from fullness. The theoretical question of one or two subjects does not reach the definition.",
+   "rebuttal": "Pastor aeternus says that primacy strengthens episcopal jurisdiction (n. 1828). Zinelli’s report distinguishes two ways in which the same supreme power is present, in the head and in the head joined to the bishops. Kleutgen’s report describes the bishops’ real role in teaching and governing the universal Church. The Preliminary Note protects the pope’s freedom to act and requires his participation for a collegiate act. The reports explain the council’s sources for this account, and the enacted texts determine its doctrinal weight.",
    "verdict": "plausible_concord",
    "confidence": "high",
    "stage": 9,
@@ -4543,10 +4945,44 @@
     {
      "date": "2026-11-28",
      "change": "Read the Latin of the Preliminary Note, nos. 3–4. \"Ad placitum\" stands in no. 4; the site’s English \"at will\" renders it. Both primary texts are now checked."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added scholarship and the Latin Vatican I reports by Zinelli and Kleutgen cited by Lumen Gentium §22."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "J. M. R. Tillard, The Jurisdiction of the Bishop of Rome",
+     "role": "Historical-theological study using Vatican I's own relatio (supports the site's reading, with one reservation)",
+     "citation": "Theological Studies 40 (1979), pp. 3–22.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/40.1.1.pdf",
+     "note": "Tillard quotes Bishop Zinelli's relatio at Vatican I, which says the bishops united with their head truly have full power and that two separate full and supreme powers would be confusion. He concludes that there is only one full and supreme jurisdiction in the Church. He finds the Nota praevia's own explanation of the pope's power, in its no. 3, unconvincing."
+    },
+    {
+     "title": "C. H. Henkey, Episcopacy and Primacy",
+     "role": "Summary of Rahner's one-subject theory (supports the site's reading)",
+     "citation": "Proceedings of the Catholic Theological Society of America (1964), on K. Rahner and J. Ratzinger, The Episcopate and the Primacy (New York, 1962).",
+     "url": "https://ejournals.bc.edu/index.php/ctsa/article/view/2573",
+     "note": "Henkey reports Rahner's view that a double supreme authority would be a metaphysical absurdity, and his proposal that a papal definition made alone or with a council are two procedures of one and the same subject. Rahner admits the thesis needs more elaboration."
+    },
+    {
+     "title": "P. R. Granfield, The Uncertain Future of Collegiality",
+     "role": "Presidential address on primacy and collegiality (supports the site's reading; notes what is undefined)",
+     "citation": "Proceedings of the Catholic Theological Society of America 40 (1985), especially p. 104.",
+     "url": "https://ejournals.bc.edu/index.php/ctsa/article/view/3299",
+     "note": "Granfield notes that the Council taught that supreme power belongs to the episcopate with and under the pope, but did not define the precise relation between the pope as chief pastor and as head of the college. He prefers a modified version of Rahner's one-subject theory, and observes that the pope's freedom is preserved because the regulation of collegial acts is left to him."
+    }
+   ],
+   "evidence_reviews": [
+    {
+     "question": "Does the college introduce an independent second sovereign?",
+     "finding": "Zinelli treats the supreme power as the same in the head and the head joined to the bishops. Kleutgen explains the bishops’ real share in universal teaching and government. Lumen Gentium §22 cites both reports and makes exercise of collegiate power depend on papal consent.",
+     "test": "Read both reports as drafting evidence alongside the promulgated texts. The Preliminary Note allows theologians to distinguish subjects so long as the college includes its head and can act only with his consent."
+    }
+   ]
   },
   {
    "id": "B7",
@@ -4727,10 +5163,58 @@
     {
      "date": "2026-11-28",
      "change": "Added Dignitatis Humanae 6 to the collection. It allows special civil recognition of one religious community, provided the religious freedom of all is secured."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "M. Ciftci, The Catholic Church's Teaching on Church-State Relations at Vatican II",
+     "role": "Doctoral thesis arguing that Dignitatis Humanae did not change Church–state doctrine (supports the site's reading)",
+     "citation": "DPhil thesis, University of Oxford, 2021. Open access in the Oxford University Research Archive.",
+     "url": "https://ora.ox.ac.uk/objects/uuid:264ba527-da6e-4d29-80e1-6484650404c3/files/ddf65v8156",
+     "note": "Ciftci argues, against both the Murray and the traditionalist readings, that Dignitatis Humanae did not change the Church's doctrine on Church and State. He notes that the declaration deliberately avoids judging establishment and says government should favour religion, and reads the Council's acceptance of separation as a pastoral change of policy."
+    },
+    {
+     "title": "T. Storck, Recent Discussions of Religious Liberty",
+     "role": "Argument that the State keeps indirect duties toward religion (supports the site's reading)",
+     "citation": "The Josias, 3 June 2021; a reworked appendix of his Foundations of a Catholic Political Order.",
+     "url": "https://thejosias.com/?p=4838",
+     "note": "Storck holds that the State has its own indirect duties toward religion insofar as religion bears on the common good, which Dignitatis Humanae 7 makes a limit on religious freedom. In traditionally Catholic societies public non-Catholic activity, especially proselytism, may be restricted while private practice is always a right, and he presents this as consistent with Leo XIII and the Council."
+    },
+    {
+     "title": "M. D. Guerra, review of K. L. Grasso and R. P. Hunt (eds.), Catholicism and Religious Freedom",
+     "role": "Review of an essay collection, including Canavan's continuity argument (mostly supports the site's reading)",
+     "citation": "Journal of Markets & Morality, pp. 388–390, reviewing Lanham: Rowman & Littlefield, 2006; volume to be confirmed.",
+     "url": "https://marketsandmorality.com/index.php/mandm/article/download/242/232",
+     "note": "Guerra reports Canavan's argument that the Council changed the concept of the State underlying the older confessional doctrine, not the Church's authority or its members' duty to uphold it. He notes that the volume leaves unresolved whether the right is natural, civil or human."
+    },
+    {
+     "title": "J. Dallen, review of D. L. Schindler and N. J. Healy, Freedom, Truth, and Human Dignity",
+     "role": "Review of a continuity reading that rejects the Murray route (supports continuity; complicates the site's mechanism)",
+     "citation": "Catholic Books Review (2015), reviewing Grand Rapids: Eerdmans, 2015.",
+     "url": "https://www.catholicbooksreview.org/2015/schindler.html",
+     "note": "Dallen reports Schindler's argument that the dominant juridical reading, which grounds the right in the State's incompetence, opens the way to indifferentism, and that the final text grounds religious freedom in the obligation to seek truth. If so, the State-incompetence premise behind many concord readings is not the Council's own."
+    },
+    {
+     "title": "J. Rooney, An Alleged Contradiction in Dignitatis Humanae",
+     "role": "Close reading of Immortale Dei (supports the site's reading)",
+     "citation": "Angelicum 97.2 (2021), pp. 99–118. Open copy on PhilArchive.",
+     "url": "https://philarchive.org/archive/ROOAAC",
+     "note": "Rooney argues that Immortale Dei, read closely, does not require strict establishment or the penalising of all other religions, so that Leo XIII's teaching on the State's duty leaves room for the Council's civil right within due limits."
+    },
+    {
+     "title": "J. C. Murray, The Problem of Religious Freedom",
+     "role": "Historical argument that Leo XIII's confessional-state model was time-bound (complicates the site's reading)",
+     "citation": "Theological Studies 25.4 (1964), pp. 503–575.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/25.4.1.pdf",
+     "note": "Murray treats Leo XIII's confessional-state theory as historically conditioned and notes that Leo never called it an ideal, placing Leo's central concern in the freedom of the Church. On that reading the duty the site calls doctrinal is itself partly a product of its time, which leans toward the objection."
+    }
+   ]
   },
   {
    "id": "C1",
@@ -5012,7 +5496,7 @@
     "Lateran V",
     "Benedict XIV"
    ],
-   "summary": "Benedict XIV defined usury as taking profit from a loan by reason of the loan itself, which of its nature requires only the return of what was lent; such profit is unjust. He allowed that extrinsic titles can justify more, and that money can be invested in contracts other than lending. Lateran V had approved moderate charges by the Mountains of Piety. The principle has not been withdrawn. What changed is economic reality: when money is ordinarily productive, risk and lost opportunity become ordinary titles. The application changed under the same principle.",
+   "summary": "Benedict XIV taught that taking profit solely by reason of a loan is unjust. Vix pervenit allows separate grounds for compensation and acknowledges investment contracts other than lending. In later commercial practice grounds such as actual loss or foregone profit arose more routinely, and Roman replies tolerated moderate legal interest in practice. Storck defends the same principle and still judges some modern interest unjust. Vermeersch offered money’s newly recognised value in use as part of his explanation.",
    "texts": [
     {
      "label": "Lateran II, canon 13 (1139)",
@@ -5093,7 +5577,7 @@
      "b": "c2-titles",
      "level": "logical",
      "result": "no_conflict",
-     "why": "The same encyclical: profit by reason of the loan as such is unjust; profit by reason of an extrinsic title is not. Modern interest is justified on the second ground.",
+     "why": "Vix pervenit distinguishes gain solely by reason of a loan from compensation under a distinct title. That distinction can justify particular charges. The Roman replies tolerated some doubtful cases in practice.",
      "same_subject": true,
      "same_sense": false,
      "same_time": true
@@ -5127,27 +5611,27 @@
     ]
    ],
    "qualifications": "\"From the loan itself\"; \"by reason of the lending\"; \"titles ... not at all innate or intrinsic in general to the nature of a loan\".",
-   "reception": "The Holy Office in the nineteenth century answered that those taking moderate legal interest were not to be disturbed (non esse inquietandos); the 1917 Code (canon 1543) allowed a legal rate where there is a just title. Some, e.g., John Noonan, read a real change of moral teaching; others read a change of fact.",
+   "reception": "The Holy Office and the Penitentiary gave replies allowing those taking moderate legal interest to be left undisturbed. The 1917 Code, canon 1543, allowed the legal rate unless clearly excessive and required a just and proportionate title for a higher rate. Noonan reads the history as a change in moral doctrine. Storck reads the replies as pastoral toleration and tests actual transactions against the traditional rule.",
    "contingency": "Passes: the economic conditions that make titles ordinary changed (H).",
    "development": "What survives: a loan as such does not earn; exploitation of need is unjust.",
-   "hypothesis": "The principle of Vix pervenit is kept; its application changed with the nature of money and credit. (T)",
+   "hypothesis": "The principle of Vix pervenit stands. Extrinsic titles became ordinary in commercial lending, and Rome tolerated moderate legal interest in practice. (T)",
    "objection": "For centuries the Church condemned charging for a loan of money in itself, not only exploitation, and modern finance charges for the loan as such; calling every interest payment an extrinsic title is a fiction that empties the principle.",
-   "rebuttal": "Vix pervenit itself names the titles and other contracts; what changed is how often they apply. The objection is strongest against consumer lending where no title exists beyond the loan, where the principle still bites.",
+   "rebuttal": "Vix pervenit allows compensation under a separate title and distinguishes loans from other contracts. The toleration of legal interest leaves room to test particular charges, especially in consumer loans, for a genuine title. Storck’s account preserves the traditional principle without invoking a change in the nature of money.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
    "gaps": [
     {
      "what": "The nineteenth-century Holy Office responses on interest",
-     "source": "Collectanea S. C. de Propaganda Fide (Denzinger–Hünermann numbers to verify)",
+     "source": "The Holy Office replies of 1830–1871 and the Penitentiary reply of 1832, as identified by Vermeersch.",
      "settles": "How Rome applied the principle to legal interest."
     }
    ],
-   "next_source": "The Holy Office responses of 1822–1838.",
+   "next_source": "Compare the Holy Office replies from 1830 to 1871 and the Penitentiary’s 1832 reply that Vermeersch lists. Check the scope of each permission against canon 1543 of the 1917 Code.",
    "audio": {
     "taught": "Benedict XIV taught that it is unjust to charge for a loan just because it is a loan, but that other reasons, such as risk or lost profit, can justify a charge, and that money can be honestly invested.",
     "authority": "An encyclical letter, with earlier conciliar canons and Lateran V's decree on the Mountains of Piety.",
-    "permanence": "Permanent: a loan as such does not earn, and exploiting need is unjust. Contingent: how often other titles apply, which changed with the economy."
+    "permanence": "Permanent: the loan itself gives no right to profit. What changed was the frequency of separate grounds for compensation and the Roman practice of tolerating moderate legal interest."
    },
    "related_disputed": [
     "usury"
@@ -5164,6 +5648,10 @@
     {
      "date": "2026-11-28",
      "change": "Added secondary scholarship to the sources for the synthesis, including work that argues against the site's reading."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Recast the usury hypothesis around extrinsic titles and Roman practice, corrected the date range and added the authorised Storck reprint."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -5182,6 +5670,27 @@
      "citation": "First Things, October 2005, reviewing J. T. Noonan, A Church That Can and Cannot Change (2005).",
      "url": "https://www.firstthings.com/article/2005/10/development-or-reversal",
      "note": "Dulles accepts Noonan's history of usury but reads the allowance of compensation to lenders as a refinement of the old teaching, noting that unjust or exorbitant interest is still condemned."
+    },
+    {
+     "title": "A. Vermeersch, Usury",
+     "role": "Moral-theological survey reconciling modern interest with the old prohibition (supports the site's reading)",
+     "citation": "The Catholic Encyclopedia XV (New York, 1912).",
+     "url": "https://www.newadvent.org/cathen/15235c.htm",
+     "note": "Vermeersch explains the acceptance of interest by extrinsic titles such as risk, actual loss and lost profit, accepted since the late sixteenth century, and by the value in use that money gains where profitable investment is widely available. He cites Holy Office replies of 1830 to 1871 and an 1832 Penitentiary reply showing that the Holy See accepted moderate interest in practice without a doctrinal decree. He notes that Vix pervenit was addressed to the Italian bishops and is not infallible."
+    },
+    {
+     "title": "J. Buchmann, A Time for Reconsidering the Catholic Prohibition of Usury",
+     "role": "Historical essay describing a practical erosion of the prohibition (complicates the site's reading)",
+     "citation": "Church Life Journal, 14 July 2021.",
+     "url": "https://churchlifejournal.nd.edu/articles/revisiting-the-catholic-prohibition-of-usury/",
+     "note": "Buchmann does not claim that the Church formally changed its teaching, but traces a long practical erosion through the triple contract, the acceptance of lost profit and the recognition of inflation, and suggests the framework can be saved if not the code. He keeps Aquinas's view that money is consumed in use, which cuts against the claim that the nature of money changed."
+    },
+    {
+     "title": "T. Storck, Is Usury Still a Sin?",
+     "role": "Historical and theological defence of the continuing prohibition",
+     "citation": "Communio: International Catholic Review 36.3 (2009), pp. 447–474. Reprinted with the journal’s permission.",
+     "url": "https://www.renewamerica.com/columns/abbott/100331",
+     "note": "Storck reads the Roman replies as pastoral toleration in cases where the presence of usury was doubtful. He defends the traditional principle and tests modern interest against particular grounds for compensation, including actual loss and inflation."
     }
    ]
   },
@@ -5421,7 +5930,7 @@
     "Vatican II",
     "John Paul II"
    ],
-   "summary": "Nicholas I told the Bulgarians in 866 that confessions extracted by torture are against divine and human law. Innocent IV's Ad extirpanda (1252) allowed civil authorities to use torture on heretics to extract confession, within limits. Gaudium et Spes 27 lists \"torments inflicted on body or mind\" among infamies, and Veritatis Splendor 80 counts physical and mental torture among acts intrinsically evil. The texts on torture are not on the site, so this case is at an early stage. As with slavery, a permission in a papal law appears to contradict a later claim of intrinsic evil; whether the permission asserted a moral proposition must be shown from its text.",
+   "summary": "Nicholas I told the Bulgarians in 866 that confessions extracted by torture are against divine and human law. Innocent IV’s Ad extirpanda (1252) required civil magistrates to coerce confessions under stated limits. As H. A. Kelly shows, it was particular law addressed to north-Italian civil authorities and never entered the Liber Sextus. Gaudium et Spes §27 counts bodily or mental torments among infamies, and Veritatis Splendor §80 includes physical and mental torture among intrinsically evil acts. The tension concerns both what the medieval law commanded and what moral claim its command presupposed.",
    "texts": [
     {
      "label": "Nicholas I, Responsa ad consulta Bulgarorum 86 (866)",
@@ -5438,7 +5947,7 @@
      "local": "none",
      "verified": true,
      "edition": "Bullarium Romanum, Turin ed., III, the constitution beginning on p. 552; law 25 (§26) on p. 556. Dated 15 May 1252.",
-     "checked": "The constitution promulgates laws to be observed by secular magistrates. Law 25: \"Teneatur praeterea potestas, seu rector omnes haereticos, quos captos habuerit, cogere citra membri diminutionem, et mortis periculum, tamquam vere latrones, et homicidas animarum, et fures sacramentorum Dei, et fidei christianae, errores suos expresse fateri, et accusare alios haereticos ... sicut coguntur fures et latrones rerum temporalium, accusare suos complices, et fateri maleficia, quae fecerunt.\" The word torture does not occur.",
+     "checked": "The constitution promulgates laws to be observed by secular magistrates. Law 25: \"Teneatur praeterea potestas, seu rector omnes haereticos, quos captos habuerit, cogere citra membri diminutionem, et mortis periculum, tamquam vere latrones, et homicidas animarum, et fures sacramentorum Dei, et fidei christianae, errores suos expresse fateri, et accusare alios haereticos ... sicut coguntur fures et latrones rerum temporalium, accusare suos complices, et fateri maleficia, quae fecerunt.\" The word torture does not occur. Kelly finds that the law was addressed to north-Italian civil authorities and was not taken into the Liber Sextus.",
      "url": "https://archive.org/details/bullarumdiplomat03cath/page/556/mode/1up"
     },
     {
@@ -5548,13 +6057,13 @@
      "potential_contradiction"
     ]
    ],
-   "qualifications": "Ad extirpanda: \"citra membri diminutionem et mortis periculum\" (to be verified).",
+   "qualifications": "Ad extirpanda, law 25, limits compulsion to what avoids loss of limb and danger of death (citra membri diminutionem et mortis periculum).",
    "reception": "Historians of canon law (Kuttner, Peters) treat the permission as reception of Roman procedure; moralists differ on whether a moral claim was implied.",
    "contingency": "Not to be used to dissolve an intrinsic-evil claim (stage 6 rule).",
    "development": "Undetermined.",
-   "hypothesis": "None yet. (U)",
+   "hypothesis": "Provisionally, Ad extirpanda was a binding particular law adopting a civil procedure. Its authority as law is distinct from the authority of a general moral teaching. Whether its command nonetheless asserted a contrary moral permission remains unresolved. (U)",
    "objection": "A pope permitted torture by law; the Church now teaches torture is intrinsically evil.",
-   "rebuttal": "Not yet attempted. Note that the earlier condemnation by Nicholas I shows the principle was known and taught before the permission.",
+   "rebuttal": "Kelly’s account qualifies Blötzer’s description of an initial papal authorisation: the command was a particular ordinance and did not enter the Liber Sextus as general canon law. Nicholas I had already opposed obtaining confessions by torture. The legal distinction limits the scope and weight of the ordinance while leaving open what judgment about the action it presupposed.",
    "verdict": "unresolved_tension",
    "confidence": "low",
    "stage": 2,
@@ -5563,7 +6072,7 @@
    "audio": {
     "taught": "In 866 Nicholas I said that confessions forced by torture are against God's law. In 1252 Innocent IV let civil courts use limited torture on heretics. The Second Vatican Council and John Paul II taught that torture is an infamy and intrinsically evil.",
     "authority": "A papal letter of guidance; a papal law, since abrogated; a conciliar constitution and an encyclical.",
-    "permanence": "Permanent: torture is intrinsically evil. Unresolved: whether the thirteenth-century law asserted the opposite, which this site has not yet read in full."
+    "permanence": "The later texts teach that torture is intrinsically evil. The medieval rule was particular law. The moral premise of that law remains disputed."
    },
    "related_disputed": [
     "luther-33"
@@ -5589,6 +6098,10 @@
     {
      "date": "2026-11-28",
      "change": "Added secondary scholarship to the sources for the synthesis."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added Kelly and gave a provisional authority-level reading of Ad extirpanda as particular law."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -5600,6 +6113,13 @@
      "citation": "The Catholic Encyclopedia VIII (New York, 1910), section on torture.",
      "url": "https://www.newadvent.org/cathen/08026a.htm",
      "note": "Blötzer reads Ad extirpanda (15 May 1252) as the first papal authorisation of torture, notes its limit citra membri diminutionem et mortis periculum, and records its confirmation by Alexander IV (30 November 1259) and Clement IV (3 November 1265), the reissues the case names as its next source."
+    },
+    {
+     "title": "H. A. Kelly, Judicial Torture in Canon Law and Church Tribunals: From Gratian to Galileo",
+     "role": "Historical study of torture in canon law (supports the site's verdict; also supplies material for a limited concord)",
+     "citation": "The Catholic Historical Review 101.4 (2015), pp. 754 ff. DOI 10.1353/cat.2015.0261. Open copy in UC eScholarship.",
+     "url": "https://escholarship.org/content/qt0xd5815c/qt0xd5815c.pdf?t=s8qqhr",
+     "note": "Kelly argues that the common view that the medieval Church rejected judicial torture rests on a misreading of Gratian, whose canons approve torturing witnesses and sometimes defendants. He notes that Nicholas I condemned extracting confession by beating because confession must be voluntary. Ad extirpanda was addressed to north-Italian civil authorities, never became general law and was not taken into the Liber Sextus."
     }
    ]
   },
@@ -5773,6 +6293,10 @@
     {
      "date": "2026-11-28",
      "change": "Read Libertas 42 in the Vatican Latin. The qualifier is promiscua (indiscriminate), not \"unconditional\"; the comparison and the objection now use the Latin. Verdict unchanged."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -5782,6 +6306,50 @@
      "question": "Does Libertas 42 deny an \"unconditional\" freedom of worship?",
      "finding": "Not in those words. The Latin denies that freedom of thought, writing and teaching and \"promiscuam religionum libertatem\" are rights given by nature; \"unconditional\" is the Vatican translator’s word.",
      "test": "Rephrase the comparison with promiscua. Test whether the Council’s immunity from coercion within due limits is a liberty that treats all religions alike as of right."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "J. C. Murray, The Problem of Religious Freedom",
+     "role": "Theological analysis distinguishing toleration from civil right (supports the site's reading, with a caution)",
+     "citation": "Theological Studies 25.4 (1964), pp. 503–575.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/25.4.1.pdf",
+     "note": "Murray sets out a first view, on which only truth has rights and error receives toleration, and a second view, on which religious freedom is a civil right grounded in dignity and constitutional order while toleration lies outside the constitutional question. This supports treating toleration and right as answers to different questions, though Murray presents the second view as replacing the first."
+    },
+    {
+     "title": "B. W. Harrison, What Does Dignitatis Humanae Mean? A Reply to Arnold Guminski",
+     "role": "Argument for a limited right compatible with Leo XIII (supports the site's reading)",
+     "citation": "Faith & Reason, Autumn–Winter 2005, pp. 243–295; reprinted in the CatholicCulture library.",
+     "url": "https://www.catholicculture.org/culture/library/view.cfm?id=8775",
+     "note": "Harrison separates immunity from coercion from a natural right to propagate a religion, and treats the Council's change as a prudential judgment about modern conditions. The right he defends is narrower than the unrestricted natural right to worship that Leo XIII denied."
+    },
+    {
+     "title": "W. H. Marshner, Dignitatis Humanae and Traditional Teaching on Church and State",
+     "role": "Argument that the right protected is a right to seek truth (supports the site's reading)",
+     "citation": "Faith & Reason (Christendom Press), Fall 1983, pp. 222–248; reprinted in the CatholicCulture library.",
+     "url": "https://www.catholicculture.org/culture/library/view.cfm?id=8778",
+     "note": "Marshner grounds the liberty the Council protects in a right to seek religious truth within due limits, not in a right to error, and so distinguishes it from the unrestricted natural right condemned in the nineteenth century."
+    },
+    {
+     "title": "T. Storck, Recent Discussions of Religious Liberty",
+     "role": "Argument for a right to private practice with restrictable public activity (supports the site's reading)",
+     "citation": "The Josias, 3 June 2021.",
+     "url": "https://thejosias.com/?p=4838",
+     "note": "Storck holds that private religious practice is always a right, while public non-Catholic activity may be restricted where the common good requires, which Dignitatis Humanae 7 allows. He presents this as consistent with Leo XIII."
+    },
+    {
+     "title": "L. King and R. T. Miller, On Integralism, Religious Liberty, and the Authority of the Church",
+     "role": "Argument that the Council affirmed what earlier popes denied (against the site's reading)",
+     "citation": "Public Discourse, 2 February 2019.",
+     "url": "https://www.thepublicdiscourse.com/?p=49141",
+     "note": "King and Miller argue that the twentieth-century popes disagreed with the nineteenth-century popes, so that the right the Council affirms is not the toleration the earlier popes allowed. They reconcile the two only by classing the earlier teaching as non-infallible."
+    },
+    {
+     "title": "M. D. Guerra, review of K. L. Grasso and R. P. Hunt (eds.), Catholicism and Religious Freedom",
+     "role": "Review noting that the leading collection leaves the kind of right unsettled (complicates the site's reading)",
+     "citation": "Journal of Markets & Morality, pp. 388–390, reviewing Lanham: Rowman & Littlefield, 2006; volume to be confirmed.",
+     "url": "https://marketsandmorality.com/index.php/mandm/article/download/242/232",
+     "note": "Guerra observes that the essays repeatedly fail to specify whether the right to religious freedom is natural, civil or human. That is the exact point on which the objection from Leo XIII's denial of a natural right turns."
     }
    ]
   },
@@ -5936,8 +6504,8 @@
    "contingency": "Not applicable: doctrine of inspiration. Methods are contingent; the doctrine is not.",
    "development": "What survives: God is author of all Scripture; what the writers assert, the Spirit asserts; Scripture is without error in what it asserts.",
    "hypothesis": "Dei Verbum describes the purpose of Scripture's truth and applies the literary-form principle of Divino afflante; it does not restrict inerrancy to salvific matters. (T)",
-   "objection": "The final text dropped \"salutaris\" as an adjective of truth only after debate, and the phrase \"for the sake of our salvation\" was kept precisely to qualify what is inerrant; many exegetes and some bishops took it so.",
-   "rebuttal": "The change from \"veritas salutaris\" to \"veritatem quam Deus nostrae salutis causa\" was made, per the relatio, to avoid the restrictive reading. That is evidence for the purpose reading; the objection is a live school dispute, not a contradiction of Leo XIII.",
+   "objection": "At Paul VI’s request, the commission removed the adjective salutarem and substituted a relative clause without a further vote on the wording. Harrison concedes that the replacement can still be read to restrict the truth taught without error to salvific matters.",
+   "rebuttal": "Harrison records the relator’s distinction between a formal specification and a material limit. The drafting history favours a purpose reading, as do the footnotes and the absence of an express restriction. The final relative clause still allows the objection’s reading, so the history alone leaves the question open.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
@@ -5968,10 +6536,51 @@
     {
      "date": "2026-11-18",
      "change": "Draft created from the texts the site holds; primary sources not yet verified against critical editions."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added scholarship and corrected the drafting history of the salvific clause in Dei Verbum §11."
     }
    ],
-   "last_reviewed": "2026-11-18",
-   "gate": null
+   "last_reviewed": "2026-11-28",
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "B. W. Harrison, The Truth and Salvific Purpose of Sacred Scripture according to Dei Verbum, Article 11",
+     "role": "Drafting-history argument that Dei Verbum does not restrict inerrancy (supports the site's reading; concedes the objection's opening)",
+     "citation": "Living Tradition (Roman Theological Forum) 59 (July 1995).",
+     "url": "https://rtforum.org/lt/lt59.html",
+     "note": "Harrison traces the schemas from completely free of all error to the addition of salutarem, and reports the relator's statement that the term was a formal specification, not a material limitation. He notes that Paul VI asked for the adjective to be removed and that the commission put in a relative clause instead, which he concedes remains open to a restrictive reading. He argues that the test of inerrancy must be what is affirmed, not subject matter."
+    },
+    {
+     "title": "B. W. Harrison, Does Vatican Council II Allow for Errors in Sacred Scripture?",
+     "role": "Textual argument against the restrictive reading (supports the site's reading)",
+     "citation": "Living Tradition 145–146 (March–May 2010); first published in Divinitas 52.3 (2009).",
+     "url": "https://rtforum.org/lt/lt145-6.html",
+     "note": "Harrison argues against the restrictive reading in the 2008 Synod's working document from the absence of any word for only in the Latin, the relator's distinction, the logic of the sentence and the sources in the footnote. He cites Cardinal Bea's 1967 commentary denying that the final text implies restricted inerrancy."
+    },
+    {
+     "title": "J. D. Rooney, Wholly Inspired: Historical-Critical Studies and Contradictions in the Bible",
+     "role": "Theological essay treating the clause as interpretive restraint (partly supports the site's reading)",
+     "citation": "Church Life Journal, 4 August 2023.",
+     "url": "https://churchlifejournal.nd.edu/articles/wholly-inspired-historical-critical-studies-and-contradictions-in-the-bible/",
+     "note": "Rooney affirms that Scripture is wholly inspired and inerrant and rejects reading the clause as a concession of partial inspiration. He treats for the sake of our salvation as a principle of interpretive restraint: the authors did not assert scientific or historical claims that do not serve salvation, which narrows what counts as asserted."
+    },
+    {
+     "title": "P. Moller, What Should They Be Saying about Biblical Inspiration? A Note on the State of the Question",
+     "role": "Survey arguing that complete inerrancy is not a proper conclusion (against the site's reading)",
+     "citation": "Theological Studies 74 (2013), pp. 605–631.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/11/4-Moller-S.J.-What-Should-They-Be-Saying.pdf",
+     "note": "Moller locates biblical truth in the canon as a whole rather than in single passages, and holds that complete inerrancy is not a proper conclusion and that inspiration should not be reduced to inerrancy. He draws on Grillmeier's commentary, Raymond Brown and the 1993 Biblical Commission document, but does not discuss the drafting history of salutaris."
+    },
+    {
+     "title": "J. Bermender, review of Pontifical Biblical Commission, The Inspiration and Truth of Sacred Scripture",
+     "role": "Review of the 2014 Commission document (complicates the site's reading)",
+     "citation": "Catholic Books Review (2015), reviewing the English edition (Collegeville: Liturgical Press, 2014).",
+     "url": "https://catholicbooksreview.org/2015/biblical.html",
+     "note": "Bermender reports that the Commission extends Scripture's truth to all of God's communication pertaining to salvation, and in practice treats history-like Old Testament narratives as not necessarily factual. He worries that this weakens revelation through deeds in history, and notes that the document is not magisterial."
+    }
+   ]
   },
   {
    "id": "D1",
@@ -6513,10 +7122,10 @@
     "Doctrine of the Faith",
     "Benedict XVI"
    ],
-   "summary": "Leo XIII declared in 1896 that ordinations in the Anglican rite \"have hitherto been and are invalid and entirely void\", for defect of form and of intention. The 1998 commentary on the Profession of Faith gives this declaration as an example of a truth held definitively. Later discussion has asked whether ordinations in which bishops of undoubtedly valid orders took part (the \"Dutch touch\") change the facts. The rule (form and intention are required) is doctrine; the judgment on the Ordinal is a dogmatic fact; the validity of a particular later ordination is a question of fact about that ordination. A changed fact in a later case does not reverse the judgment on the rite. Anglicanorum Coetibus (2009) provides for the absolute ordination of former Anglican clergy, in line with 1896.",
+   "summary": "In a letter dated 13 September 1896 and published 18 September 1896, according to S. F. Smith, Leo XIII declared that ordinations in the Anglican rite \"have hitherto been and are invalid and entirely void\", for defect of form and of intention. The 1998 commentary on the Profession of Faith gives this declaration as an example of a truth held definitively. Later discussion has asked whether ordinations in which bishops of undoubtedly valid orders took part (the \"Dutch touch\") change the facts. The rule (form and intention are required) is doctrine; the judgment on the Ordinal is a dogmatic fact; the validity of a particular later ordination is a question of fact about that ordination. A changed fact in a later case does not reverse the judgment on the rite. Anglicanorum Coetibus (2009) provides for the absolute ordination of former Anglican clergy, in line with 1896.",
    "texts": [
     {
-     "label": "Leo XIII, Apostolicae curae (13 September 1896)",
+     "label": "Leo XIII, Apostolicae curae (dated 13 September 1896, published 18 September 1896 per Smith)",
      "refs": [
       "1963",
       "1964",
@@ -6636,7 +7245,7 @@
    "development": "What survives: the rule on form and intention; the judgment on the rite.",
    "hypothesis": "A doctrinal rule applied to a historical rite in a dogmatic fact; later facts about particular ordinations are a separate question. (T)",
    "objection": "The 1998 commentary's example is itself an authentic, non-definitive text; a dogmatic fact about a sixteenth-century rite rests on historical judgments (of intention) that are reformable.",
-   "rebuttal": "That is a fair objection to the grade, which the site records as definitive only on the commentary's authority (P7). It does not create a contradiction between the texts.",
+   "rebuttal": "The site assigns the judgment definitive weight on the authority of the 1998 commentary (P7). S. K. Wood records Ladislas Örsy’s objection that the commentary lacks magisterial standing of its own and does not establish what definitive teaching is. That challenges the grade assigned to the judgment; the case still distinguishes the historical rite from questions about particular later ordinations.",
    "verdict": "plausible_concord",
    "confidence": "medium",
    "stage": 9,
@@ -6667,6 +7276,10 @@
     {
      "date": "2026-11-28",
      "change": "Added secondary scholarship to the sources for the synthesis."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Distinguished the letter’s date from publication and added Wood’s account of Örsy’s objection."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -6678,6 +7291,13 @@
      "citation": "The Catholic Encyclopedia I (New York, 1907).",
      "url": "https://www.newadvent.org/cathen/01491a.htm",
      "note": "Smith sets out the arguments over the Edwardine Ordinal on both sides, the practice of reordaining convert clergy from Mary's reign onward, and Leo XIII's decision in Apostolicae curae, which he dates by its publication, 18 September 1896."
+    },
+    {
+     "title": "S. K. Wood, Protecting the Faith: Ad Tuendam Fidem (report of the Ecclesiology Continuing Group)",
+     "role": "Report of critiques of the 1998 commentary by Örsy and Fahey (against the site's reading of the commentary's weight)",
+     "citation": "Proceedings of the Catholic Theological Society of America 54 (1999), pp. 161–162.",
+     "url": "https://ejournals.bc.edu/index.php/ctsa/article/download/4373/3897/8043",
+     "note": "Wood reports Fahey's judgment that the commentary's use of Apostolicae curae was ecumenically insensitive, and Örsy's argument, from his exchange with Cardinal Ratzinger, that the commentary is neither official magisterium nor a contribution to theology and does not explain what definitive teaching is. This supports the objection that the example is itself not definitive."
     }
    ]
   },
@@ -6702,7 +7322,7 @@
     "Pius VI",
     "International Theological Commission"
    ],
-   "summary": "Innocent III taught that the punishment of original sin is the loss of the vision of God. Florence taught that souls departing in original sin only go down at once to hell, to be punished with different penalties. Trent defined the necessity of infant baptism. Pius VI condemned the Jansenist charge that limbo is a Pelagian fable. The International Theological Commission (2007) found serious grounds to hope that unbaptised infants are saved, while calling limbo a still possible opinion. Limbo was never defined; Pius VI defended its admissibility, not its truth; the Commission's hope is non-definitive. What remains definitive is the necessity of baptism and the reality of original sin. The texts fit together at their grades.",
+   "summary": "Innocent III taught that the punishment of original sin is the loss of the vision of God. Lyons II and Florence taught that souls departing in original sin only go down at once to hell, to be punished with unequal punishments. Trent defined the necessity of infant baptism. Pius VI condemned the Jansenist charge that limbo is a Pelagian fable. The International Theological Commission (2007) found serious grounds to hope that unbaptised infants are saved, while calling limbo a still possible opinion. Limbo was never defined; Pius VI defended its admissibility, not its truth; the Commission's hope is non-definitive. What remains definitive is the necessity of baptism and the reality of original sin. The texts fit together at their grades.",
    "texts": [
     {
      "label": "Innocent III, Maiores Ecclesiae causas (1201)",
@@ -6711,6 +7331,16 @@
      ],
      "local": "excerpt",
      "verified": false
+    },
+    {
+     "label": "Lyons II, profession of faith of Michael Palaeologus (1274)",
+     "refs": [
+      "464"
+     ],
+     "local": "excerpt",
+     "verified": true,
+     "edition": "DS 856 (Denzinger n. 464). See also ITC, The Hope of Salvation, §37.",
+     "checked": "The profession speaks of the destiny of souls who die in mortal sin or with original sin alone, with different punishments."
     },
     {
      "label": "Florence, Laetentur caeli (1439)",
@@ -6869,15 +7499,15 @@
    "contingency": "Not applicable.",
    "development": "What survives: original sin, the necessity of baptism, the loss of the vision of God as its penalty. Open: whether God supplies for infants who die unbaptised.",
    "hypothesis": "The hope is that God frees such infants from original sin in ways known to him, so that Florence's proposition does not apply to them; this keeps every definitive statement. (T)",
-   "objection": "Florence and the medieval teaching assume that unbaptised infants do die in original sin; the hope removes the case to which the dogma was meant to apply.",
-   "rebuttal": "The dogma says what happens to those who die in original sin; it does not define who in fact does. The objection is real against the claim that the hope is certain, which the ITC does not make.",
+   "objection": "Lyons II and Florence speak of souls dying in original sin alone as subject to unequal punishments, and the medieval application assumes that some infants die in that state. Oakes observes that language of punishment also sits uneasily with a painless limbo. The hope of salvation therefore changes how the traditional judgment is applied to unbaptised infants.",
+   "rebuttal": "The councils specify what happens to those who die in original sin alone. The case for concord depends on distinguishing that proposition from the medieval assumption about who dies in that state. Sullivan describes the hope proposed by the ITC as a doctrinal development, and the Commission itself describes it as a hope.",
    "verdict": "plausible_concord",
    "confidence": "high",
    "stage": 9,
    "gaps": [],
-   "next_source": "Laetentur caeli in the Latin of the Conciliorum Oecumenicorum Decreta, for the clause on original sin only.",
+   "next_source": "Compare the Latin clauses on original sin alone in the Lyons II profession of faith and Florence’s Laetentur caeli in Conciliorum Oecumenicorum Decreta.",
    "audio": {
-    "taught": "The Church teaches that original sin is real and baptism is necessary. Florence taught that those who die in original sin alone are deprived of heaven. Pius VI defended the idea of limbo against the charge of heresy. A theological commission in 2007 found serious grounds to hope that unbaptised infants are saved.",
+    "taught": "The Church teaches that original sin is real and baptism is necessary. Lyons II and Florence taught that those who die in original sin alone are deprived of heaven. Pius VI defended the idea of limbo against the charge of heresy. A theological commission in 2007 found serious grounds to hope that unbaptised infants are saved.",
     "authority": "Conciliar definitions; a papal censure; a study by a theological commission.",
     "permanence": "Permanent: original sin and the necessity of baptism. Never defined: limbo. Hope, not certainty: the salvation of these infants."
    },
@@ -6899,6 +7529,10 @@
     {
      "date": "2026-11-28",
      "change": "Read nos. 32, 37, 40–41, 70 and 102–103 of the 2007 document on vatican.va and added them to the collection. No. 37 takes the reading that removes the conflict with Florence; the matrix result is now \"apparent\". Verdict unchanged."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added scholarship, named Lyons II and Florence in the objection and recorded Sullivan’s development reading."
     }
    ],
    "last_reviewed": "2026-11-28",
@@ -6908,6 +7542,29 @@
      "question": "How does the Commission relate its hope to Florence?",
      "finding": "It reads the medieval statements on \"different punishments\" as concerning the immediacy of judgment, and says they do not oblige us to think that unbaptised infants necessarily die with original sin (no. 37). It holds that infants are not saved without being freed from original sin by grace (no. 32).",
      "test": "The comparison with Florence now rests on the Commission’s own reading. Test it against the wording of Laetentur caeli in a critical edition."
+    }
+   ],
+   "research_sources": [
+    {
+     "title": "G. J. Dyer, Limbo: A Theological Evaluation",
+     "role": "Theological assessment of the standing of limbo (supports the site's reading)",
+     "citation": "Theological Studies 19.1 (1958), pp. 32–49. DOI 10.1177/004056395801900102.",
+     "url": "https://theologicalstudies.net/wp-content/uploads/2022/08/19.1.2.pdf",
+     "note": "Dyer shows that limbo was an open question from the sixteenth to the eighteenth century and won only common but uncertain acceptance in the nineteenth, with most manuals rating it a common opinion. Reading Gerdil's drafting notes, he argues that Auctorem fidei 26 censures not the denial of limbo but its denial as a Pelagian fable."
+    },
+    {
+     "title": "F. A. Sullivan, The Development of Doctrine about Infants Who Die Unbaptized",
+     "role": "Historical-theological account of the hope as development (supports the site's reading; concedes a real shift)",
+     "citation": "Theological Studies 72.1 (2011), pp. 3–14. DOI 10.1177/004056391107200101.",
+     "url": "https://doi.org/10.1177/004056391107200101",
+     "note": "Sullivan traces three stages: Augustine's view that such infants suffer the mildest pains of hell, the medieval limbo of natural happiness, and John Paul II's words that an aborted child lives in the Lord, which the International Theological Commission developed. Framing the change as development, he admits a real shift in the Church's understanding."
+    },
+    {
+     "title": "E. T. Oakes, Antinomies of Limbo: Some Historical Milestones",
+     "role": "Historical-theological essay on unresolved tensions in the tradition (complicates the site's reading)",
+     "citation": "First Things (web), 21 June 2007.",
+     "url": "https://firstthings.com/antinomies-of-limbo-some-histo/",
+     "note": "Oakes traces the question from Augustine through the medieval mitigation, the Jansenists and de Lubac, and notes that Lyons II and Florence seem to envisage some punishment for those dying in original sin alone, which sits uneasily with a painless limbo. He holds that papal interventions managed these antinomies without resolving them."
     }
    ]
   },
@@ -7108,10 +7765,30 @@
     {
      "date": "2026-11-28",
      "change": "Added Sacrosanctum Concilium 55 to the collection and quoted the clause on the dogmatic principles of Trent."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "Added the scholarship reviewed for the continuity report."
     }
    ],
    "last_reviewed": "2026-11-28",
-   "gate": null
+   "gate": null,
+   "research_sources": [
+    {
+     "title": "G. Constant, Concession à l'Allemagne de la communion sous les deux espèces",
+     "role": "Historical study of the 1564 grant of the chalice (supports the site's reading; also documents its withdrawal)",
+     "citation": "2 vols., Paris: E. de Boccard, 1923 (BEFAR 128) (in French). Volume 2: https://archive.org/details/concalallemagne02consuoft",
+     "url": "https://archive.org/details/concalallemagne01consuoft",
+     "note": "Constant treats the question as one of religious history rather than doctrine, setting the grant within a conflict between those who sought reform through disciplinary concessions and those who wanted inflexible discipline. Pius IV's chalice for Germany was the first such concession, and Constant judges Pius V's reversal a mistake. He traces the grant from 1548 to its suppression in 1621."
+    },
+    {
+     "title": "C. M. O'Brien, Chalice of Salvation: Historical, Symbolic, and Phenomenological Reflections on Communion with the Blood of Christ",
+     "role": "Historical and theological study of the chalice (supports the site's reading)",
+     "citation": "Religions 17.4 (2026), art. 471. DOI 10.3390/rel17040471. Open access.",
+     "url": "https://www.mdpi.com/2077-1444/17/4/471",
+     "note": "O'Brien summarises Constance and Trent's twenty-first session, which held that Communion under both kinds is not necessary for salvation and that the Church had just reasons for giving the laity bread only. He reads Sacrosanctum Concilium 55 as permitting both kinds without retracting Trent's dogmatic principles, and argues on symbolic grounds for the chalice."
+    }
+   ]
   }
  ],
  "sealed": {

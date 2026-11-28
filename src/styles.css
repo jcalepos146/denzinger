@@ -622,3 +622,9 @@ h1[tabindex="-1"]:focus, .entry[tabindex="-1"]:focus { outline: none; }
 .sealform label { font-weight: 600; }
 .sealform input { flex: 1 1 16rem; font: inherit; padding: .5rem .6rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); color: var(--ink); }
 .seal-list { font-family: var(--sans); }
+.sealdoc { line-height: 1.6; }
+.sealdoc h2, .sealdoc h3, .sealdoc h4, .sealdoc h5 { font-family: var(--sans); margin: 1.6rem 0 .5rem; }
+.sealdoc blockquote { margin: .8rem 0; padding: .1rem 0 .1rem 1rem; border-left: 3px solid var(--rule); color: var(--ink); }
+.sealdoc code { font-size: .9em; }
+.sealdoc a { overflow-wrap: anywhere; }
+.sealdoc hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5rem 0; }

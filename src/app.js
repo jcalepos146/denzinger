@@ -1811,7 +1811,7 @@ function renderSealed(h) {
   if (UNSEALED) {
     view.innerHTML = `<div class="eyebrow"><a href="#continuity">Hermeneutic of ecclesial continuity</a></div><h1 class="page-h">Sealed research</h1>
       <div class="cnotice" role="note"><b>Open in this tab only.</b> This research is untested and not Church teaching. It was decrypted in this browser; closing the tab locks it again.</div>
-      ${list}<p><button class="btn" id="sealLock" type="button">Lock it again now</button></p>`;
+      ${list}${sealedDocList()}<p><button class="btn" id="sealLock" type="button">Lock it again now</button></p>`;
     $('sealLock').onclick = () => { sessionStorage.removeItem(SEAL_KEY); location.hash = 'sealed'; location.reload(); };
     return;
   }
@@ -1839,6 +1839,67 @@ function renderSealed(h) {
     }
   };
 }
+/* The documents sealed with the research (private/docs/*.md): listed and read only once the file is open in this tab. */
+const SEALED_DOCS = UNSEALED && UNSEALED.docs && typeof UNSEALED.docs === 'object' ? UNSEALED.docs : {};
+const sealDocTitle = (f, text) => { const m = /^#\s+(.+)$/m.exec(text || ''); return m ? m[1].trim() : f.replace(/\.md$/, '').replace(/[-_]+/g, ' '); };
+function sealedDocList() {
+  const names = Object.keys(SEALED_DOCS).sort();
+  if (!names.length) return '';
+  return `<h2 class="sect-h">Sealed documents (${names.length})</h2><ul class="seal-list">${names.map(f =>
+    `<li><a href="#sealdoc/${esc(encodeURIComponent(f))}">${esc(sealDocTitle(f, SEALED_DOCS[f]))}</a> <span class="cite">${esc(f)}</span></li>`).join('')}</ul>`;
+}
+function renderSealedDoc(f) {
+  view.className = 'col';
+  const text = SEALED_DOCS[f];
+  if (typeof text !== 'string') {
+    view.innerHTML = `<div class="eyebrow"><a href="#sealed">Sealed research</a></div><h1 class="page-h">Not found</h1><p>No sealed document is called ${esc(f)}.</p>`;
+    return;
+  }
+  view.innerHTML = `<div class="eyebrow"><a href="#continuity">Hermeneutic of ecclesial continuity</a> · <a href="#sealed">Sealed research</a></div>
+    <div class="cnotice" role="note"><b>Sealed document, open in this tab only.</b> Untested and not for citation. <a href="#sealed">Back to the list</a>.</div>
+    <article class="sealdoc">${mdDoc(text)}</article>
+    <p><button class="btn" id="sealDocDl" type="button">Download ${esc(f)}</button></p>`;
+  $('sealDocDl').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type: 'text/markdown;charset=utf-8' }));
+    a.download = f; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+}
+/* Markdown for the sealed documents: headings, paragraphs, block quotes, lists, rules, bold, italics, code and https links.
+   Everything is escaped first, so a document can carry no markup or script of its own. */
+function mdInline(s) {
+  return s.replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, (m, t, u) => `<a href="${u}" rel="noopener noreferrer" target="_blank">${t}</a>`)
+    .replace(/(^|[\s(])(https:\/\/[^\s<)]+[^\s<).,;:])/g, (m, pre, u) => `${pre}<a href="${u}" rel="noopener noreferrer" target="_blank">${u}</a>`)
+    .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g, '$1<i>$2</i>');
+}
+function mdDoc(text) {
+  const out = [], lines = esc(text.replace(/\r\n?/g, '\n')).split('\n');
+  let para = [], list = null, quote = [];
+  const flushPara = () => { if (para.length) { out.push(`<p>${mdInline(para.join(' '))}</p>`); para = []; } };
+  const flushList = () => { if (list) { out.push(`<${list.tag}>${list.items.map(i => `<li>${mdInline(i)}</li>`).join('')}</${list.tag}>`); list = null; } };
+  const flushQuote = () => { if (quote.length) { out.push(`<blockquote>${mdDoc(unesc(quote.join('\n')))}</blockquote>`); quote = []; } };
+  const flush = () => { flushPara(); flushList(); flushQuote(); };
+  for (const line of lines) {
+    let m;
+    if (/^&gt;\s?/.test(line)) { flushPara(); flushList(); quote.push(line.replace(/^&gt;\s?/, '')); continue; }
+    flushQuote();
+    if (!line.trim()) { flushPara(); flushList(); }
+    else if ((m = /^(#{1,4})\s+(.+)$/.exec(line))) { flush(); const n = Math.min(m[1].length + 1, 5); out.push(`<h${n}>${mdInline(m[2])}</h${n}>`); }
+    else if (/^\s*(-{3,}|\*{3,})\s*$/.test(line)) { flush(); out.push('<hr>'); }
+    else if ((m = /^\s*([-*]|\d+\.)\s+(.+)$/.exec(line))) {
+      flushPara(); const tag = /\d/.test(m[1]) ? 'ol' : 'ul';
+      if (!list || list.tag !== tag) { flushList(); list = { tag, items: [] }; }
+      list.items.push(m[2]);
+    }
+    else if (list && /^\s{2,}\S/.test(line)) list.items[list.items.length - 1] += ' ' + line.trim();
+    else { flushList(); para.push(line.trim()); }
+  }
+  flush();
+  return out.join('\n');
+}
+function unesc(s) { return s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); }
 async function unseal(pw) {
   if (!window.crypto || !crypto.subtle || !window.DecompressionStream) throw new Error('this browser cannot decrypt it here (a secure https page and a current browser are needed)');
   const res = await fetch(new URL(SEALED.file, document.baseURI), { cache: 'no-store' });
@@ -2806,8 +2867,10 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   let m;
   Marks.editing = null; Cite.open = null; stopSpeech();
-  if (SEALED && (h === 'sealed' || (!UNSEALED && SEALED_TARGETS.has(h.replace(/-(gate|sources)$/, ''))))) {
+  if (SEALED && (h === 'sealed' || (!UNSEALED && (h.startsWith('sealdoc/') || SEALED_TARGETS.has(h.replace(/-(gate|sources)$/, '')))))) {
     setView('sealed'); highlightTerms = []; renderSealed(h); window.scrollTo(0, 0);
+  } else if (SEALED && UNSEALED && h.startsWith('sealdoc/')) {
+    setView('sealed'); highlightTerms = []; renderSealedDoc(h.slice(8)); window.scrollTo(0, 0);
   } else if ((m = h.match(/^n(.+)$/)) && byId.has(m[1])) {
     const e = byId.get(m[1]); state.era = e.era; setView('read'); renderEra(e.era, e.id);
   } else if ((m = h.match(/^e(\d+)$/)) && ERAS[+m[1]]) {
