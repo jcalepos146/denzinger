@@ -48,3 +48,34 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Verify the published reader
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import time
+          from urllib.request import Request, urlopen
+
+          base = os.environ["PAGES_URL"].rstrip("/") + "/"
+          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json")
+          for attempt in range(6):
+              try:
+                  for path in paths:
+                      url = f"{base}{path}?deploy={os.environ['GITHUB_RUN_ID']}-{attempt}"
+                      request = Request(url, headers={"Cache-Control": "no-cache"})
+                      with urlopen(request, timeout=10) as response:
+                          if not path and b'aria-label="Search Denzinger"' not in response.read():
+                              raise ValueError("Pages is serving a different homepage")
+                          if path.endswith(".json"):
+                              json.load(response)
+                      print(f"Verified /{path}")
+                  break
+              except (OSError, ValueError) as error:
+                  if attempt == 5:
+                      raise
+                  print(f"Waiting for Pages: {error}", flush=True)
+                  time.sleep(10)
+          PY
