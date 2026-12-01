@@ -13,6 +13,7 @@ first and stops with a list of problems if anything does not line up.
 """
 import argparse, csv, datetime, html, io, json, os, re, shutil, struct, sys, zlib
 from library import inventory, validate_library, validate_relations
+from sources_app import build_sources
 from continuity import validate_continuity, compact_continuity, llms_section, audio_script, case_refs
 from source_editions import load_editions, render_editions
 from sealed import load_private, merge_sealed, validate_sealed, stale_note, SEALED_FILE
@@ -1041,6 +1042,7 @@ def pages_build(args):
     urls = entry_pages(d, raw, derived, out, url)
     nshort = short_links(d, out, url)
     files = open_data(d, raw, derived, out, url, built)
+    nlib = build_sources(d, order, out, url, built, editions, head)
     os.makedirs(os.path.join(out, 'icons'), exist_ok=True)
     for s in (180, 192, 512):
         png(s, os.path.join(out, 'icons', f'icon-{s}.png'))
@@ -1061,7 +1063,7 @@ def pages_build(args):
     if url:
         sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
               f'<url><loc>{esc(url)}</loc><lastmod>{built}</lastmod></url>',
-              f'<url><loc>{esc(editions_url)}</loc></url>']
+              f'<url><loc>{esc(editions_url)}</loc></url>', f'<url><loc>{esc(url)}sources/</loc></url>']
         sm += [f'<url><loc>{esc(u)}</loc></url>' for u in urls]
         write(os.path.join(out, 'sitemap.xml'), '\n'.join(sm + ['</urlset>', '']))
     write(os.path.join(out, '404.html'), head('Page not found · ' + TITLE, DESC, '', './') +
@@ -1070,7 +1072,7 @@ def pages_build(args):
           'location.replace(base+(m?"#n"+decodeURIComponent(m[1]).replace(/_s/g,"*"):""));})();</script>'
           '<p style="font-family:sans-serif;padding:2rem">Page not found. <a href="./">Open the reader</a>.</p></body></html>\n')
     size = sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(out) for f in fs)
-    print(f'Built {len(urls)} entry pages, {nshort} short links, {len(files)} data files; {size / 1e6:.1f} MB in {out}')
+    print(f'Built {len(urls)} entry pages, {nshort} short links, {len(files)} data files, the source library ({nlib} files); {size / 1e6:.1f} MB in {out}')
 
 
 if __name__ == '__main__':

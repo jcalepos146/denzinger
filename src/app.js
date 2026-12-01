@@ -479,6 +479,7 @@ function renderHome() {
     <h2 class="sect-h">Guides and indexes</h2>
     <div class="guides">
       <a class="guide" href="#coverage"><b>Coverage and requests</b><span>What is included, what still needs review, and how to propose a source or save a research gap.</span></a>
+      ${PAGES ? '<a class="guide" href="sources/"><b>Source Library</b><span>Read each document whole, from beginning to end, with the Latin beside the English, and search every text. A companion site built from the same data.</span></a>' : ''}
       <a class="guide" href="#library"><b>Sources and coverage</b><span>Find documents, check which passages are included, and open complete primary sources. Provenance and review status for every entry.</span></a>
       <a class="guide" href="#catechism"><b>Roman Catechism</b><span>The Catechism of the Council of Trent, chapter by chapter, with the texts in this collection that each chapter explains.</span></a>
       <a class="guide" href="#timeline"><b>Timeline</b><span>Every entry by date and weight: where definitions, canons and condemnations cluster across twenty centuries.</span></a>
@@ -682,7 +683,7 @@ function renderLibrary(fixedRecords) {
     <label>Collection<select id="libraryCollection"><option value="">All collections</option>${collections.map(c => `<option ${LIB_FILTER.collection === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
     <label>Local coverage<select id="libraryCoverage"><option value="">All coverage</option>${Object.entries(COVERAGE_LABEL).map(([k,v]) => `<option value="${k}" ${LIB_FILTER.coverage === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div>
     ${PAGES ? '<p class="count">Download the <a href="data/documents.json">complete source inventory (JSON)</a> or <a href="data/coverage.csv">coverage spreadsheet (CSV)</a>.</p>' : ''}
-    <p>${PAGES ? '<a href="editions/">Browse source editions and transcriptions</a> · ' : ''}<a href="#coverage">See coverage priorities or propose a missing source</a>.</p>
+    <p>${PAGES ? '<a href="sources/">Read the documents whole in the Source Library</a> · <a href="editions/">Browse source editions and transcriptions</a> · ' : ''}<a href="#coverage">See coverage priorities or propose a missing source</a>.</p>
     <div id="libraryList" aria-live="polite"></div>`;
   function update() {
     const rows = (fixedRecords || LIBRARY.records).filter(r => libraryMatches(r, LIB_FILTER.q) && (!LIB_FILTER.collection || r.collection === LIB_FILTER.collection) && (!LIB_FILTER.coverage || r.coverage === LIB_FILTER.coverage));
@@ -703,6 +704,7 @@ function renderSource(id) {
     <h1>${esc(r.title)}</h1><p>${esc(r.issuer || 'Issuing body not yet established for this source group')}${r.date ? ' · ' + esc(r.date) : r.year ? ' · ' + r.year + (r.yearExact ? '' : ' (approximate)') : ''}${r.genre ? ' · ' + esc(r.genre) : ''}</p>
     <p><b>${COVERAGE_LABEL[r.coverage]}.</b> ${entries.length} local entries.${r.totalSections ? ` ${new Set(entries.map(e => e.id.replace(/^[A-Z]+/, '').replace(/-\d+$/, '')).filter(n => /^\d+$/.test(n))).size} of ${r.totalSections} numbered sections represented${r.coverage === 'full-text' ? '' : '; text within those sections may also be abridged'}.` : ''}</p>
     ${r.coverage !== 'full-text' && entries.length ? '<p>This view presents the material included in this collection. Read the complete source for its surrounding argument, notes and omitted passages.</p>' : ''}
+    ${PAGES && r.grouping === 'catalogued' && entries.length ? `<p><a href="sources/#/doc/${encodeURIComponent(r.id)}">Read it as one text in the Source Library</a></p>` : ''}
     ${r.sourceLinks.length ? `<p class="source-links">${sourceLinks(r)}</p>` : '<p>No document-level full-text link has been verified for this group yet.</p>'}
     ${entries.length ? `<div class="era-tools">${latinSeg()}</div>` : ''}
     <details class="source-details"><summary>Provenance and editorial status</summary><dl>

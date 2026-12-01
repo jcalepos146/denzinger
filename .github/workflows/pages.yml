@@ -60,7 +60,7 @@ jobs:
           from urllib.request import Request, urlopen
 
           base = os.environ["PAGES_URL"].rstrip("/") + "/"
-          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json")
+          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json", "sources/", "sources/data/catalog.json")
           for attempt in range(6):
               try:
                   for path in paths:
@@ -69,6 +69,8 @@ jobs:
                       with urlopen(request, timeout=10) as response:
                           if not path and b'aria-label="Search Denzinger"' not in response.read():
                               raise ValueError("Pages is serving a different homepage")
+                          if path == "sources/" and b'aria-label="Search the source library"' not in response.read():
+                              raise ValueError("Pages is not serving the source library")
                           if path.endswith(".json"):
                               json.load(response)
                       print(f"Verified /{path}")
