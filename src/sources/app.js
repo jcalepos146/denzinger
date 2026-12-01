@@ -132,7 +132,8 @@
     return head + `<article class="ent" id="e-${esc(r.id)}" data-id="${esc(r.id)}">
       <a class="no" href="${base}/${enc(r.id)}" title="Link to this passage">${esc(label(r.id))}${ds}</a>
       ${body}
-      <p class="tools"><a href="${readerLink(r.id)}">Open in the Denzinger reader</a></p>
+      <p class="tools"><a href="${readerLink(r.id)}">Open in the Denzinger reader</a>${(r.at || []).map(([ia, leaf, cite, how]) =>
+        ` · <a href="#/book/${esc(ia)}/n${leaf}" title="${how === 'text' ? 'Found by matching the Latin against the scan' : 'Found by the cited column or page; not checked against the text'}">${esc(cite)}${how === 'text' ? '' : ' (near)'}</a>`).join('')}</p>
     </article>`;
   }
   function highlight(text, words) {
@@ -491,6 +492,12 @@
     q.addEventListener('input', draw); draw();
   }
 
+  function onScan(ia, k) {
+    const ids = ((CAT.onScan || {})[ia] || {})[String(k)] || [];
+    if (!ids.length) return '';
+    return `<p class="note">On this scan, matched against the collection’s Latin: ${ids.map(([id, n, doc]) =>
+      `<a href="${docById.has(doc) ? '#/doc/' + esc(doc) : '#/s/' + n}/${enc(id)}">${esc(label(id))}</a>`).join(', ')}.</p>`;
+  }
   const books = new Map();
   async function gunzipBytes(url) {
     const res = await fetch(url);
@@ -565,6 +572,7 @@
         </div>
         <form id="bkFind" class="controls"><input type="search" id="bkFindQ" placeholder="Search inside this book" aria-label="Search inside this book"><button>Search</button></form>
         <div id="bkHits"></div>
+        ${onScan(ia, k)}
       </header>
       <div class="${showScan ? 'pair page' : 'page'}">
         <pre class="ocr" lang="${esc(book.series ? book.series.language : 'la')}">${esc(text.trim() || '(no text on this page)')}</pre>

@@ -97,7 +97,9 @@ def build_sources(d, order, out, url, built, editions, head):
     cat['reader'] = '../'
     texts = section_texts(d)
     full, index, shelf = load_fulltexts(), load_index(), load_shelf()
-    problems = check_complete(d, full, index, shelf)
+    smap = load_shelf_map()
+    problems = check_complete(d, full, index, shelf) + check_shelf_map(smap, shelf, {e['id'] for e in d['entries']})
+    attach_places(texts, smap, cat)
     if problems:
         raise SystemExit('The source library has problems; nothing was built:\n  ' + '\n  '.join(problems))
     nfull = publish_complete(root, cat, full, index, shelf)
@@ -211,6 +213,43 @@ def check_complete(d, full, index, shelf):
             if not IA_ID.fullmatch(str(b.get('ia', ''))) or not isinstance(b.get('year'), int) or b['year'] >= PD_BEFORE:
                 P.append(f'shelf.json, {s.get("id")}: {b.get("ia")} must be an Internet Archive item published before {PD_BEFORE}')
     return P
+
+
+def load_shelf_map():
+    path = os.path.join(DATA, 'shelf-map.json')
+    if not os.path.exists(path):
+        return {'entries': {}}
+    with open(path, encoding='utf-8') as fh:
+        return json.load(fh)
+
+
+def check_shelf_map(smap, shelf, entry_ids):
+    books = {b['ia'] for s in shelf.get('series', []) for b in s.get('books', [])}
+    P = []
+    for eid, places in smap.get('entries', {}).items():
+        if eid not in entry_ids:
+            P.append(f'shelf-map.json: unknown entry {eid}')
+        for p in places:
+            if p.get('ia') not in books:
+                P.append(f'shelf-map.json, {eid}: {p.get("ia")} is not on the shelf')
+            if not isinstance(p.get('leaf'), int) or p['leaf'] < 0 or p.get('how') not in ('text', 'page-number') or not p.get('cite'):
+                P.append(f'shelf-map.json, {eid}: a place needs a scan number, a citation and how it was found')
+    return P
+
+
+def attach_places(texts, smap, cat):
+    """Each entry's places in the scanned books, and for each scan the entries found on it."""
+    places = smap.get('entries', {})
+    on = {}
+    for n, rows in texts.items():
+        for row in rows:
+            ps = places.get(row['id'])
+            if ps:
+                row['at'] = [[p['ia'], p['leaf'], p['cite'], p['how']] for p in ps]
+                for p in ps:
+                    if p['how'] == 'text':
+                        on.setdefault(p['ia'], {}).setdefault(str(p['leaf']), []).append([row['id'], n, row['doc']])
+    cat['onScan'] = on
 
 
 def publish_complete(root, cat, full, index, shelf):

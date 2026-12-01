@@ -194,6 +194,32 @@ def year_of(doc):
     return int(m.group(0)) if m else None
 
 
+ORD_UNITS = {'primus': 1, 'secundus': 2, 'tertius': 3, 'quartus': 4, 'quintus': 5, 'sextus': 6, 'septimus': 7,
+             'octavus': 8, 'nonus': 9}
+ORD_TENS = {'decimus': 10, 'vigesimus': 20, 'vicesimus': 20, 'trigesimus': 30, 'tricesimus': 30,
+            'quadragesimus': 40, 'quinquagesimus': 50}
+ORD_TEENS = {'undecimus': 11, 'duodecimus': 12, 'tertius decimus': 13, 'decimus tertius': 13, 'quartus decimus': 14,
+             'decimus quartus': 14, 'quintus decimus': 15, 'decimus quintus': 15, 'sextus decimus': 16,
+             'decimus sextus': 16, 'septimus decimus': 17, 'decimus septimus': 17, 'duodevigesimus': 18,
+             'decimus octavus': 18, 'undevigesimus': 19, 'decimus nonus': 19}
+
+
+def latin_ordinal(title):
+    """'Tomus vigesimus secundus' -> 22; None if the title names no volume in words."""
+    m = re.search(r'\btom(?:us|\.)\s+([a-z ]{4,40})', title.lower())
+    if not m:
+        return None
+    words = m.group(1).split()
+    for size in (2, 1):
+        key = ' '.join(words[:size])
+        if key in ORD_TEENS:
+            return ORD_TEENS[key]
+    n = ORD_TENS.get(words[0]) if words else None
+    if n is not None:
+        return n + (ORD_UNITS.get(words[1], 0) if len(words) > 1 else 0)
+    return ORD_UNITS.get(words[0]) if words else None
+
+
 ROMAN_VOL = re.compile(r'\b(?:tomus|tom\.|vol\.?|volume|band)\s+([0-9]+|[IVXLC]+)\b', re.I)
 
 
@@ -205,6 +231,9 @@ def volume_of(doc):
     if not v:
         m = ROMAN_VOL.search(title)
         v = m.group(1) if m else ''
+    if not v:
+        n = latin_ordinal(title)
+        v = str(n) if n else ''
     if not v:  # bullarumdiplomat05cath, sacrorumconcilio0010vari, patrologiaecursu0087mign
         m = re.match(r'(?:bullarumdiplomat|sacrorumconcilio|patrologiaecur(?:su)?|AAS-)0*([1-9]\d*)', doc['identifier'])
         v = m.group(1) if m else ''

@@ -1,0 +1,4102 @@
+{
+ "about": "Where each entry stands in the scanned books of the shelf (shelf.json). References from the footnotes of the 1911 Denzinger (enchiridionsymbo00denz); how \"text\": the page of the cited volume that shares the most three-word sequences with the entry's Latin. Entries whose Latin is not found there are left out. Written by tools/sources/shelfmap.py.",
+ "source": "enchiridionsymbo00denz",
+ "entries": {
+  "591": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 677,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 6
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "592": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "593": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 677,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "603": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 6
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 678,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "604": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "605": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 678,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "608": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "616": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 678,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 4
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "618": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 678,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "621": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 678,
+    "cite": "Bullarium Romanum (Turin) 4, p. 669",
+    "printed": "BR(T) 4, 669 b",
+    "how": "text",
+    "score": 10
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "628": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "629": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "636": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "638": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 411,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 9
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "640": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "642": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "645": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "649": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 9
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 680,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "650": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 392,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "651": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 680,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "652": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 680,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 23
+   }
+  ],
+  "653": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 680,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "654": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 680,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "655": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 680,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "658": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 681,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "659": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "660": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "663": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "664": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "665": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "666": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 5
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "668": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 21
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "670": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "671": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "672": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 10
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "673": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "674": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 10
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "676": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 10
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "681": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 682,
+    "cite": "Bullarium Romanum (Turin) 4, p. 673",
+    "printed": "BR(T) 4, 673a",
+    "how": "text",
+    "score": 15
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "683": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "685": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "687": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "688": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "692": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 59,
+    "cite": "Bullarium Romanum (Turin) 5, p. 41",
+    "printed": "BR(T) 5, 41a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "693": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 532,
+    "cite": "Mansi 31, col. 1030",
+    "printed": "Msi XXXI 1030 D",
+    "how": "text",
+    "score": 21
+   }
+  ],
+  "694": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 59,
+    "cite": "Bullarium Romanum (Turin) 5, p. 41",
+    "printed": "BR(T) 5, 41a",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "697": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 544,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 26
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 67,
+    "cite": "Bullarium Romanum (Turin) 5, p. 48",
+    "printed": "BR(T) 5, 48 a",
+    "how": "text",
+    "score": 25
+   }
+  ],
+  "698": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 545,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 32
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 67,
+    "cite": "Bullarium Romanum (Turin) 5, p. 48",
+    "printed": "BR(T) 5, 48 a",
+    "how": "text",
+    "score": 25
+   }
+  ],
+  "699": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 68,
+    "cite": "Bullarium Romanum (Turin) 5, p. 48",
+    "printed": "BR(T) 5, 48 a",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "701": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 545,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "702": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 69,
+    "cite": "Bullarium Romanum (Turin) 5, p. 48",
+    "printed": "BR(T) 5, 48 a",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "704": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 78,
+    "cite": "Bullarium Romanum (Turin) 5, p. 59",
+    "printed": "BR(T) 5, 59 b",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "706": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 78,
+    "cite": "Bullarium Romanum (Turin) 5, p. 59",
+    "printed": "BR(T) 5, 59 b",
+    "how": "text",
+    "score": 25
+   }
+  ],
+  "710": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 79,
+    "cite": "Bullarium Romanum (Turin) 5, p. 59",
+    "printed": "BR(T) 5, 59 b",
+    "how": "text",
+    "score": 45
+   }
+  ],
+  "711": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 79,
+    "cite": "Bullarium Romanum (Turin) 5, p. 59",
+    "printed": "BR(T) 5, 59 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "718": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 199,
+    "cite": "Bullarium Romanum (Turin) 5, p. 181",
+    "printed": "BR(T) 5, 181 a",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "725": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 283,
+    "cite": "Bullarium Romanum (Turin) 5, p. 265",
+    "printed": "BR(T) 5, 265 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "731": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 283,
+    "cite": "Bullarium Romanum (Turin) 5, p. 265",
+    "printed": "BR(T) 5, 265 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "732": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 283,
+    "cite": "Bullarium Romanum (Turin) 5, p. 265",
+    "printed": "BR(T) 5, 265 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "733": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 283,
+    "cite": "Bullarium Romanum (Turin) 5, p. 265",
+    "printed": "BR(T) 5, 265 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "740": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 19
+   }
+  ],
+  "753": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 768,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "754": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 768,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "755": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 768,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "762": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "763": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "765": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "767": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "768": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "769": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "770": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "775": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "776": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "777": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "778": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "779": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 769,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "781": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 770,
+    "cite": "Bullarium Romanum (Turin) 5, p. 6",
+    "printed": "BR(T) 5, 6",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "814": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 28,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "817": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 28,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "824": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "825": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "827": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "834": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "835": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "836": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "843": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 30,
+    "cite": "Mansi 33, col. 52",
+    "printed": "Msi XXXIII 52 A",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "860": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "870": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "915": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "917": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "918": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "923": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "926": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "927": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 102",
+    "printed": "Msi XXXIII 102 A",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "956": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 74,
+    "cite": "Mansi 33, col. 138",
+    "printed": "Msi XXXIII 138B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "962": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 189",
+    "printed": "Msi XXXIII 189 D",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "965": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 189",
+    "printed": "Msi XXXIII 189 D",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "992": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 84,
+    "cite": "Mansi 33, col. 152",
+    "printed": "Msi XXXIII 152 A",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "994": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 341,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 71
+   }
+  ],
+  "995": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 342,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 25
+   }
+  ],
+  "996": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 342,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 49
+   }
+  ],
+  "997": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 342,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 24
+   }
+  ],
+  "998": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 340,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 35
+   }
+  ],
+  "999": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 342,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1000": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 342,
+    "cite": "Bullarium Romanum (Turin) 7, p. 327",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 57
+   }
+  ],
+  "1002": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 135,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1003": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1004": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1005": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1006": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1007": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 14
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 135,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1008": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1009": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 30
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 135,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1010": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1011": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 22
+   }
+  ],
+  "1012": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 10
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 135,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1013": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 135,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1014": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1015": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1016": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1017": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 8
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1018": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1019": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 5
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1020": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 8
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1021": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1022": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1023": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 8
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1025": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1026": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1027": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 15
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1029": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1030": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1031": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1032": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1033": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1034": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 136,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1035": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1036": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1037": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1038": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1039": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1040": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1041": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1042": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 25
+   }
+  ],
+  "1043": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1044": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1045": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 137,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1046": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1047": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1048": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1049": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 137,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1050": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 137,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1051": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 6
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 137,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1052": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1053": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1054": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1055": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1057": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 327,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1060": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1061": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 23
+   }
+  ],
+  "1062": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 23
+   }
+  ],
+  "1063": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1064": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1065": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 15
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 138,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1066": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1068": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1069": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 5
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 138,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1070": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1071": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 13
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1072": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 328,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 6
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1073": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 21
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1074": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 12
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1075": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 14
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1076": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1077": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1078": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1079": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 11
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1080": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 329,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 22
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 139,
+    "cite": "Bullarium Romanum (Turin) 15, p. 93",
+    "printed": "BR(T) 15, 93 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1083": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 143,
+    "cite": "Bullarium Romanum (Turin) 8, p. 133",
+    "printed": "BR(T) 8, 133a",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1084": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 143,
+    "cite": "Bullarium Romanum (Turin) 8, p. 133",
+    "printed": "BR(T) 8, 133a",
+    "how": "text",
+    "score": 91
+   }
+  ],
+  "1085": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 144,
+    "cite": "Bullarium Romanum (Turin) 8, p. 133",
+    "printed": "BR(T) 8, 133a",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "1087": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat10cath",
+    "leaf": 248,
+    "cite": "Bullarium Romanum (Turin) 10, p. 212",
+    "printed": "BR(T) 10, 212 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1088": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat10cath",
+    "leaf": 929,
+    "cite": "Bullarium Romanum (Turin) 10, p. 212",
+    "printed": "BR(T) 10, 212 a",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1095": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat15cath",
+    "leaf": 762,
+    "cite": "Bullarium Romanum (Turin) 15, p. 720",
+    "printed": "BR(T) 15, 720 a",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1100": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0016vari",
+    "leaf": 763,
+    "cite": "Bullarium Romanum (Turin) 16, p. 739",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 72
+   }
+  ],
+  "1101": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 455,
+    "cite": "Bullarium Romanum (Turin) 17, p. 336",
+    "printed": "BR(T) 17, 336 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1106": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 456,
+    "cite": "Bullarium Romanum (Turin) 17, p. 336",
+    "printed": "BR(T) 17, 336 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1222": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 811,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1224": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1225": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1226": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1227": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1228": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1229": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1230": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1232": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1233": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1235": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1236": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1237": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1238": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1239": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1240": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1241": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1242": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1243": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1244": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1246": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1247": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1250": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 813,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1252": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1253": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "1254": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1255": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1256": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1259": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1260": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1261": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1262": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1265": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 815,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1266": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 815,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1271": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 815,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1273": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 815,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 33
+   }
+  ],
+  "1274": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 815,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1275": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1276": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 21
+   }
+  ],
+  "1277": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1278": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1280": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1281": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1282": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1283": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1284": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 20
+   }
+  ],
+  "1286": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 32
+   }
+  ],
+  "1287": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 816,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1318": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 210,
+    "cite": "Bullarium Romanum (Turin) 20, p. 69",
+    "printed": "BR(T) 20, 69 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1319": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 210,
+    "cite": "Bullarium Romanum (Turin) 20, p. 69",
+    "printed": "BR(T) 20, 69 a",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1320": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 210,
+    "cite": "Bullarium Romanum (Turin) 20, p. 69",
+    "printed": "BR(T) 20, 69 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1321": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 1074,
+    "cite": "Bullarium Romanum (Turin) 20, p. 69",
+    "printed": "BR(T) 20, 69 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1326": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 107,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 18
+   }
+  ],
+  "1327": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 950,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1329": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1331": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1332": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1333": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 18
+   }
+  ],
+  "1335": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1337": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1338": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1340": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 951,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1343": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 952,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1344": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 952,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1345": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 952,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1346": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 952,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1348": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 952,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1349": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 950,
+    "cite": "Bullarium Romanum (Turin) 20, p. 870",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 18
+   }
+  ],
+  "1352": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1353": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1354": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1355": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1356": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1357": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "1358": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1359": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 663,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1362": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1363": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1364": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1367": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1369": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 18
+   }
+  ],
+  "1370": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1371": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1372": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 19
+   }
+  ],
+  "1373": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1374": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1375": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1378": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1380": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1381": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1382": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1383": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1384": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1385": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1386": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1387": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1391": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1392": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1393": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "1394": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 28
+   }
+  ],
+  "1395": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1397": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 18
+   }
+  ],
+  "1398": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1399": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1401": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1402": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1403": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1405": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1407": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1408": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1409": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1410": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1411": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1412": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1413": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1414": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1416": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 665,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1420": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1421": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1422": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1423": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1424": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1425": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1426": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1427": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1428": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1429": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1430": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1431": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1432": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1433": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 21
+   }
+  ],
+  "1434": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1435": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1436": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1439": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1440": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1441": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1443": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1444": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1445": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1446": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1447": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "1448": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1449": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1450": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "1451": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 669,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 25
+   }
+  ],
+  "1828": [
+   {
+    "series": "migne-pl",
+    "ia": "patrologiaecur77mign",
+    "leaf": 473,
+    "cite": "PL 77, col. 933",
+    "printed": "ML 77, 933 C",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "2110": [
+   {
+    "series": "ass",
+    "ia": "actasanctaesedi17popegoog",
+    "leaf": 389,
+    "cite": "Acta Sanctae Sedis 40, p. 383",
+    "printed": "ASS 40 (1907) 383",
+    "how": "text",
+    "score": 66
+   }
+  ],
+  "2111": [
+   {
+    "series": "ass",
+    "ia": "actasanctaesedi17popegoog",
+    "leaf": 392,
+    "cite": "Acta Sanctae Sedis 40, p. 383",
+    "printed": "ASS 40 (1907) 383",
+    "how": "text",
+    "score": 47
+   }
+  ],
+  "2112": [
+   {
+    "series": "ass",
+    "ia": "actasanctaesedi17popegoog",
+    "leaf": 392,
+    "cite": "Acta Sanctae Sedis 40, p. 724",
+    "printed": "ASS 40 (1907) 724",
+    "how": "text",
+    "score": 58
+   }
+  ],
+  "2113": [
+   {
+    "series": "ass",
+    "ia": "actasanctaesedi17popegoog",
+    "leaf": 732,
+    "cite": "Acta Sanctae Sedis 40, p. 724",
+    "printed": "ASS 40 (1907) 724",
+    "how": "text",
+    "score": 84
+   }
+  ]
+ }
+}

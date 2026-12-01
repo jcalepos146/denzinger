@@ -185,27 +185,27 @@
    "language": "la",
    "books": [
     {
-     "ia": "sacrorumconcilio0001phil",
-     "title": "Sacrorum Conciliorum Nova, Et Amplissima Collectio.",
-     "year": 1759,
+     "ia": "bub_gb_0VSfkAwUaBQC",
+     "title": "Bullarum privilegiorum ac diplomatum Romanorum pontificum amplissima collectio cui accessere pontificum omnium vitæ, notæ, & indices opportuni. Opera et studio Caroli Cocquelines. Tomus primus sextus ",
+     "year": 1745,
      "volume": "1"
     },
     {
-     "ia": "sacrorumconcilio0002joan",
-     "title": "Sacrorum Conciliorum",
-     "year": 1902,
+     "ia": "bub_gb_3o24xdyMSN0C",
+     "title": "Thesaurus hymnologicus sive hymnorum canticorum sequentiarum circa annum 1500 usitarum collectio amplissima carmina collegit, apparatu critico ornavit, veterum interpretum notas selectas suasque adjec",
+     "year": 1855,
      "volume": "2"
     },
     {
-     "ia": "sacrorumconcilio0003phil",
-     "title": "Sacrorum Conciliorum Nova, Et Amplissima Collectio.",
-     "year": 1759,
+     "ia": "bub_gb_EhF6ICPDxSwC",
+     "title": "Thesaurus hymnologicus sive hymnorum canticorum sequentiarum circa annum 1500 usitarum collectio amplissima carmina collegit, apparatu critico ornavit, veterum interpretum notas selectas suasque adjec",
+     "year": 1855,
      "volume": "3"
     },
     {
-     "ia": "sacrorumconcilio0004phil",
-     "title": "Sacrorum Conciliorum Nova, Et Amplissima Collectio.",
-     "year": 1760,
+     "ia": "bub_gb_V0NvAD50N1EC",
+     "title": "Thesaurus hymnologicus sive hymnorum canticorum sequentiarum circa annum 1500 usitarum collectio amplissima carmina collegit, apparatu critico ornavit, veterum interpretum notas selectas suasque adjec",
+     "year": 1855,
      "volume": "4"
     },
     {
@@ -237,6 +237,12 @@
      "title": "Sacrorum Conciliorum",
      "year": 1901,
      "volume": "10"
+    },
+    {
+     "ia": "sacrorumconcilio0000vari_m7f6",
+     "title": "Sacrorum Conciliorum nova, et amplissima collectio tomus undecimus",
+     "year": 1901,
+     "volume": "11"
     },
     {
      "ia": "sacrorumconcilio0012vari",
@@ -279,6 +285,12 @@
      "title": "sacrorum conciliorum nova, et amplissima collectio, tomus vigesimus primus.",
      "year": 1903,
      "volume": "21"
+    },
+    {
+     "ia": "sacrorumconcilio0000joan_u1u8",
+     "title": "sacrorum conciliorum nova, et amplissima collectio, tomus vigesimus secundus",
+     "year": 1903,
+     "volume": "22"
     },
     {
      "ia": "sacrorumconcilio0024joan",
@@ -329,10 +341,16 @@
      "volume": "31"
     },
     {
-     "ia": "sacrorumconcilio0032joan",
-     "title": "Sacrorum Conciliorum Nova Et Applissima Colletion",
-     "year": 1901,
+     "ia": "conciliorum-nova-et-amplissima-collectio-mansi-1902-tomus-32",
+     "title": "Conciliorum Nova Et Amplissima Collectio Mansi 1902 Tomus 32",
+     "year": 1902,
      "volume": "32"
+    },
+    {
+     "ia": "Mansi33",
+     "title": "Sacrorum conciliorum nova et amplissima collectio (Mansi 33)",
+     "year": 1901,
+     "volume": "33"
     },
     {
      "ia": "sacrorumconcilio0034joan",
@@ -371,20 +389,146 @@
      "volume": "48"
     },
     {
-     "ia": "sacrorumconcilio0051ioan",
-     "title": "SACRORUM CONCILIORUM",
+     "ia": "Mansi51",
+     "title": "Sacrorum conciliorum nova et amplissima collectio (Mansi 51)",
      "year": 1926,
      "volume": "51"
     },
     {
-     "ia": "sacrorumconcilio0000joan_t9c2",
-     "title": "SACRORUM CONCILIORUM",
-     "year": 1901,
+     "ia": "mansimartinpetit0052hwel",
+     "title": "Mansi, Martin & Petit Amplissima Collectio Conciliorum",
+     "year": 1927,
+     "volume": "52"
+    },
+    {
+     "ia": "sacrorum-conciliorum-nova-et-amplissima-collectio-53-mansi",
+     "title": "Sacrorum Conciliorum Nova Et Amplissima Collectio Vol. 53",
+     "year": 1927,
+     "volume": "53"
+    },
+    {
+     "ia": "bub_gb_HcGJt-TswY8C",
+     "title": "Bibliotheca historica Regni Siciliae, sive Historicorum, qui de rebus siculis a Saracenorum invasione usque Aragonensium principatum illustriora monumenta reliquerunt, amplissima collectio. Opera, et ",
+     "year": 1723,
      "volume": ""
     },
     {
-     "ia": "sacrorumconcilio0000vari_m7f6",
-     "title": "Sacrorum Conciliorum nova, et amplissima collectio tomus undecimus",
+     "ia": "bub_gb_OdM_zAvzAkgC",
+     "title": "Bibliotheca historica Regni Siciliae, sive Historicorum, qui de rebus siculis a Saracenorum invasione usque Aragonensium principatum illustriora monumenta reliquerunt, amplissima collectio. Opera, et ",
+     "year": 1723,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_SaM-AAAAcAAJ",
+     "title": "Veterum scriptorum et monumentorum historicorum, dogmaticorum, moralium, amplissima collectio",
+     "year": 1729,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_2R_lqw91wXYC",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1767,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_q2Irw03kEt8C",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1772,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_SydqKnMzQ8cC",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1774,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_GxXJEL5GvCgC",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1782,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb__9fwVm5lggkC",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1784,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_ksm48LXlHUEC",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1784,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_D6_p6RjuFycC",
+     "title": "Sacrorum conciliorum nova, et amplissima collectio, in qua præter ea quæ Phil. Labbeus, et Gabr. Cossartius S.J. et novissime Nicolaus Coleti in lucem edidere ea omnia insuper suis in locis optime dis",
+     "year": 1788,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_WUnZd0EEtRoC",
+     "title": "Inscriptionum Latinarum selectarum amplissima collectio ad illustrandam Romanae antiquitatis disciplinam accommodata ac magnarum collectionum supplementa complura emendationesque exhibens. Cum inediti",
+     "year": 1828,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_cQc6Pmj6iHEC",
+     "title": "Inscriptionum Latinarum selectarum amplissima collectio ad illustrandam Romanae antiquitatis disciplinam accommodata ac magnarum collectionum supplementa complura emendationesque exhibens. Cum inediti",
+     "year": 1828,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_m7afL2yrKa4C",
+     "title": "Inscriptionum Latinarum selectarum amplissima collectio ad illustrandam Romanae antiquitatis disciplinam accommodata ac magnarum collectionum supplementa complura emendationesque exhibens. Cum inediti",
+     "year": 1828,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_6KUTAAAAYAAJ",
+     "title": "Thesaurus hymnologicus sive Hymnorum, canticorum, sequentiarum circa annum MD usitatarum collectio amplissima",
+     "year": 1841,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_kBZbAAAAQAAJ",
+     "title": "Thesaurus Hymnologicus Sive Hymnorum canticorum sequentiarum circa annum MD usitatarum collectio amplissima",
+     "year": 1855,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_xVdbAAAAMAAJ",
+     "title": "Thesaurus hymnologicus, sive, Hymnorum, canticorum, sequentiarum circa annum MD usitatarum collectio amplissima",
+     "year": 1855,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_372tEo41AjcC",
+     "title": "Thesaurus hymnologicus sive hymnorum canticorum sequentiarum circa annum 1500 usitarum collectio amplissima carmina collegit, apparatu critico ornavit, veterum interpretum notas selectas suasque adjec",
+     "year": 1856,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_oStx8UE_1BcC",
+     "title": "Inscriptionum Latinarum selectarum amplissima collectio ad illustrandam Romanae antiquitatis disciplinam accommodata ac magnarum collectionum supplementa complura emendationesque exhibens. Cum inediti",
+     "year": 1856,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_vtze7PqD9zIC",
+     "title": "Inscriptionum latinarum selectarum amplissima collectio ad illustrandam romanae antiquitatis Io. Casp. Orellius Collectionis Orellianae supplementa",
+     "year": 1856,
+     "volume": ""
+    },
+    {
+     "ia": "bub_gb_hRZbAAAAQAAJ",
+     "title": "Thesaurus Hymnologicus Sive Hymnorum canticorum sequentiarum circa annum MD usitatarum collectio amplissima",
+     "year": 1862,
+     "volume": ""
+    },
+    {
+     "ia": "sacrorumconcilio0000joan_t9c2",
+     "title": "SACRORUM CONCILIORUM",
      "year": 1901,
      "volume": ""
     },
@@ -422,12 +566,6 @@
      "ia": "sacrorumconcilio0000vari_u0k0",
      "title": "sacrorum conciliorum",
      "year": 1902,
-     "volume": ""
-    },
-    {
-     "ia": "sacrorumconcilio0000joan_u1u8",
-     "title": "sacrorum conciliorum nova, et amplissima collectio, tomus vigesimus secundus",
-     "year": 1903,
      "volume": ""
     },
     {

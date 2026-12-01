@@ -1,14 +1,88 @@
 {
  "about": "Series of public-domain books on the Internet Archive for the Source Library's shelf. `fulltext.py shelf` runs each query, keeps items published before 1931 whose identifier matches `match` and not `exclude`, one per volume, and writes src/data/shelf.json. The library then reads each book's OCR page by page from the Internet Archive itself; nothing is copied into the repository. Item dates on the Internet Archive are sometimes wrong: review the list before committing it.",
  "series": [
-  {"id": "bullarium", "title": "Bullarium Romanum, Turin edition", "about": "The bulls and briefs of the popes from Leo I, ed. Tomassetti (Turin, 1857–1872), with the appendix volumes.", "language": "la", "query": "identifier:bullarumdiplomat*", "match": "^bullarumdiplomat", "exclude": "english"},
-  {"id": "mansi", "title": "Mansi, Sacrorum conciliorum nova et amplissima collectio", "about": "The councils, general and local, in Greek and Latin (Florence and Venice, 1759–1798; continued Paris, 1901–1927).", "language": "la", "query": "identifier:sacrorumconcilio*", "match": "^sacrorumconcilio", "exclude": "english"},
-  {"id": "migne-pl", "title": "Migne, Patrologia Latina", "about": "The Latin Fathers and medieval writers to Innocent III (Paris, 1844–1855).", "language": "la", "query": "identifier:patrologiaecursu*mign OR identifier:patrologiaecur*mign", "match": "^patrologiaecur(su)?\\d+mign$", "exclude": "english"},
-  {"id": "migne-pg", "title": "Migne, Patrologia Graeca", "about": "The Greek Fathers with a Latin translation (Paris, 1857–1866).", "language": "grc", "query": "title:(patrologiae cursus completus) AND title:(graeca)", "match": "^(patrologiae|p\\dpatrologiae|patrologiaecurs)", "exclude": "english"},
-  {"id": "ass", "title": "Acta Sanctae Sedis", "about": "The official acts of the Holy See, 1865–1908.", "language": "la", "query": "title:(acta sanctae sedis) AND date:[1865-01-01 TO 1930-12-31]", "match": "^actasanctaesedi", "exclude": "english"},
-  {"id": "aas", "title": "Acta Apostolicae Sedis, 1909–1930", "about": "The official gazette of the Holy See, the volumes published before 1931. Only the official volumes, not later translations.", "language": "la", "query": "identifier:AAS-* AND date:[1909-01-01 TO 1930-12-31]", "match": "^AAS-\\d\\d-\\d{4}$", "exclude": "english|boyne"},
-  {"id": "denzinger", "title": "Denzinger, Enchiridion symbolorum", "about": "Editions of the Enchiridion published before 1931.", "language": "la", "query": "title:(enchiridion symbolorum) AND date:[1850-01-01 TO 1930-12-31]", "match": "^(enchiridionsymb|bub_gb_)", "exclude": "detz|english"},
-  {"id": "councils-modern", "title": "Collectio Lacensis", "about": "Acts and decrees of the recent councils (Freiburg, 1870–1890).", "language": "la", "query": "title:(collectio lacensis) OR title:(acta et decreta sacrorum conciliorum recentiorum)", "match": ".", "exclude": "english"},
-  {"id": "translations", "title": "Translations printed before 1931", "about": "English translations old enough to be in the public domain.", "language": "en", "items": ["thecanonsanddecr00unknuoft", "greatencyclicall00cathuoft", "europeantreaties01daveuoft"]}
+  {
+   "id": "bullarium",
+   "title": "Bullarium Romanum, Turin edition",
+   "about": "The bulls and briefs of the popes from Leo I, ed. Tomassetti (Turin, 1857–1872), with the appendix volumes.",
+   "language": "la",
+   "query": "identifier:bullarumdiplomat*",
+   "match": "^bullarumdiplomat",
+   "exclude": "english"
+  },
+  {
+   "id": "mansi",
+   "title": "Mansi, Sacrorum conciliorum nova et amplissima collectio",
+   "about": "The councils, general and local, in Greek and Latin (Florence and Venice, 1759–1798; continued Paris, 1901–1927).",
+   "language": "la",
+   "query": "identifier:sacrorumconcilio* OR identifier:Mansi* OR identifier:mansimartinpetit* OR (title:(amplissima collectio) AND date:[1700-01-01 TO 1930-12-31])",
+   "match": "^(sacrorumconcilio|Mansi\\d|mansimartinpetit|sacrorum-conciliorum-nova|conciliorum-nova-et-amplissima|bub_gb_)",
+   "exclude": "english"
+  },
+  {
+   "id": "migne-pl",
+   "title": "Migne, Patrologia Latina",
+   "about": "The Latin Fathers and medieval writers to Innocent III (Paris, 1844–1855).",
+   "language": "la",
+   "query": "identifier:patrologiaecursu*mign OR identifier:patrologiaecur*mign",
+   "match": "^patrologiaecur(su)?\\d+mign$",
+   "exclude": "english"
+  },
+  {
+   "id": "migne-pg",
+   "title": "Migne, Patrologia Graeca",
+   "about": "The Greek Fathers with a Latin translation (Paris, 1857–1866).",
+   "language": "grc",
+   "query": "title:(patrologiae cursus completus) AND title:(graeca)",
+   "match": "^(patrologiae|p\\dpatrologiae|patrologiaecurs)",
+   "exclude": "english"
+  },
+  {
+   "id": "ass",
+   "title": "Acta Sanctae Sedis",
+   "about": "The official acts of the Holy See, 1865–1908.",
+   "language": "la",
+   "query": "title:(acta sanctae sedis) AND date:[1865-01-01 TO 1930-12-31]",
+   "match": "^actasanctaesedi",
+   "exclude": "english"
+  },
+  {
+   "id": "aas",
+   "title": "Acta Apostolicae Sedis, 1909–1930",
+   "about": "The official gazette of the Holy See, the volumes published before 1931. Only the official volumes, not later translations.",
+   "language": "la",
+   "query": "identifier:AAS-* AND date:[1909-01-01 TO 1930-12-31]",
+   "match": "^AAS-\\d\\d-\\d{4}$",
+   "exclude": "english|boyne"
+  },
+  {
+   "id": "denzinger",
+   "title": "Denzinger, Enchiridion symbolorum",
+   "about": "Editions of the Enchiridion published before 1931.",
+   "language": "la",
+   "query": "title:(enchiridion symbolorum) AND date:[1850-01-01 TO 1930-12-31]",
+   "match": "^(enchiridionsymb|bub_gb_)",
+   "exclude": "detz|english"
+  },
+  {
+   "id": "councils-modern",
+   "title": "Collectio Lacensis",
+   "about": "Acts and decrees of the recent councils (Freiburg, 1870–1890).",
+   "language": "la",
+   "query": "title:(collectio lacensis) OR title:(acta et decreta sacrorum conciliorum recentiorum)",
+   "match": ".",
+   "exclude": "english"
+  },
+  {
+   "id": "translations",
+   "title": "Translations printed before 1931",
+   "about": "English translations old enough to be in the public domain.",
+   "language": "en",
+   "items": [
+    "thecanonsanddecr00unknuoft",
+    "greatencyclicall00cathuoft",
+    "europeantreaties01daveuoft"
+   ]
+  }
  ]
 }

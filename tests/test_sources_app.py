@@ -103,5 +103,38 @@ class CompleteTextRightsTests(unittest.TestCase):
         self.assertTrue(self.check(self.data, {}, {}, bad))
 
 
+class ShelfMapTests(unittest.TestCase):
+    """Places in the scanned books point at shelf volumes, and say how they were found."""
+
+    @classmethod
+    def setUpClass(cls):
+        from sources_app import load_shelf, load_shelf_map, check_shelf_map
+        cls.data = load_all()
+        cls.shelf, cls.smap = load_shelf(), load_shelf_map()
+        cls.check = staticmethod(check_shelf_map)
+        cls.ids = {e['id'] for e in cls.data['entries']}
+
+    def test_committed_map_passes(self):
+        self.assertEqual(self.check(self.smap, self.shelf, self.ids), [])
+
+    def test_text_matches_come_first(self):
+        for eid, places in self.smap['entries'].items():
+            hows = [p['how'] for p in places]
+            self.assertEqual(hows, sorted(hows, key=lambda h: h != 'text'), eid)
+
+    def test_a_place_off_the_shelf_is_refused(self):
+        bad = {'entries': {'1': [{'ia': 'not-on-the-shelf', 'leaf': 3, 'cite': 'Mansi 1, col. 1', 'how': 'text'}]}}
+        self.assertTrue(self.check(bad, self.shelf, self.ids))
+        bad = {'entries': {'1': [{'ia': self.shelf['series'][0]['books'][0]['ia'], 'leaf': 3, 'cite': 'x', 'how': 'guess'}]}}
+        self.assertTrue(self.check(bad, self.shelf, self.ids))
+
+    def test_reading_the_1911_references(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'sources'))
+        from shelfmap import refs_on
+        refs = refs_on('1 Th 182; Jf 573; ML 58, 40 A; Msi VII 975 A; BR(T) 5, 41 a sq.')
+        got = {(r['series'], r['volume'], r['at']) for r in refs}
+        self.assertEqual(got, {('migne-pl', '58', 40), ('mansi', '7', 975), ('bullarium', '5', 41)})
+
+
 if __name__ == '__main__':
     unittest.main()
