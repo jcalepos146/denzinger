@@ -63,5 +63,45 @@ class SourceLibraryTests(unittest.TestCase):
                 self.assertTrue(Path(out, 'sources', 'data', 'text', f'{s["n"]}.json').exists())
 
 
+class CompleteTextRightsTests(unittest.TestCase):
+    """Only public-domain texts are shown whole; modern official texts are a word index only."""
+
+    @classmethod
+    def setUpClass(cls):
+        from sources_app import load_fulltexts, load_index, load_shelf, check_complete, PD_BEFORE, PREVIEW_WORDS
+        cls.data = load_all()
+        cls.full, cls.index, cls.shelf = load_fulltexts(), load_index(), load_shelf()
+        cls.check = staticmethod(check_complete)
+        cls.PD, cls.PREVIEW = PD_BEFORE, PREVIEW_WORDS
+
+    def test_committed_texts_pass(self):
+        self.assertEqual(self.check(self.data, self.full, self.index, self.shelf), [])
+
+    def test_a_modern_text_cannot_be_shown_whole(self):
+        name, t = next(iter(self.full.items()))
+        bad = dict(t, published=self.PD)
+        self.assertTrue(self.check(self.data, {name: bad}, {}, {'series': []}))
+        bad = dict(t, basis='permission')
+        self.assertTrue(self.check(self.data, {name: bad}, {}, {'series': []}))
+
+    def test_the_index_holds_no_text(self):
+        for name, t in self.index.items():
+            self.assertEqual(t['basis'], 'index-only', name)
+            self.assertTrue(all(len(a[1].split()) <= self.PREVIEW for a in t['articles']), name)
+            self.assertTrue(all(isinstance(k, int) for v in t['words'].values() for k in v), name)
+            self.assertNotIn('text', t)
+            self.assertNotIn('paragraphs', t)
+        name, t = next(iter(self.index.items()))
+        long_preview = dict(t, articles=[[a[0], ' '.join(['word'] * (self.PREVIEW + 1))] for a in t['articles']])
+        self.assertTrue(self.check(self.data, {}, {name: long_preview}, {'series': []}))
+
+    def test_shelf_books_are_public_domain(self):
+        for s in self.shelf['series']:
+            for b in s['books']:
+                self.assertLess(b['year'], self.PD, b['ia'])
+        bad = {'series': [{'id': 'x', 'books': [{'ia': 'somebook', 'year': self.PD}]}]}
+        self.assertTrue(self.check(self.data, {}, {}, bad))
+
+
 if __name__ == '__main__':
     unittest.main()

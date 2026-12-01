@@ -16,6 +16,7 @@ import re
 import zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(os.path.dirname(HERE), 'src', 'data')
 SRC = os.path.join(os.path.dirname(HERE), 'src', 'sources')
 
 DOC_FIELDS = ('id', 'title', 'issuer', 'genre', 'date', 'year', 'yearExact', 'collection', 'coverage',
@@ -95,6 +96,11 @@ def build_sources(d, order, out, url, built, editions, head):
     cat['built'] = built
     cat['reader'] = '../'
     texts = section_texts(d)
+    full, index, shelf = load_fulltexts(), load_index(), load_shelf()
+    problems = check_complete(d, full, index, shelf)
+    if problems:
+        raise SystemExit('The source library has problems; nothing was built:\n  ' + '\n  '.join(problems))
+    nfull = publish_complete(root, cat, full, index, shelf)
     for n, rows in texts.items():
         _write(os.path.join(root, 'data', 'text', f'{n}.json'), _dump(rows))
     _write(os.path.join(root, 'data', 'catalog.json'), _dump(cat))
@@ -106,7 +112,6 @@ def build_sources(d, order, out, url, built, editions, head):
     desc = ('Read the documents of the Eodem Sensu collection whole: councils, popes and the Enchiridion in order, '
             'with the Latin beside the English and the printed source editions.')
     page = (head(title, desc, lib_url, '', '<link rel="stylesheet" href="app.css">\n', url)
-            .replace('<link rel="manifest" href="manifest.webmanifest">', '<link rel="manifest" href="manifest.webmanifest">')
             + shell + '<script src="app.js" defer></script>\n</body>\n</html>\n')
     # the shared head points the touch icon at the reader's icons; the library has none of its own
     page = page.replace('href="icons/icon-180.png"', 'href="../icons/icon-180.png"')
@@ -122,7 +127,7 @@ def build_sources(d, order, out, url, built, editions, head):
     version = f'{built}-{zlib.crc32((page + app_js + app_css).encode()) & 0xffffffff:08x}'
     sw = _read('sw.js').replace('__VERSION__', version)
     _write(os.path.join(root, 'sw.js'), sw)
-    return len(texts) + 6
+    return len(texts) + nfull + 6
 
 
 def check_sources(cat, texts, order):
@@ -139,3 +144,95 @@ def check_sources(cat, texts, order):
             if not re.match(r'https://[^/\s]+', link['url']):
                 problems.append(f'{doc["id"]}: source link is not HTTPS')
     return problems
+
+
+# ------------------------------------------------------------------ complete texts, by what their rights allow
+# public domain: published before 1931, shown whole (src/data/fulltexts/, from tools/sources/fulltext.py public)
+# index only:    modern official pages, a word index without word order (src/data/fulltext-index/)
+# shelf:         public-domain scans on the Internet Archive, read live from there (src/data/shelf.json)
+PD_BEFORE = 1931
+PREVIEW_WORDS = 12
+IA_ID = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{2,99}')
+
+
+def _load_dir(name):
+    path = os.path.join(DATA, name)
+    out = {}
+    if os.path.isdir(path):
+        for f in sorted(os.listdir(path)):
+            if f.endswith('.json'):
+                with open(os.path.join(path, f), encoding='utf-8') as fh:
+                    out[f[:-5]] = json.load(fh)
+    return out
+
+
+def load_fulltexts():
+    return _load_dir('fulltexts')
+
+
+def load_index():
+    return _load_dir('fulltext-index')
+
+
+def load_shelf():
+    path = os.path.join(DATA, 'shelf.json')
+    if not os.path.exists(path):
+        return {'series': []}
+    with open(path, encoding='utf-8') as fh:
+        return json.load(fh)
+
+
+def check_complete(d, full, index, shelf):
+    docs = {r['id'] for r in d['document_metadata']}
+    P = []
+    for name, t in full.items():
+        where = f'fulltexts/{name}.json'
+        if t.get('basis') != 'public-domain' or not isinstance(t.get('published'), int) or t['published'] >= PD_BEFORE:
+            P.append(f'{where}: only texts published before {PD_BEFORE} may be shown whole')
+        if t.get('doc') not in docs:
+            P.append(f'{where}: unknown document {t.get("doc")}')
+        if not str(t.get('url', '')).startswith('https://') or not t.get('edition') or not t.get('language'):
+            P.append(f'{where}: needs an edition, a language and an HTTPS source')
+        if not t.get('paragraphs') or not all(isinstance(x, str) and x.strip() for x in t['paragraphs']):
+            P.append(f'{where}: paragraphs must be non-empty text')
+    for name, t in index.items():
+        where = f'fulltext-index/{name}.json'
+        if t.get('basis') != 'index-only':
+            P.append(f'{where}: an index file must be marked index-only')
+        if t.get('doc') not in docs:
+            P.append(f'{where}: unknown document {t.get("doc")}')
+        arts = t.get('articles', [])
+        if any(len(str(a[1]).split()) > PREVIEW_WORDS for a in arts):
+            P.append(f'{where}: an article preview is longer than {PREVIEW_WORDS} words')
+        if any(not isinstance(v, list) or any(not isinstance(k, int) or not 0 <= k < len(arts) for k in v) for v in t.get('words', {}).values()):
+            P.append(f'{where}: word postings must be article numbers')
+    for s in shelf.get('series', []):
+        for b in s.get('books', []):
+            if not IA_ID.fullmatch(str(b.get('ia', ''))) or not isinstance(b.get('year'), int) or b['year'] >= PD_BEFORE:
+                P.append(f'shelf.json, {s.get("id")}: {b.get("ia")} must be an Internet Archive item published before {PD_BEFORE}')
+    return P
+
+
+def publish_complete(root, cat, full, index, shelf):
+    by_doc = {doc['id']: doc for doc in cat['docs']}
+    for name, t in full.items():
+        _write(os.path.join(root, 'data', 'full', f'{name}.json'), _dump(
+            {k: t[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription', 'basisNote', 'paragraphs') if k in t}))
+        by_doc[t['doc']].setdefault('full', []).append(
+            {'file': name, 'language': t['language'], 'edition': t['edition'], 'published': t['published']})
+    # the word index, in shards by the first two letters, so a search loads only what its words need
+    ids = sorted(index)
+    shards, previews = {}, []
+    for k, name in enumerate(ids):
+        t = index[name]
+        previews.append({'doc': t['doc'], 'url': t['url'], 'articles': t['articles']})
+        by_doc[t['doc']]['indexed'] = {'url': t['url'], 'articles': len(t['articles'])}
+        for w, arts in t['words'].items():
+            shards.setdefault(w[:2], {}).setdefault(w, []).append([k] + arts)
+    for prefix, words in shards.items():
+        _write(os.path.join(root, 'data', 'ix', f'{prefix}.json'), _dump(words))
+    _write(os.path.join(root, 'data', 'ix', '_articles.json'), _dump(previews))
+    cat['shelf'] = shelf.get('series', [])
+    cat['complete'] = {'full': len(full), 'indexed': len(index), 'books': sum(len(s['books']) for s in cat['shelf']),
+                       'publishedBefore': PD_BEFORE}
+    return len(full) + len(shards) + 1

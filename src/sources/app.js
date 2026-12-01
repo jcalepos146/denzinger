@@ -236,17 +236,22 @@
       ['Issued by', d.issuer], ['Kind', d.genre], ['Date', d.date || d.year], ['Held here', (COVERAGE[d.coverage] || [d.coverage])[0] + (d.totalSections ? ` (${rows.length} of ${d.totalSections} sections)` : rows.length ? ` (${rows.length} passages)` : '')],
       ['Translation', d.translation], ['Checked', d.textVerification], ['Reuse', d.rights],
     ].filter(f => f[1]);
-    const links = d.links.map(l => `<a class="btn" href="${esc(l.url)}" rel="noreferrer">${esc(l.label)}${l.language ? ' (' + esc(l.language) + ')' : ''}</a>`).join(' ');
+    const links = d.links.map(l => `<a class="btn" href="${esc(l.url)}" rel="noreferrer">${esc(l.label)}${l.language ? ' (' + esc(l.language) + ')' : ''}</a>`
+      + (iaLink(l.url) ? ` <a class="btn" href="${iaLink(l.url)}">Read the scan here</a>` : '')).join(' ');
+    const complete = (d.full || []).map(f => `<a class="btn primary" href="#/full/${esc(d.id)}/${esc(f.file)}">Complete ${esc(LANG[f.language] || f.language)} text · ${esc(f.published)}</a>`).join(' ');
     let last = null;
     const body = rows.map(r => { const h = entryHtml(r, '#/doc/' + esc(d.id), null, last); last = r.topic; return h; }).join('');
+    const official = d.indexed
+      ? ` The complete English text, ${d.indexed.articles} articles, is on the <a href="${esc(d.indexed.url)}" rel="noreferrer">Holy See’s website</a>. Its reuse is not established, so it is not reproduced here, but search finds the articles that contain your words.` : '';
     const notice = d.coverage === 'none'
-      ? '<p class="note">The collection does not hold this text. Read it at the source below.</p>'
-      : d.coverage !== 'full-text' ? '<p class="note">This is a selection, not the whole document. The full text is at the source linked above.</p>' : '';
+      ? `<p class="note">The collection does not hold this text${d.full ? ', except the complete text above' : ''}.${official || ' Read it at the source above.'}</p>`
+      : d.coverage !== 'full-text' ? `<p class="note">These are the passages the collection holds, not the whole document.${d.full ? ' The complete text is above.' : ''}${official}</p>` : '';
     show(`<header class="doc-head">
         <p class="by">${esc(d.collection)}</p>
         <h1>${esc(d.title)}</h1>
         ${d.summary ? `<p class="lede">${esc(d.summary)}</p>` : ''}
         <dl class="facts">${facts.map(f => `<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join('')}</dl>
+        ${complete ? `<p class="jump">${complete}</p>` : ''}
         ${links ? `<p class="jump">${links}</p>` : ''}
         ${rows.length > 3 ? `<p class="jump"><label>Go to <select id="go">${rows.map(r => `<option value="${esc(r.id)}">${esc(label(r.id))}${r.topic ? ' · ' + esc(r.topic.slice(0, 60)) : ''}</option>`).join('')}</select></label></p>` : ''}
       </header>${notice}<div class="text">${body}</div>
@@ -311,7 +316,7 @@
       const hit = rows.filter(([, h]) => words.every(w => h.includes(w))).map(([e]) => e);
       document.getElementById('edList').innerHTML = hit.map(e => `<li style="padding:.6rem 0">
         <div class="t" style="font:500 1.05rem var(--serif)">${esc(e.title)}</div>
-        <div class="m" style="color:var(--muted);font-size:.9rem">${esc(e.edition)}${e.language ? ' · ' + esc(e.language) : ''} · <a href="${esc(e.url)}" rel="noreferrer">Open the edition</a></div>
+        <div class="m" style="color:var(--muted);font-size:.9rem">${esc(e.edition)}${e.language ? ' · ' + esc(e.language) : ''} · <a href="${esc(e.url)}" rel="noreferrer">Open the edition</a>${iaLink(e.url) ? ` · <a href="${iaLink(e.url)}">Read the scan here</a>` : ''}</div>
         ${e.transcription ? `<details><summary>${esc(e.textStatus || 'Transcription')}</summary><p class="la" lang="la">${esc(e.transcription)}</p></details>` : ''}</li>`).join('');
       document.getElementById('edCount').textContent = hit.length + ' of ' + rows.length;
     }
@@ -322,8 +327,8 @@
     setTab('recent');
     const list = store.get('recent', []);
     show(`<h1>Recent</h1><p class="lede">What you last read on this device, opened where you left off. Nothing is sent anywhere.</p>
-      ${list.length ? '<ul class="list">' + list.map(r => `<li><a class="row" href="#/${r.kind === 'doc' ? 'doc' : 's'}/${esc(r.id)}${r.entry ? '/' + enc(r.entry) : ''}">
-        <span class="yr">${r.entry ? esc(label(r.entry).replace(/^n\. /, '')) : ''}</span><span class="t">${esc(r.title)}</span>
+      ${list.length ? '<ul class="list">' + list.map(r => `<li><a class="row" href="#/${esc(r.kind)}/${esc(r.id)}${r.entry ? '/' + enc(r.entry) : ''}">
+        <span class="yr">${r.entry ? esc(r.kind === 'book' ? 'scan ' + (Number(r.entry.slice(1)) + 1) : r.kind === 'full' ? '¶ ' + r.entry : label(r.entry).replace(/^n\. /, '')) : ''}</span><span class="t">${esc(r.title)}</span>
         <span class="m">${new Date(r.at).toLocaleDateString()}</span></a></li>`).join('') + '</ul>'
         : '<p class="empty">Nothing read yet.</p>'}`, { title: 'Recent' });
   }
@@ -367,9 +372,233 @@
     const said = words.length > 1
       ? `${nPhrase} ${nPhrase === 1 ? 'passage has' : 'passages have'} the phrase “${esc(words.join(' '))}”` + (quoted ? '' : `, and ${hits.length - nPhrase} more have all the words`)
       : `${hits.length} ${hits.length === 1 ? 'passage has' : 'passages have'} “${esc(words[0])}”`;
+    const [fullHits, official] = await Promise.all([searchFull(words, re, phrase, quoted), searchIndex(words)]);
+    if (run !== searchRun) return;
+    const fullRows = fullHits.slice(0, 100).map(([t, k, para]) => `<li><div class="where"><a href="#/full/${esc(t.doc)}/${esc(t.file)}/${k + 1}">¶ ${k + 1}</a> · ${esc(docById.get(t.doc).title)} · complete ${esc(LANG[t.language] || t.language)} text, ${esc(t.published)}</div>
+        <p class="snip" lang="${esc(t.language)}">${snippet(para, words)}</p></li>`).join('');
+    const offRows = official.slice(0, 150).map(([doc, url, art]) => `<li><div class="where"><a href="${esc(url)}" rel="noreferrer">${esc(/^\d/.test(art[0]) ? 'Article ' + art[0] : art[0])}</a> · ${esc(doc.title)} · official text on vatican.va</div>
+        <p class="snip">${esc(art[1])} …</p></li>`).join('');
     show(`<h1>Search</h1><p class="lede">${said}${hits.length > shown.length ? `; the first ${shown.length} are shown` : ''}. Words match from their start; accents, <i>j/i</i> and <i>u/v</i> are ignored. Put a phrase in quotation marks to find only the phrase.</p>
-      ${rows ? `<ul class="hits">${rows}</ul>` : '<p class="empty">Nothing found.</p>'}`, { title: raw });
+      ${rows ? `<ul class="hits">${rows}</ul>` : '<p class="empty">Nothing found in the collection’s passages.</p>'}
+      ${fullRows ? `<h2>In the complete texts</h2><p class="lede">${fullHits.length} ${fullHits.length === 1 ? 'paragraph' : 'paragraphs'} of public-domain texts shown here whole.</p><ul class="hits">${fullRows}</ul>` : ''}
+      ${offRows ? `<h2>In official texts not reproduced here</h2><p class="lede">${official.length} ${official.length === 1 ? 'article contains' : 'articles contain'} all the words (in any order). The text itself is on the Holy See’s website; only its first words are shown.</p><ul class="hits">${offRows}</ul>` : ''}`, { title: raw });
   }
+
+  // ------------------------------------------------------------------ complete texts
+  const LANG = { la: 'Latin', en: 'English', grc: 'Greek', it: 'Italian', fr: 'French', de: 'German', es: 'Spanish' };
+  const fullCache = new Map();
+  async function fullText(file) {
+    if (!fullCache.has(file)) fullCache.set(file, getJSON('data/full/' + file + '.json'));
+    return fullCache.get(file);
+  }
+  async function searchFull(words, re, phrase, quoted) {
+    const files = CAT.docs.flatMap(d => (d.full || []).map(f => [d, f]));
+    const out = [];
+    for (const [d, f] of files) {
+      const t = await fullText(f.file);
+      t.file = f.file;
+      t.paragraphs.forEach((p, k) => {
+        const x = fold(p);
+        const ph = words.length > 1 && phrase.test(x);
+        if (ph || (!quoted && re.every(r => r.test(x)))) out.push([t, k, p, ph ? 0 : 1]);
+      });
+    }
+    return out.sort((a, b) => a[3] - b[3]);
+  }
+  async function viewFull(id, file) {
+    setTab('docs');
+    const d = docById.get(id);
+    const f = d && (d.full || []).find(x => x.file === file.split('/')[0]);
+    if (!f) return notFound();
+    const para = Number(file.split('/')[1]) || 0;
+    show('<p class="loading">Loading the text…</p>', { title: d.title });
+    const t = await fullText(f.file);
+    const body = t.paragraphs.map((p, k) => `<article class="ent" id="e-p${k + 1}" data-id="p${k + 1}"><a class="no" href="#/full/${esc(id)}/${esc(f.file)}/${k + 1}">¶ ${k + 1}</a><p>${esc(p)}</p></article>`).join('');
+    show(`<header class="doc-head"><p class="by"><a href="#/doc/${esc(id)}">${esc(d.title)}</a> · complete text</p>
+        <h1>${esc(d.title)}</h1>
+        <dl class="facts"><dt>Edition</dt><dd>${esc(t.edition)}</dd>${t.transcription ? `<dt>Transcription</dt><dd>${esc(t.transcription)}</dd>` : ''}
+        <dt>Language</dt><dd>${esc(LANG[t.language] || t.language)}</dd><dt>Reuse</dt><dd>${esc(t.basisNote)}</dd></dl>
+        <p class="jump"><a class="btn" href="${esc(t.url)}" rel="noreferrer">The page it was taken from</a> <a class="btn" href="#/doc/${esc(id)}">The collection’s passages, in English</a></p>
+      </header><p class="note">Copied from the page above and divided as it divides the text; check quotations against the printed edition.</p>
+      <div class="text" lang="${esc(t.language)}">${body}</div>
+      <nav class="pager"><a href="#/doc/${esc(id)}">← ${esc(d.title)}</a></nav>`, { title: d.title + ' (complete)' });
+    scrollToEntry(para ? 'p' + para : null);
+    remember('full', id + '/' + f.file, d.title + ' (complete ' + (LANG[t.language] || t.language) + ')', para ? String(para) : null);
+  }
+
+  // the word index of official texts that are not reproduced: shards by the first two letters of a word
+  const shardCache = new Map();
+  let previews = null;
+  function shard(prefix) {
+    if (!shardCache.has(prefix)) shardCache.set(prefix, getJSON('data/ix/' + encodeURIComponent(prefix) + '.json').catch(() => ({})));
+    return shardCache.get(prefix);
+  }
+  async function searchIndex(words) {
+    if (!CAT.complete || !CAT.complete.indexed) return [];
+    if (!previews) previews = getJSON('data/ix/_articles.json');
+    const sets = [];
+    for (const w of words) {
+      const sh = await shard(w.slice(0, 2));
+      const hit = new Set();
+      for (const [word, postings] of Object.entries(sh)) {
+        if (!word.startsWith(w)) continue;
+        for (const [doc, ...arts] of postings) for (const a of arts) hit.add(doc + ':' + a);
+      }
+      sets.push(hit);
+    }
+    const [first, ...rest] = sets.sort((a, b) => a.size - b.size);
+    const keys = [...first].filter(k => rest.every(s => s.has(k)));
+    const pv = await previews;
+    return keys.map(k => k.split(':').map(Number)).sort((a, b) => a[0] - b[0] || a[1] - b[1])
+      .map(([doc, a]) => [docById.get(pv[doc].doc) || { title: pv[doc].doc }, pv[doc].url, pv[doc].articles[a]]);
+  }
+
+  // ------------------------------------------------------------------ books: public-domain scans read live from the Internet Archive
+  const IA = 'https://archive.org';
+  function iaLink(url) {
+    const m = /^https:\/\/archive\.org\/details\/([A-Za-z0-9._-]+)(?:\/page\/(n?\d+))?/.exec(url || '');
+    if (!m) return '';
+    const page = m[2] ? (m[2][0] === 'n' ? m[2] : 'p' + m[2]) : '';
+    return '#/book/' + m[1] + (page ? '/' + page : '');
+  }
+  function shelfBook(ia) {
+    for (const s of CAT.shelf || []) for (const b of s.books) if (b.ia === ia) return [s, b];
+    return [null, null];
+  }
+  function viewBooks() {
+    setTab('books');
+    const shelf = CAT.shelf || [];
+    const total = shelf.reduce((n, s) => n + s.books.length, 0);
+    show(`<h1>Books</h1>
+      <p class="lede">${total} volumes printed before ${CAT.complete ? CAT.complete.publishedBefore : 1931}, in the public domain: the great collections of councils, bulls, Fathers and acts. Each opens here page by page, with the OCR text from the Internet Archive and the scan beside it, and can be searched inside. Nothing is copied into this site; the pages are read from the Internet Archive when you open them.</p>
+      <div class="controls"><input type="search" id="bkQ" placeholder="Filter by title, volume or year" aria-label="Filter books"><span class="count" id="bkCount" role="status"></span></div>
+      <div id="bkList"></div>`, { title: 'Books' });
+    const q = document.getElementById('bkQ');
+    function draw() {
+      const words = fold(q.value).trim().split(/\s+/).filter(Boolean);
+      let n = 0;
+      const html = shelf.map(s => {
+        const books = s.books.filter(b => { const h = fold([s.title, b.title, b.volume, b.year].join(' ')); return words.every(w => h.includes(w)); });
+        n += books.length;
+        if (!books.length) return '';
+        return `<details ${words.length ? 'open' : ''}><summary><b>${esc(s.title)}</b> · ${books.length} ${books.length === 1 ? 'volume' : 'volumes'}</summary>
+          <p class="lede">${esc(s.about)}</p><ul class="list">${books.map(b => `<li><a class="row" href="#/book/${esc(b.ia)}">
+          <span class="yr">${esc(b.volume || '')}</span><span class="t">${esc(b.title)}</span><span class="m">${esc(b.year)} · ${esc(b.ia)}</span></a></li>`).join('')}</ul></details>`;
+      }).join('');
+      document.getElementById('bkList').innerHTML = html || '<p class="empty">No book matches.</p>';
+      document.getElementById('bkCount').textContent = n + ' of ' + total;
+    }
+    q.addEventListener('input', draw); draw();
+  }
+
+  const books = new Map();
+  async function gunzipBytes(url) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('the Internet Archive answered ' + res.status);
+    if (!('DecompressionStream' in window)) throw new Error('this browser cannot unpack the page text');
+    return new Uint8Array(await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+  }
+  async function loadBook(ia) {
+    if (books.has(ia)) return books.get(ia);
+    const p = (async () => {
+      const md = await (await fetch(`${IA}/metadata/${encodeURIComponent(ia)}`)).json();
+      if (!md || !md.metadata) throw new Error('the Internet Archive has no item ' + ia);
+      const m = md.metadata;
+      const year = parseInt(String(m.year || m.date || '').match(/\d{4}/) || '', 10);
+      const [series, entry] = shelfBook(ia);
+      if (!(year < 1931) && !(entry && entry.year < 1931)) throw new Error('this item is not shown here: it is not known to have been published before 1931');
+      const names = (md.files || []).map(f => f.name);
+      const find = suffix => names.find(n => n.endsWith(suffix));
+      const dl = name => `${IA}/download/${encodeURIComponent(ia)}/${name.split('/').map(encodeURIComponent).join('/')}`;
+      const book = { ia, title: Array.isArray(m.title) ? m.title.join(' ') : m.title || ia, year: year || entry.year, series, entry,
+        volume: (entry && entry.volume) || m.volume || '', pages: [], labels: [], leaves: true };
+      const st = find('_hocr_searchtext.txt.gz'), pi = find('_hocr_pageindex.json.gz');
+      if (st && pi) {
+        const [bytes, index] = await Promise.all([gunzipBytes(dl(st)), gunzipBytes(dl(pi))]);
+        const dec = new TextDecoder('utf-8');
+        const idx = JSON.parse(dec.decode(index));
+        // the page index counts characters (code points), not bytes
+        const all = dec.decode(bytes);
+        const chars = /[\uD800-\uDBFF]/.test(all) ? Array.from(all) : null;
+        book.pages = idx.map(([a, b]) => chars ? chars.slice(a, b).join('') : all.slice(a, b));
+        const pn = find('_page_numbers.json');
+        if (pn) {
+          try {
+            const nums = await (await fetch(dl(pn))).json();
+            (nums.pages || []).forEach((x, k) => { if (x && x.pageNumber) book.labels[k] = String(x.pageNumber); });
+          } catch (_) { /* page numbers are a convenience */ }
+        }
+      } else {
+        const txt = find('_djvu.txt');
+        if (!txt) throw new Error('the Internet Archive has no OCR text for this item');
+        const all = await (await fetch(dl(txt))).text();
+        book.leaves = false;  // no page breaks: divide the text into parts
+        for (let i = 0; i < all.length; i += 6000) book.pages.push(all.slice(i, i + 6000));
+      }
+      return book;
+    })();
+    books.set(ia, p);
+    p.catch(() => books.delete(ia));
+    return p;
+  }
+  async function viewBook(ia, pos) {
+    setTab('books');
+    if (!books.has(ia)) show('<p class="loading">Opening the book at the Internet Archive… A whole volume’s text is downloaded once, which can take ten seconds or more; after that every page turns at once.</p>', { title: ia });
+    const book = await loadBook(ia);
+    let k = 0;
+    if (/^n\d+$/.test(pos || '')) k = Number(pos.slice(1));
+    else if (/^p.+$/.test(pos || '')) { const at = book.labels.indexOf(pos.slice(1)); k = at >= 0 ? at : 0; }
+    k = Math.max(0, Math.min(book.pages.length - 1, k));
+    const lab = i => book.leaves ? (book.labels[i] ? 'p. ' + book.labels[i] : 'scan ' + (i + 1)) : 'part ' + (i + 1);
+    const showScan = store.get('scan', true) && book.leaves;
+    const text = book.pages[k] || '';
+    const base = '#/book/' + encodeURIComponent(ia) + '/n';
+    show(`<header class="doc-head"><p class="by"><a href="#/books">Books</a>${book.series ? ' · ' + esc(book.series.title) : ''}</p>
+        <h1>${esc(book.title)}</h1>
+        <p class="lede">${book.volume ? 'Volume ' + esc(book.volume) + ' · ' : ''}${esc(book.year)} · public domain · OCR text and scan from the <a href="${IA}/details/${encodeURIComponent(ia)}${book.leaves ? '/page/n' + k : ''}" rel="noreferrer">Internet Archive</a></p>
+        <div class="bookbar">
+          <a class="btn" href="${base}${Math.max(0, k - 1)}" ${k ? '' : 'aria-disabled="true"'} id="bkPrev">‹ Previous</a>
+          <span class="at">${esc(lab(k))} <span class="count">of ${book.pages.length} ${book.leaves ? 'scans' : 'parts'}</span></span>
+          <a class="btn" href="${base}${Math.min(book.pages.length - 1, k + 1)}" id="bkNext">Next ›</a>
+          ${book.leaves ? `<form id="bkGo" class="inline"><input id="bkPage" placeholder="Page" aria-label="Go to printed page" size="6"> <button>Go</button></form>
+          <button type="button" id="bkScan" aria-pressed="${showScan}">Scan</button>` : ''}
+        </div>
+        <form id="bkFind" class="controls"><input type="search" id="bkFindQ" placeholder="Search inside this book" aria-label="Search inside this book"><button>Search</button></form>
+        <div id="bkHits"></div>
+      </header>
+      <div class="${showScan ? 'pair page' : 'page'}">
+        <pre class="ocr" lang="${esc(book.series ? book.series.language : 'la')}">${esc(text.trim() || '(no text on this page)')}</pre>
+        ${showScan ? `<img class="scan" alt="Scan of ${esc(lab(k))}" loading="lazy" src="${IA}/download/${encodeURIComponent(ia)}/page/n${k}_w800.jpg">` : ''}
+      </div>
+      <p class="note">OCR is the Internet Archive’s machine reading of the scan, uncorrected: check every quotation against the image.</p>`,
+    { title: book.title + ' · ' + lab(k), cls: showScan ? 'wide' : '' });
+    window.scrollTo(0, 0);
+    remember('book', ia, book.title + (book.volume ? ' ' + book.volume : ''), 'n' + k);
+    const go = document.getElementById('bkGo');
+    if (go) go.addEventListener('submit', ev => {
+      ev.preventDefault();
+      const v = document.getElementById('bkPage').value.trim();
+      const at = book.labels.findIndex(x => x && x.toLowerCase() === v.toLowerCase());
+      if (at >= 0) location.hash = base + at;
+      else if (/^\d+$/.test(v)) location.hash = base + Math.min(book.pages.length - 1, Number(v) - 1);
+    });
+    const sc = document.getElementById('bkScan');
+    if (sc) sc.addEventListener('click', () => { store.set('scan', !showScan); route(); });
+    document.getElementById('bkFind').addEventListener('submit', ev => {
+      ev.preventDefault();
+      const words = fold(document.getElementById('bkFindQ').value).trim().split(/\s+/).filter(w => w.length > 1);
+      if (!words.length) return;
+      const res = [];
+      book.pages.forEach((p, i) => { const f = fold(p); if (words.every(w => f.includes(w))) res.push(i); });
+      document.getElementById('bkHits').innerHTML = `<p class="count">${res.length} ${res.length === 1 ? 'page' : 'pages'} with ${words.map(w => '“' + esc(w) + '”').join(' and ')}</p>`
+        + '<ul class="hits">' + res.slice(0, 100).map(i => `<li><div class="where"><a href="${base}${i}">${esc(lab(i))}</a></div><p class="snip">${snippet(book.pages[i], words)}</p></li>`).join('') + '</ul>';
+    });
+  }
+  document.addEventListener('keydown', ev => {
+    if (!/^#\/book\//.test(location.hash) || /input|textarea/i.test((document.activeElement || {}).tagName || '')) return;
+    if (ev.key === 'ArrowLeft') { const a = document.getElementById('bkPrev'); if (a) location.hash = a.getAttribute('href'); }
+    if (ev.key === 'ArrowRight') { const a = document.getElementById('bkNext'); if (a) location.hash = a.getAttribute('href'); }
+  });
   function snippet(text, words) {
     const f = fold(text);
     let at = Math.min(...words.map(w => { const m = f.match(new RegExp('(?:^|[^a-z0-9])' + reEsc(w))); return m ? m.index : Infinity; }));
@@ -394,6 +623,9 @@
       else if (kind === 's') await viewSection(Number(a), b);
       else if (kind === 'editions') viewEditions();
       else if (kind === 'recent') viewRecent();
+      else if (kind === 'full') await viewFull(a, b);
+      else if (kind === 'books') viewBooks();
+      else if (kind === 'book') await viewBook(a, b);
       else if (kind === 'search') await viewSearch([a, b].filter(Boolean).join('/'));
       else notFound();
     } catch (err) {
