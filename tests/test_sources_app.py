@@ -1,0 +1,67 @@
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'build'))
+from build import load_all, check, compact, head
+from source_editions import load_editions
+from sources_app import build_sources, catalog, check_sources, section_texts
+
+
+class SourceLibraryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = load_all()
+        cls.order, problems = check(cls.data)
+        assert not problems, problems
+        compact(cls.data, cls.order)
+        cls.cat = catalog(cls.data, cls.order)
+        cls.texts = section_texts(cls.data)
+
+    def test_every_entry_is_readable_once(self):
+        self.assertEqual(check_sources(self.cat, self.texts, self.order), [])
+
+    def test_only_catalogued_documents_are_listed_as_documents(self):
+        catalogued = {r['id'] for r in self.data['library']['records'] if r['grouping'] == 'catalogued'}
+        self.assertEqual({d['id'] for d in self.cat['docs']}, catalogued)
+
+    def test_documents_read_in_collection_order(self):
+        pos = {eid: k for k, eid in enumerate(self.order)}
+        for doc in self.cat['docs']:
+            ids = [eid for eid, _ in doc['entries']]
+            self.assertEqual(ids, sorted(ids, key=pos.__getitem__), doc['id'])
+
+    def test_document_entries_point_at_their_section(self):
+        held = {n: {r['id'] for r in rows} for n, rows in self.texts.items()}
+        for doc in self.cat['docs']:
+            for eid, n in doc['entries']:
+                self.assertIn(eid, held[n], doc['id'])
+
+    def test_latin_is_the_latin_file_text(self):
+        latin = self.data['latin']
+        rows = [r for rows in self.texts.values() for r in rows if 'la' in r]
+        self.assertTrue(rows)
+        for r in rows[:200]:
+            self.assertTrue(any(latin.get(n) and latin[n] in r['la'] for n in r['ds']), r['id'])
+
+    def test_sealed_research_is_not_published(self):
+        # the library publishes entries and catalogue records only, never the continuity layer
+        self.assertEqual(set(self.cat), {'docs', 'sections'})
+        with tempfile.TemporaryDirectory() as out:
+            build_sources(self.data, self.order, out, '', '2026-01-01', load_editions(), head)
+            files = [p.name for p in Path(out, 'sources').rglob('*')]
+            self.assertNotIn('sealed.json', files)
+            self.assertNotIn('continuity.json', files)
+            page = Path(out, 'sources', 'index.html').read_text(encoding='utf-8')
+            self.assertIn('aria-label="Search the source library"', page)
+            self.assertIn('href="../"', page)
+            cat = json.loads(Path(out, 'sources', 'data', 'catalog.json').read_text(encoding='utf-8'))
+            self.assertEqual(len(cat['editions']), len(load_editions()))
+            for s in cat['sections']:
+                self.assertTrue(Path(out, 'sources', 'data', 'text', f'{s["n"]}.json').exists())
+
+
+if __name__ == '__main__':
+    unittest.main()

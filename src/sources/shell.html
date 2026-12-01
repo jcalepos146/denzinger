@@ -1,0 +1,37 @@
+<a class="skip" href="#view">Skip to the text</a>
+<header class="bar">
+  <a class="brand" href="#/"><b>Source Library</b><span>Eodem Sensu</span></a>
+  <form class="find" id="find" role="search">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg>
+    <input id="q" type="search" placeholder="Search every text, English and Latin" autocomplete="off" spellcheck="false" aria-label="Search the source library">
+  </form>
+  <a class="out" href="../">Denzinger reader</a>
+</header>
+<nav class="tabs" aria-label="Library">
+  <a href="#/" data-tab="docs">Documents</a>
+  <a href="#/enchiridion" data-tab="enchiridion">Enchiridion</a>
+  <a href="#/editions" data-tab="editions">Source editions</a>
+  <a href="#/recent" data-tab="recent">Recent</a>
+  <span class="grow"></span>
+  <button type="button" class="opt" id="optBtn" aria-expanded="false" aria-controls="opts">Reading</button>
+</nav>
+<div class="opts" id="opts" hidden>
+  <fieldset><legend>Text size</legend>
+    <button type="button" data-size="-1" aria-label="Smaller text">A−</button>
+    <button type="button" data-size="1" aria-label="Larger text">A+</button>
+  </fieldset>
+  <fieldset><legend>Latin</legend>
+    <label><input type="radio" name="latin" value="off"> Hidden</label>
+    <label><input type="radio" name="latin" value="below"> Below</label>
+    <label><input type="radio" name="latin" value="side"> Side by side</label>
+  </fieldset>
+  <fieldset><legend>Theme</legend>
+    <label><input type="radio" name="theme" value="auto"> System</label>
+    <label><input type="radio" name="theme" value="light"> Light</label>
+    <label><input type="radio" name="theme" value="dark"> Dark</label>
+  </fieldset>
+</div>
+<main id="view" tabindex="-1"><p class="loading">Opening the library…</p></main>
+<footer class="foot">
+  <p>Texts, translations and their provenance are those of the <a href="../">Eodem Sensu</a> collection, built from the same data. A selection is not the whole document: each document says what the collection holds. Check quotations against the cited edition.</p>
+</footer>
