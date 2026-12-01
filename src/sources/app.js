@@ -132,7 +132,7 @@
     return head + `<article class="ent" id="e-${esc(r.id)}" data-id="${esc(r.id)}">
       <a class="no" href="${base}/${enc(r.id)}" title="Link to this passage">${esc(label(r.id))}${ds}</a>
       ${body}
-      <p class="tools"><a href="${readerLink(r.id)}">Open in the Denzinger reader</a>${(r.at || []).map(([ia, leaf, cite, how]) =>
+      <p class="tools"><a href="${readerLink(r.id)}">Open in the Denzinger reader</a>${r.scan ? ` · <a href="#/scan/${esc(r.scan)}">Whole document from the scan</a>` : ''}${(r.at || []).map(([ia, leaf, cite, how]) =>
         ` · <a href="#/book/${esc(ia)}/n${leaf}" title="${how === 'text' ? 'Found by matching the Latin against the scan' : 'Found by the cited column or page; not checked against the text'}">${esc(cite)}${how === 'text' ? '' : ' (near)'}</a>`).join('')}</p>
     </article>`;
   }
@@ -239,7 +239,8 @@
     ].filter(f => f[1]);
     const links = d.links.map(l => `<a class="btn" href="${esc(l.url)}" rel="noreferrer">${esc(l.label)}${l.language ? ' (' + esc(l.language) + ')' : ''}</a>`
       + (iaLink(l.url) ? ` <a class="btn" href="${iaLink(l.url)}">Read the scan here</a>` : '')).join(' ');
-    const complete = (d.full || []).map(f => `<a class="btn primary" href="#/full/${esc(d.id)}/${esc(f.file)}">Complete ${esc(LANG[f.language] || f.language)} text · ${esc(f.published)}</a>`).join(' ');
+    const complete = (d.full || []).map(f => `<a class="btn primary" href="#/full/${esc(d.id)}/${esc(f.file)}">Complete ${esc(LANG[f.language] || f.language)} text · ${esc(f.published)}</a>`).join(' ')
+      + (d.scans || []).map(id => { const s = scanInfo(id); return s ? ` <a class="btn" href="#/scan/${esc(id)}">Whole document in ${esc(s.series)} ${esc(s.volume)} · scan text</a>` : ''; }).join('');
     let last = null;
     const body = rows.map(r => { const h = entryHtml(r, '#/doc/' + esc(d.id), null, last); last = r.topic; return h; }).join('');
     const official = d.indexed
@@ -373,7 +374,7 @@
     const said = words.length > 1
       ? `${nPhrase} ${nPhrase === 1 ? 'passage has' : 'passages have'} the phrase “${esc(words.join(' '))}”` + (quoted ? '' : `, and ${hits.length - nPhrase} more have all the words`)
       : `${hits.length} ${hits.length === 1 ? 'passage has' : 'passages have'} “${esc(words[0])}”`;
-    const [fullHits, official] = await Promise.all([searchFull(words, re, phrase, quoted), searchIndex(words)]);
+    const [fullHits, official, scanHits] = await Promise.all([searchFull(words, re, phrase, quoted), searchIndex(words), searchScans(words, re, phrase, quoted)]);
     if (run !== searchRun) return;
     const fullRows = fullHits.slice(0, 100).map(([t, k, para]) => `<li><div class="where"><a href="#/full/${esc(t.doc)}/${esc(t.file)}/${k + 1}">¶ ${k + 1}</a> · ${esc(docById.get(t.doc).title)} · complete ${esc(LANG[t.language] || t.language)} text, ${esc(t.published)}</div>
         <p class="snip" lang="${esc(t.language)}">${snippet(para, words)}</p></li>`).join('');
@@ -382,6 +383,7 @@
     show(`<h1>Search</h1><p class="lede">${said}${hits.length > shown.length ? `; the first ${shown.length} are shown` : ''}. Words match from their start; accents, <i>j/i</i> and <i>u/v</i> are ignored. Put a phrase in quotation marks to find only the phrase.</p>
       ${rows ? `<ul class="hits">${rows}</ul>` : '<p class="empty">Nothing found in the collection’s passages.</p>'}
       ${fullRows ? `<h2>In the complete texts</h2><p class="lede">${fullHits.length} ${fullHits.length === 1 ? 'paragraph' : 'paragraphs'} of public-domain texts shown here whole.</p><ul class="hits">${fullRows}</ul>` : ''}
+      ${scanHits.length ? `<h2>In documents from the scans</h2><p class="lede">${scanHits.length} ${scanHits.length === 1 ? 'page' : 'pages'} of whole documents cut from public-domain volumes; machine-read text, uncorrected.</p><ul class="hits">${scanHits.slice(0, 100).map(([s, t, i]) => `<li><div class="where"><a href="#/scan/${esc(s.id)}/n${t.from + i}">${esc(t.labels[i] ? 'p. ' + t.labels[i] : 'scan ' + (t.from + i + 1))}</a> · ${esc(s.title)} · ${esc(s.series)} ${esc(s.volume)}</div><p class="snip" lang="la">${snippet(t.pages[i].replace(/\s+/g, ' '), words)}</p></li>`).join('')}</ul>` : ''}
       ${offRows ? `<h2>In official texts not reproduced here</h2><p class="lede">${official.length} ${official.length === 1 ? 'article contains' : 'articles contain'} all the words (in any order). The text itself is on the Holy See’s website; only its first words are shown.</p><ul class="hits">${offRows}</ul>` : ''}`, { title: raw });
   }
 
@@ -472,6 +474,10 @@
     const total = shelf.reduce((n, s) => n + s.books.length, 0);
     show(`<h1>Books</h1>
       <p class="lede">${total} volumes printed before ${CAT.complete ? CAT.complete.publishedBefore : 1931}, in the public domain: the great collections of councils, bulls, Fathers and acts. Each opens here page by page, with the OCR text from the Internet Archive and the scan beside it, and can be searched inside. Nothing is copied into this site; the pages are read from the Internet Archive when you open them.</p>
+      ${(CAT.scans || []).length ? `<details><summary><b>Documents cut from these volumes</b> · ${CAT.scans.length}</summary>
+        <p class="lede">Whole documents found in the scans from the collection’s passages, each with its pages and the scan beside the text.</p>
+        <ul class="list">${CAT.scans.map(s => `<li><a class="row" href="#/scan/${esc(s.id)}"><span class="yr">${esc(s.year)}</span><span class="t">${esc(s.title)}</span>
+        <span class="m">${esc(s.series)} ${esc(s.volume)} · scans ${s.from + 1}–${s.to + 1} · ${s.entries} ${s.entries === 1 ? 'entry' : 'entries'}</span></a></li>`).join('')}</ul></details>` : ''}
       <div class="controls"><input type="search" id="bkQ" placeholder="Filter by title, volume or year" aria-label="Filter books"><span class="count" id="bkCount" role="status"></span></div>
       <div id="bkList"></div>`, { title: 'Books' });
     const q = document.getElementById('bkQ');
@@ -490,6 +496,51 @@
       document.getElementById('bkCount').textContent = n + ' of ' + total;
     }
     q.addEventListener('input', draw); draw();
+  }
+
+  // ------------------------------------------------------------------ whole documents cut from the scans
+  const scanCache = new Map();
+  function scanInfo(id) { return (CAT.scans || []).find(s => s.id === id); }
+  function scanText(id) {
+    if (!scanCache.has(id)) scanCache.set(id, getJSON('data/ocr/' + encodeURIComponent(id) + '.json'));
+    return scanCache.get(id);
+  }
+  async function viewScan(id, at) {
+    setTab('books');
+    const info = scanInfo(id);
+    if (!info) return notFound();
+    show('<p class="loading">Loading the text…</p>', { title: info.title });
+    const t = await scanText(id);
+    const showScan = store.get('scan', true);
+    const body = t.pages.map((p, i) => {
+      const leaf = t.from + i, lab = t.labels[i] ? 'p. ' + t.labels[i] : 'scan ' + (leaf + 1);
+      return `<section class="scanpage" id="e-n${leaf}"><h2 class="topic"><a href="#/book/${esc(t.ia)}/n${leaf}">${esc(lab)}</a> <span class="count">scan ${leaf + 1}</span></h2>
+        <div class="${showScan ? 'pair page' : 'page'}"><pre class="ocr" lang="la">${esc(p || '(no text on this page)')}</pre>
+        ${showScan ? `<img class="scan" loading="lazy" alt="Scan ${leaf + 1}" src="${IA}/download/${encodeURIComponent(t.ia)}/page/n${leaf}_w800.jpg">` : ''}</div></section>`;
+    }).join('');
+    show(`<header class="doc-head"><p class="by"><a href="#/books">Books</a> · documents from the scans</p>
+        <h1>${esc(t.title)}</h1>
+        <dl class="facts"><dt>Printed in</dt><dd>${esc(t.seriesTitle)}${t.volume ? ', vol. ' + esc(t.volume) : ''} (${esc(t.year)}), scans ${t.from + 1}–${t.to + 1}</dd>
+        <dt>Bounds</dt><dd>${esc(t.bounds)}</dd><dt>Text</dt><dd>${esc(t.note)}</dd><dt>Reuse</dt><dd>Printed ${esc(t.year)}; in the public domain in the United States.</dd>
+        <dt>Entries</dt><dd>${t.entries.length} in this collection: ${t.entries.slice(0, 12).map(eid => esc(label(eid))).join(', ')}${t.entries.length > 12 ? '…' : ''}</dd></dl>
+        <p class="jump"><a class="btn" href="#/book/${esc(t.ia)}/n${t.from}">Open the whole volume here</a> <button type="button" id="scTog" aria-pressed="${showScan}">Scan beside the text</button></p>
+      </header>
+      <p class="note">The bounds are found from the printed volume and may take in the end of the document before or the start of the one after. The text is machine-read and uncorrected.</p>
+      <div class="scanpages">${body}</div>`, { title: t.title, cls: showScan ? 'wide' : '' });
+    document.getElementById('scTog').addEventListener('click', () => { store.set('scan', !showScan); route(); });
+    scrollToEntry(at || null);
+    remember('scan', id, t.title + ' (scan text)', null);
+  }
+  async function searchScans(words, re, phrase, quoted) {
+    const out = [];
+    await Promise.all((CAT.scans || []).map(async s => {
+      const t = await scanText(s.id);
+      t.pages.forEach((p, i) => {
+        const x = fold(p);
+        if (re.every(r => r.test(x)) && (!quoted || words.length < 2 || phrase.test(x))) out.push([s, t, i, phrase.test(x) ? 0 : 1]);
+      });
+    }));
+    return out.sort((a, b) => a[3] - b[3]);
   }
 
   function onScan(ia, k) {
@@ -634,6 +685,7 @@
       else if (kind === 'full') await viewFull(a, b);
       else if (kind === 'books') viewBooks();
       else if (kind === 'book') await viewBook(a, b);
+      else if (kind === 'scan') await viewScan(a, b);
       else if (kind === 'search') await viewSearch([a, b].filter(Boolean).join('/'));
       else notFound();
     } catch (err) {

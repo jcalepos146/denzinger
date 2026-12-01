@@ -100,9 +100,12 @@ def build_sources(d, order, out, url, built, editions, head):
     smap = load_shelf_map()
     problems = check_complete(d, full, index, shelf) + check_shelf_map(smap, shelf, {e['id'] for e in d['entries']})
     attach_places(texts, smap, cat)
+    scans = load_scans()
+    problems += check_scans(scans, shelf, {e['id'] for e in d['entries']})
     if problems:
         raise SystemExit('The source library has problems; nothing was built:\n  ' + '\n  '.join(problems))
     nfull = publish_complete(root, cat, full, index, shelf)
+    nfull += publish_scans(root, cat, texts, scans)
     for n, rows in texts.items():
         _write(os.path.join(root, 'data', 'text', f'{n}.json'), _dump(rows))
     _write(os.path.join(root, 'data', 'catalog.json'), _dump(cat))
@@ -250,6 +253,54 @@ def attach_places(texts, smap, cat):
                     if p['how'] == 'text':
                         on.setdefault(p['ia'], {}).setdefault(str(p['leaf']), []).append([row['id'], n, row['doc']])
     cat['onScan'] = on
+
+
+SCAN_MAX_PAGES = 40
+
+
+def load_scans():
+    """Whole documents cut from the scans (src/data/ocr/, from tools/sources/extract.py)."""
+    return _load_dir('ocr')
+
+
+def check_scans(scans, shelf, entry_ids):
+    years = {b['ia']: b['year'] for s in shelf.get('series', []) for b in s.get('books', [])}
+    P, seen = [], set()
+    for name, t in scans.items():
+        where = f'ocr/{name}.json'
+        if t.get('basis') != 'public-domain' or not isinstance(years.get(t.get('ia')), int) or years[t['ia']] >= PD_BEFORE:
+            P.append(f'{where}: must come from a shelf volume printed before {PD_BEFORE}')
+        a, b, pages = t.get('from'), t.get('to'), t.get('pages', [])
+        if not (isinstance(a, int) and isinstance(b, int) and 0 <= a <= b) or len(pages) != b - a + 1 or len(pages) > SCAN_MAX_PAGES:
+            P.append(f'{where}: scans {a}-{b} must match its {len(pages)} pages, at most {SCAN_MAX_PAGES}')
+        for eid in t.get('entries', []):
+            if eid not in entry_ids:
+                P.append(f'{where}: unknown entry {eid}')
+            if eid in seen:
+                P.append(f'{where}: entry {eid} is in two documents')
+            seen.add(eid)
+        if not t.get('entries') or not t.get('bounds') or not t.get('title'):
+            P.append(f'{where}: needs its entries, a title and how its bounds were found')
+    return P
+
+
+def publish_scans(root, cat, texts, scans):
+    rows = {row['id']: row for rs in texts.values() for row in rs}
+    by_doc = {doc['id']: doc for doc in cat['docs']}
+    listed = []
+    for name, t in sorted(scans.items(), key=lambda kv: (kv[1]['series'], kv[1]['ia'], kv[1]['from'])):
+        _write(os.path.join(root, 'data', 'ocr', f'{name}.json'), _dump(t))
+        listed.append({'id': name, 'title': t['title'], 'series': t['seriesTitle'], 'ia': t['ia'], 'volume': t['volume'],
+                       'year': t['year'], 'from': t['from'], 'to': t['to'], 'entries': len(t['entries'])})
+        for eid in t['entries']:
+            row = rows[eid]
+            row['scan'] = name
+            if row['doc'] in by_doc:
+                docs = by_doc[row['doc']].setdefault('scans', [])
+                if name not in docs:
+                    docs.append(name)
+    cat['scans'] = listed
+    return len(listed)
 
 
 def publish_complete(root, cat, full, index, shelf):
