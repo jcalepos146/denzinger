@@ -595,12 +595,6 @@
      "volume": "01"
     },
     {
-     "ia": "patrologiaecursu0001mign",
-     "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
-     "year": 1844,
-     "volume": "1"
-    },
-    {
      "ia": "patrologiaecur02mign",
      "title": "Patrologiae cursus completus : Series latina",
      "year": 1800,
@@ -703,6 +697,12 @@
      "volume": "20"
     },
     {
+     "ia": "patrologiaecurs240unkngoog",
+     "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque eccelesiasticorum qui ab aevo apostolico ad usque Innocent",
+     "year": 1844,
+     "volume": "26"
+    },
+    {
      "ia": "patrologiaecursu0037mign",
      "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
      "year": 1844,
@@ -755,6 +755,12 @@
      "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
      "year": 1844,
      "volume": "49"
+    },
+    {
+     "ia": "patrologiaecursu50hammuoft",
+     "title": "Patrologiae cursus completus : sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque eccelesiasticorum qui ab aevo apostolico ad usque Innocen",
+     "year": 1844,
+     "volume": "50"
     },
     {
      "ia": "patrologiaecur51mign",
@@ -2333,16 +2339,58 @@
    "language": "la",
    "books": [
     {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1865-1866_1",
+     "title": "Acta Sanctae Sedis 1865 - 1866: Vol 1",
+     "year": 1865,
+     "volume": "1"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_2",
+     "title": "Acta Sanctae Sedis 1867: Vol 2",
+     "year": 1867,
+     "volume": "2"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+     "title": "Acta Sanctae Sedis 1867: Vol 3",
+     "year": 1867,
+     "volume": "3"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1868_4",
+     "title": "Acta Sanctae Sedis 1868: Vol 4",
+     "year": 1868,
+     "volume": "4"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+     "title": "Acta Sanctae Sedis 1869 - 1870: Vol 5",
+     "year": 1869,
+     "volume": "5"
+    },
+    {
      "ia": "actasanctaesedis0006vari",
      "title": "Acta sanctae sedis",
      "year": 1870,
      "volume": "6"
     },
     {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7",
+     "title": "Acta Sanctae Sedis 1872 - 1873: Vol 7",
+     "year": 1872,
+     "volume": "7"
+    },
+    {
      "ia": "actasanctaesedi00unkngoog",
      "title": "Acta sanctae sedis; ephemerides romanae a SSMO D.N. Pio PP. X authenticae et officales Apostolicae Sedis actis publice evulgandis declaratae",
      "year": 1870,
      "volume": "8"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1876_9",
+     "title": "Acta Sanctae Sedis 1876: Vol 9",
+     "year": 1876,
+     "volume": "9"
     },
     {
      "ia": "actasanctaesedi15popegoog",
@@ -2373,6 +2421,30 @@
      "title": "Acta sanctae sedis; ephemerides romanae a SSMO D.N. Pio PP. X authenticae et officales Apostolicae Sedis actis publice evulgandis declaratae",
      "year": 1870,
      "volume": "14 (1881)"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1881_14",
+     "title": "Acta Sanctae Sedis 1881: Vol 14",
+     "year": 1881,
+     "volume": "14"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1882_15",
+     "title": "Acta Sanctae Sedis 1882: Vol 15",
+     "year": 1882,
+     "volume": "15"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16",
+     "title": "Acta Sanctae Sedis 1883 - 1884: Vol 16",
+     "year": 1883,
+     "volume": "16"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1884_17",
+     "title": "Acta Sanctae Sedis 1884: Vol 17",
+     "year": 1884,
+     "volume": "17"
     },
     {
      "ia": "actasanctaesedis0018iose",
@@ -2489,6 +2561,12 @@
      "volume": "34"
     },
     {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1902-1903_35",
+     "title": "Acta Sanctae Sedis 1902 - 1903: Vol 35",
+     "year": 1902,
+     "volume": "35"
+    },
+    {
      "ia": "actasanctaesedi20popegoog",
      "title": "Acta sanctae sedis; ephemerides romanae a SSMO D. N. Pio PP. X authenticae et officales Apostolicae Sedis actis publice evulgandis declaratae",
      "year": 1904,
@@ -2499,6 +2577,18 @@
      "title": "acta sanctae sedis",
      "year": 1904,
      "volume": "XXXVII"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37",
+     "title": "Acta Sanctae Sedis 1904 - 1905: Vol 37",
+     "year": 1904,
+     "volume": "37"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1905-1906_38",
+     "title": "Acta Sanctae Sedis 1905 - 1906: Vol 38",
+     "year": 1905,
+     "volume": "38"
     },
     {
      "ia": "actasanctaesedi06unkngoog",
@@ -2517,6 +2607,12 @@
      "title": "Acta sanctae sedis; ephemerides romanae a SSMO D. N. Pio PP. X authenticae et officales Apostolicae Sedis actis publice evulgandis declaratae",
      "year": 1907,
      "volume": "40"
+    },
+    {
+     "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1908_41",
+     "title": "Acta Sanctae Sedis 1908: Vol 41",
+     "year": 1908,
+     "volume": "41"
     },
     {
      "ia": "actasanctaesedi00ixgoog",

@@ -140,8 +140,16 @@ def candidates(pages, found):
 
 # ---------------------------------------------------------------- matching
 
+def spelling(word):
+    """One spelling for the variants of old prints and their OCR: the long s read as f (poteftatem),
+    ae and oe written e (predecessoribus), y for i, ci for ti before a vowel (gracia), doubled letters."""
+    w = word.replace('ae', 'e').replace('oe', 'e').replace('f', 's').replace('y', 'i')
+    w = re.sub(r'ci(?=[aeiou])', 'ti', w)
+    return re.sub(r'(.)\1+', r'\1', w)
+
+
 def shingles(text, n=3):
-    w = [x for x in re.findall(r'[a-z]+', fold(text)) if len(x) > 2]
+    w = [spelling(x) for x in re.findall(r'[a-z]+', fold(text)) if len(x) > 2]
     return {' '.join(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
@@ -153,6 +161,86 @@ def best_page(want, page_sets):
     # a page may hold only part of a long entry: ask for a fair share, never fewer than four sequences
     need = max(4, min(25, len(want) // 6))
     return (k, score) if score >= need else (None, score)
+
+
+SERIES_NAME = {'bullarium': 'Bullarium Romanum (Turin)', 'mansi': 'Mansi', 'ass': 'Acta Sanctae Sedis'}
+NEAR = {'mansi': 3, 'ass': 2}   # how many volumes either side of the cited one to search; the Bullarium is searched whole
+BULLARIUM_YEARS = (440, 1760)   # the Turin Bullarium runs from Leo I to Clement XII, with its continuation
+
+
+def convincing(want, top):
+    """A place found by searching many volumes must stand out: short entries must match whole, longer ones
+    must share a quarter of their sequences, and twice as many as the best page elsewhere."""
+    if not top:
+        return None
+    score, ia, k = top[0]
+    other = max((s for s, i, j in top[1:] if i != ia or abs(j - k) > 1), default=0)
+    if len(want) <= 8:
+        ok = len(want) >= 5 and score == len(want) and other < score
+    else:
+        ok = score >= max(6, len(want) // 4) and score >= 2 * max(other, 1)
+    return top[0] if ok else None
+
+
+def widen(f, shelf, entries, latin, cands, result):
+    """Second pass, for entries the cited volume did not hold: their Latin is looked for across the
+    series (the Bullarium whole, Mansi and the Acta within a few volumes of the citation), and for papal
+    entries with no reference at all, across the Bullarium. Returns how many were placed."""
+    eras = read_json(os.path.join(DATA, 'eras.json'))
+    books = {}  # series -> [(number, label, ia)]
+    for s in shelf['series']:
+        for b in s['books']:
+            m = re.match(r'0*(\d+)$', str(b['volume']).strip())
+            if m and s['id'] in SERIES_NAME:
+                books.setdefault(s['id'], []).append((int(m.group(1)), b['volume'], b['ia']))
+    allowed = {}  # entry -> set of ia
+    for n in map(str, range(1, LAST_1911 + 1)):
+        e = entries.get(n)
+        if not e or n in result or not any(latin.get(d) for d in e.get('ds', [])):
+            continue
+        refs = cands.get(n, {}).get('refs', [])
+        ias = set()
+        for r in refs:
+            if r['series'] == 'bullarium':
+                ias |= {ia for _, _, ia in books.get('bullarium', [])}
+            elif r['series'] in NEAR:
+                v = int(r['volume'])
+                ias |= {ia for num, _, ia in books.get(r['series'], []) if abs(num - v) <= NEAR[r['series']]}
+        if not refs:
+            era = eras[e['era']]
+            if BULLARIUM_YEARS[0] <= (era.get('year') or 0) <= BULLARIUM_YEARS[1] and not re.search(r'Council|Conc\.|Synod', era['name']):
+                ias |= {ia for _, _, ia in books.get('bullarium', [])}
+        if ias:
+            allowed[n] = ias
+    label = {ia: (s, lab) for s, bs in books.items() for _, lab, ia in bs}
+    want = {n: shingles('\n'.join(latin[d] for d in entries[n]['ds'] if latin.get(d))) for n in allowed}
+    top = {n: [] for n in allowed}
+    for ia in sorted({ia for v in allowed.values() for ia in v}):
+        mine = [n for n in allowed if ia in allowed[n] and len(want[n]) >= 5]
+        if not mine:
+            continue
+        try:
+            sets = [shingles(p) for p in volume(f, ia)[0]]
+        except Exception as err:  # noqa: BLE001
+            print(f'{ia}: {err}', file=sys.stderr)
+            continue
+        for n in mine:
+            best = sorted(((len(want[n] & s), k) for k, s in enumerate(sets)), reverse=True)[:3]
+            top[n] = sorted(top[n] + [(sc, ia, k) for sc, k in best if sc], reverse=True)[:6]
+        print(f'{ia}: searched for {len(mine)} entries')
+    placed = 0
+    for n, t in top.items():
+        hit = convincing(want[n], t)
+        if not hit:
+            continue
+        score, ia, k = hit
+        series, lab = label[ia]
+        cited = next((r['printed'] for r in cands.get(n, {}).get('refs', []) if r['series'] == series), '')
+        result[n] = [{'series': series, 'ia': ia, 'leaf': k, 'cite': f'{SERIES_NAME[series]} {lab}, scan {k + 1}',
+                      'printed': cited, 'how': 'text', 'score': score,
+                      'found': 'by searching the series' + (f'; the 1911 Denzinger cites {cited}' if cited else '; the 1911 Denzinger gives no reference')}]
+        placed += 1
+    return placed
 
 
 def main(argv=None):
@@ -207,6 +295,7 @@ def main(argv=None):
                 place['score'] = score
             result.setdefault(n, []).append(place)
         print(f'{ia}: {len(jobs[ia])} references')
+    widened = widen(f, shelf, entries, latin, cands, result)
     for n, places in result.items():  # the text-checked places first, the best first
         places.sort(key=lambda p: (p['how'] != 'text', -p.get('score', 0)))
         seen, keep = set(), []
@@ -219,8 +308,8 @@ def main(argv=None):
     write_json(OUT, {
         'about': 'Where each entry stands in the scanned books of the shelf (shelf.json). References from the footnotes of the 1911 Denzinger (enchiridionsymbo00denz); how "text": the page of the cited volume that shares the most three-word sequences with the entry\'s Latin. Entries whose Latin is not found there are left out. Written by tools/sources/shelfmap.py.',
         'source': DENZ, 'entries': {n: result[n] for n in sorted(result, key=lambda x: (int(re.match(r'\d+', x).group(0)), x))}})
-    print(f'{len(result)} entries placed, all checked against the text; '
-          f'{len(tried) - len(result)} with a reference on the shelf but not placed')
+    print(f'{len(result)} entries placed, all checked against the text ({widened} by searching the series); '
+          f'{len(tried - set(result))} with a reference on the shelf but not placed')
     if args.report:
         miss = sorted({(r['series'], r['volume']) for c in cands.values() for r in c['refs'] if (r['series'], r['volume']) not in have})
         lines = ['# Shelf map', '', f'{len(result)} entries placed, {text} checked against the text.', '',
