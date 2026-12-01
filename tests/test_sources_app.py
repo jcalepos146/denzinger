@@ -155,5 +155,36 @@ class ShelfMapTests(unittest.TestCase):
         self.assertEqual(got, {('migne-pl', '58', 40), ('mansi', '7', 975), ('bullarium', '5', 41)})
 
 
+class ScanDocumentTests(unittest.TestCase):
+    """Whole documents cut from the scans: public-domain volumes, bounded, each entry in one document."""
+
+    @classmethod
+    def setUpClass(cls):
+        from sources_app import load_shelf, load_scans, check_scans
+        cls.data = load_all()
+        cls.shelf, cls.scans = load_shelf(), load_scans()
+        cls.check = staticmethod(check_scans)
+        cls.ids = {e['id'] for e in cls.data['entries']}
+
+    def test_committed_documents_pass(self):
+        self.assertEqual(self.check(self.scans, self.shelf, self.ids), [])
+
+    def test_bad_documents_are_refused(self):
+        name, t = next(iter(self.scans.items()))
+        self.assertTrue(self.check({name: dict(t, ia='not-on-the-shelf')}, self.shelf, self.ids))
+        self.assertTrue(self.check({name: dict(t, to=t['to'] + 1)}, self.shelf, self.ids))   # pages do not match scans
+        self.assertTrue(self.check({name: t, 'copy': dict(t)}, self.shelf, self.ids))         # an entry in two documents
+
+    def test_bullarium_bounds(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'sources'))
+        from extract import bullarium_bounds
+        pages = ['text', 'CLXXXVI.\nConfirmantur duo decreta', 'Datum Romae, apud S. Mariam Maiorem', 'Clemens episcopus',
+                 'propositio', 'propositio', 'nothing', 'CLXXXIX.\nMandatur Ordinariis', 'Datum Romae']
+        # the number of the document before stands at 1, its date at 2: the later of the two starts ours;
+        # the next number (7) comes before the next date (8)
+        self.assertEqual(bullarium_bounds(pages, 4, 5), (2, 7))
+        self.assertIsNone(bullarium_bounds(['a', 'b', 'c'], 1, 1))
+
+
 if __name__ == '__main__':
     unittest.main()
