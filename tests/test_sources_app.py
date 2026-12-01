@@ -63,5 +63,78 @@ class SourceLibraryTests(unittest.TestCase):
                 self.assertTrue(Path(out, 'sources', 'data', 'text', f'{s["n"]}.json').exists())
 
 
+class CompleteTextRightsTests(unittest.TestCase):
+    """Only public-domain texts are shown whole; modern official texts are a word index only."""
+
+    @classmethod
+    def setUpClass(cls):
+        from sources_app import load_fulltexts, load_index, load_shelf, check_complete, PD_BEFORE, PREVIEW_WORDS
+        cls.data = load_all()
+        cls.full, cls.index, cls.shelf = load_fulltexts(), load_index(), load_shelf()
+        cls.check = staticmethod(check_complete)
+        cls.PD, cls.PREVIEW = PD_BEFORE, PREVIEW_WORDS
+
+    def test_committed_texts_pass(self):
+        self.assertEqual(self.check(self.data, self.full, self.index, self.shelf), [])
+
+    def test_a_modern_text_cannot_be_shown_whole(self):
+        name, t = next(iter(self.full.items()))
+        bad = dict(t, published=self.PD)
+        self.assertTrue(self.check(self.data, {name: bad}, {}, {'series': []}))
+        bad = dict(t, basis='permission')
+        self.assertTrue(self.check(self.data, {name: bad}, {}, {'series': []}))
+
+    def test_the_index_holds_no_text(self):
+        for name, t in self.index.items():
+            self.assertEqual(t['basis'], 'index-only', name)
+            self.assertTrue(all(len(a[1].split()) <= self.PREVIEW for a in t['articles']), name)
+            self.assertTrue(all(isinstance(k, int) for v in t['words'].values() for k in v), name)
+            self.assertNotIn('text', t)
+            self.assertNotIn('paragraphs', t)
+        name, t = next(iter(self.index.items()))
+        long_preview = dict(t, articles=[[a[0], ' '.join(['word'] * (self.PREVIEW + 1))] for a in t['articles']])
+        self.assertTrue(self.check(self.data, {}, {name: long_preview}, {'series': []}))
+
+    def test_shelf_books_are_public_domain(self):
+        for s in self.shelf['series']:
+            for b in s['books']:
+                self.assertLess(b['year'], self.PD, b['ia'])
+        bad = {'series': [{'id': 'x', 'books': [{'ia': 'somebook', 'year': self.PD}]}]}
+        self.assertTrue(self.check(self.data, {}, {}, bad))
+
+
+class ShelfMapTests(unittest.TestCase):
+    """Places in the scanned books point at shelf volumes, and say how they were found."""
+
+    @classmethod
+    def setUpClass(cls):
+        from sources_app import load_shelf, load_shelf_map, check_shelf_map
+        cls.data = load_all()
+        cls.shelf, cls.smap = load_shelf(), load_shelf_map()
+        cls.check = staticmethod(check_shelf_map)
+        cls.ids = {e['id'] for e in cls.data['entries']}
+
+    def test_committed_map_passes(self):
+        self.assertEqual(self.check(self.smap, self.shelf, self.ids), [])
+
+    def test_text_matches_come_first(self):
+        for eid, places in self.smap['entries'].items():
+            hows = [p['how'] for p in places]
+            self.assertEqual(hows, sorted(hows, key=lambda h: h != 'text'), eid)
+
+    def test_a_place_off_the_shelf_is_refused(self):
+        bad = {'entries': {'1': [{'ia': 'not-on-the-shelf', 'leaf': 3, 'cite': 'Mansi 1, col. 1', 'how': 'text'}]}}
+        self.assertTrue(self.check(bad, self.shelf, self.ids))
+        bad = {'entries': {'1': [{'ia': self.shelf['series'][0]['books'][0]['ia'], 'leaf': 3, 'cite': 'x', 'how': 'guess'}]}}
+        self.assertTrue(self.check(bad, self.shelf, self.ids))
+
+    def test_reading_the_1911_references(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'sources'))
+        from shelfmap import refs_on
+        refs = refs_on('1 Th 182; Jf 573; ML 58, 40 A; Msi VII 975 A; BR(T) 5, 41 a sq.')
+        got = {(r['series'], r['volume'], r['at']) for r in refs}
+        self.assertEqual(got, {('migne-pl', '58', 40), ('mansi', '7', 975), ('bullarium', '5', 41)})
+
+
 if __name__ == '__main__':
     unittest.main()

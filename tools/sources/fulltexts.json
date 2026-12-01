@@ -1,0 +1,85 @@
+{
+ "about": "Public-domain complete texts for the Source Library: each published before 1931, with the words where the text begins and where it ends (end: the first block after it; through: its last block). fulltext.py public writes them to src/data/fulltexts/.",
+ "texts": [
+  {
+   "doc": "pastor-aeternus",
+   "language": "la",
+   "edition": "Constitutio dogmatica Pastor aeternus, 18 July 1870",
+   "published": 1870,
+   "url": "https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700718_pastor-aeternus_la.html",
+   "transcription": "Latin text as given on the Holy See’s website",
+   "start": "Pastor aeternus et episcopus animarum",
+   "end": "-----"
+  },
+  {
+   "doc": "laetentur-caeli",
+   "language": "la",
+   "edition": "Bulla Laetentur caeli, 6 July 1439",
+   "published": 1439,
+   "url": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.html",
+   "transcription": "Latin text of the Turin Bullarium Romanum, V (1860), as given on the Holy See’s website",
+   "start": "Eugenius episcopus, servus servorum",
+   "end": "-----"
+  },
+  {
+   "doc": "moyses-vir-dei",
+   "language": "la",
+   "edition": "Decretum Moyses vir Dei, 4 September 1439",
+   "published": 1439,
+   "url": "https://www.vatican.va/content/eugenius-iv/la/documents/decretum-moyses-vir-4-sept-1439.html",
+   "transcription": "Latin text of the Turin Bullarium Romanum, V (1860), as given on the Holy See’s website",
+   "start": "Eugenius episcopus, servus servorum",
+   "end": "-----"
+  },
+  {
+   "doc": "exultate-deo",
+   "language": "la",
+   "edition": "Bulla Exultate Deo, 22 November 1439",
+   "published": 1439,
+   "url": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-exultate-deo-22-nov-1439.html",
+   "transcription": "Latin text of the Turin Bullarium Romanum, V (1860), as given on the Holy See’s website",
+   "start": "Eugenius episcopus, servus servorum",
+   "end": "-----"
+  },
+  {
+   "doc": "cantate-domino",
+   "language": "la",
+   "edition": "Bulla Cantate Domino, 4 February 1442",
+   "published": 1442,
+   "url": "https://www.vatican.va/content/eugenius-iv/la/documents/bulla-cantate-domino-4-febr-1442.html",
+   "transcription": "Latin text of the Turin Bullarium Romanum, V (1860), as given on the Holy See’s website",
+   "start": "Eugenius episcopus, servus servorum",
+   "end": "-----"
+  },
+  {
+   "doc": "rerum-novarum",
+   "language": "la",
+   "edition": "Litterae encyclicae Rerum novarum, 15 May 1891",
+   "published": 1891,
+   "url": "https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
+   "transcription": "Latin text as given on the Holy See’s website",
+   "start": "Venerabilibus Fratribus Patriarchis",
+   "through": "Pontificatus Nostri Decimoq"
+  },
+  {
+   "doc": "quas-primas",
+   "language": "la",
+   "edition": "Litterae encyclicae Quas primas, 11 December 1925 (AAS 17, 1925)",
+   "published": 1925,
+   "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html",
+   "transcription": "Latin text as given on the Holy See’s website",
+   "start": "QUAS PRIMAS",
+   "through": "Datum Rom"
+  },
+  {
+   "doc": "tome-of-leo",
+   "language": "en",
+   "edition": "Leo the Great, Letter 28 (the Tome), tr. C. L. Feltoe, Nicene and Post-Nicene Fathers, 2nd series, XII (1895)",
+   "published": 1895,
+   "url": "https://www.newadvent.org/fathers/3604028.htm",
+   "transcription": "Transcription by New Advent of the 1895 translation",
+   "start": "Eutyches has been driven",
+   "through": "13 June, 449"
+  }
+ ]
+}
