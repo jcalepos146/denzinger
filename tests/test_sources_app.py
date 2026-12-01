@@ -128,6 +128,25 @@ class ShelfMapTests(unittest.TestCase):
         bad = {'entries': {'1': [{'ia': self.shelf['series'][0]['books'][0]['ia'], 'leaf': 3, 'cite': 'x', 'how': 'guess'}]}}
         self.assertTrue(self.check(bad, self.shelf, self.ids))
 
+    def test_old_spellings_and_long_s_match(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'sources'))
+        from shelfmap import shingles
+        self.assertEqual(shingles('habeant potestatem sacerdotes spiritualibus'),
+                         shingles('habeant poteftatem facerdotes fpiritualibus'))
+        self.assertEqual(shingles('praedecessoribus nostris gratia data'), shingles('predecessoribus nostris gracia data'))
+
+    def test_a_search_across_volumes_must_stand_out(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'sources'))
+        from shelfmap import convincing
+        long = set(map(str, range(40)))
+        self.assertIsNotNone(convincing(long, [(20, 'a', 5), (6, 'b', 9)]))
+        self.assertIsNone(convincing(long, [(20, 'a', 5), (12, 'b', 9)]))   # a rival page elsewhere
+        self.assertIsNotNone(convincing(long, [(20, 'a', 5), (15, 'a', 6)]))  # the next page of the same text
+        self.assertIsNone(convincing(long, [(8, 'a', 5)]))                     # too small a share
+        short = set('abcdef')
+        self.assertIsNotNone(convincing(short, [(6, 'a', 1), (2, 'b', 3)]))
+        self.assertIsNone(convincing(short, [(5, 'a', 1)]))                    # a short entry must match whole
+
     def test_reading_the_1911_references(self):
         sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'sources'))
         from shelfmap import refs_on

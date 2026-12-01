@@ -2,6 +2,114 @@
  "about": "Where each entry stands in the scanned books of the shelf (shelf.json). References from the footnotes of the 1911 Denzinger (enchiridionsymbo00denz); how \"text\": the page of the cited volume that shares the most three-word sequences with the entry's Latin. Entries whose Latin is not found there are left out. Written by tools/sources/shelfmap.py.",
  "source": "enchiridionsymbo00denz",
  "entries": {
+  "145": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0001rpda",
+    "leaf": 92,
+    "cite": "Bullarium Romanum (Turin) 1, scan 93",
+    "printed": "",
+    "how": "text",
+    "score": 87,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "164": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0001rpda",
+    "leaf": 678,
+    "cite": "Bullarium Romanum (Turin) 1, scan 679",
+    "printed": "",
+    "how": "text",
+    "score": 28,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "169": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0001rpda",
+    "leaf": 140,
+    "cite": "Bullarium Romanum (Turin) 1, scan 141",
+    "printed": "",
+    "how": "text",
+    "score": 54,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "422": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat03cath",
+    "leaf": 253,
+    "cite": "Bullarium Romanum (Turin) 3, scan 254",
+    "printed": "",
+    "how": "text",
+    "score": 38,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "425": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat03cath",
+    "leaf": 254,
+    "cite": "Bullarium Romanum (Turin) 3, scan 255",
+    "printed": "",
+    "how": "text",
+    "score": 17,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "426": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat03cath",
+    "leaf": 254,
+    "cite": "Bullarium Romanum (Turin) 3, scan 255",
+    "printed": "",
+    "how": "text",
+    "score": 31,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "459": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat03cath",
+    "leaf": 652,
+    "cite": "Bullarium Romanum (Turin) 3, scan 653",
+    "printed": "",
+    "how": "text",
+    "score": 32,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "485": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 271,
+    "cite": "Bullarium Romanum (Turin) 4, scan 272",
+    "printed": "",
+    "how": "text",
+    "score": 14,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "487": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 273,
+    "cite": "Bullarium Romanum (Turin) 4, scan 274",
+    "printed": "",
+    "how": "text",
+    "score": 9,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
   "591": [
    {
     "series": "bullarium",
@@ -19,7 +127,7 @@
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
-    "score": 4
+    "score": 5
    }
   ],
   "592": [
@@ -30,10 +138,19 @@
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
-    "score": 6
+    "score": 9
    }
   ],
   "593": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 9
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -44,7 +161,40 @@
     "score": 4
    }
   ],
-  "603": [
+  "594": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "595": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "596": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "598": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -52,7 +202,40 @@
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
-    "score": 6
+    "score": 5
+   }
+  ],
+  "599": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "601": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "603": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 10
    },
    {
     "series": "bullarium",
@@ -68,11 +251,11 @@
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
-    "leaf": 618,
+    "leaf": 331,
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
-    "score": 5
+    "score": 10
    }
   ],
   "605": [
@@ -94,10 +277,52 @@
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
+    "score": 9
+   }
+  ],
+  "609": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "610": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
     "score": 5
    }
   ],
+  "615": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 618,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 9
+   }
+  ],
   "616": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 331,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 7
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -106,15 +331,17 @@
     "printed": "BR(T) 4, 669 b",
     "how": "text",
     "score": 4
-   },
+   }
+  ],
+  "617": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
-    "leaf": 331,
+    "leaf": 619,
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
-    "score": 4
+    "score": 6
    }
   ],
   "618": [
@@ -130,6 +357,15 @@
   ],
   "621": [
    {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 16
+   },
+   {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
     "leaf": 678,
@@ -137,15 +373,39 @@
     "printed": "BR(T) 4, 669 b",
     "how": "text",
     "score": 10
-   },
+   }
+  ],
+  "624": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
-    "leaf": 331,
+    "leaf": 619,
     "cite": "Mansi 27, col. 1207",
     "printed": "Msi XXVII 1207 E",
     "how": "text",
-    "score": 7
+    "score": 12
+   }
+  ],
+  "626": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 378,
+    "cite": "Mansi 27, col. 1207",
+    "printed": "Msi XXVII 1207 E",
+    "how": "text",
+    "score": 88
+   }
+  ],
+  "627": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 411,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 6
    }
   ],
   "628": [
@@ -156,7 +416,7 @@
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 5
+    "score": 6
    }
   ],
   "629": [
@@ -168,20 +428,40 @@
     "printed": "BR(T) 4, 671 a",
     "how": "text",
     "score": 8
-   }
-  ],
-  "636": [
+   },
    {
-    "series": "bullarium",
-    "ia": "bullarumdiplomat04cath",
-    "leaf": 679,
-    "cite": "Bullarium Romanum (Turin) 4, p. 671",
-    "printed": "BR(T) 4, 671 a",
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 6
+    "score": 7
    }
   ],
-  "638": [
+  "631": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "632": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "633": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -189,7 +469,18 @@
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 9
+    "score": 5
+   }
+  ],
+  "634": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 11
    },
    {
     "series": "bullarium",
@@ -201,6 +492,68 @@
     "score": 5
    }
   ],
+  "636": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 15
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "637": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 391,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "638": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 411,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 16
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "639": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 17
+   }
+  ],
   "640": [
    {
     "series": "mansi",
@@ -209,7 +562,27 @@
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 10
+    "score": 23
+   },
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat04cath",
+    "leaf": 679,
+    "cite": "Bullarium Romanum (Turin) 4, p. 671",
+    "printed": "BR(T) 4, 671 a",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "641": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 5
    }
   ],
   "642": [
@@ -220,7 +593,29 @@
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 7
+    "score": 27
+   }
+  ],
+  "643": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 20
+   }
+  ],
+  "644": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 12
    }
   ],
   "645": [
@@ -231,7 +626,40 @@
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 10
+    "score": 27
+   }
+  ],
+  "646": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "647": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "648": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 619,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 5
    }
   ],
   "649": [
@@ -242,7 +670,7 @@
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 9
+    "score": 13
    },
    {
     "series": "bullarium",
@@ -258,14 +686,23 @@
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
-    "leaf": 392,
+    "leaf": 619,
     "cite": "Mansi 27, col. 1209",
     "printed": "Msi XXVII 1209 C",
     "how": "text",
-    "score": 7
+    "score": 12
    }
   ],
   "651": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 10
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -285,9 +722,27 @@
     "printed": "BR(T) 4, 671 a",
     "how": "text",
     "score": 23
+   },
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1209",
+    "printed": "Msi XXVII 1209 C",
+    "how": "text",
+    "score": 23
    }
   ],
   "653": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 392,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 10
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -295,10 +750,19 @@
     "cite": "Bullarium Romanum (Turin) 4, p. 673",
     "printed": "BR(T) 4, 673a",
     "how": "text",
-    "score": 5
+    "score": 8
    }
   ],
   "654": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 11
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -311,6 +775,15 @@
   ],
   "655": [
    {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 392,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 11
+   },
+   {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
     "leaf": 680,
@@ -320,7 +793,38 @@
     "score": 4
    }
   ],
+  "656": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 412,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "657": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
   "658": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 8
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -339,10 +843,32 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 5
+    "score": 10
    }
   ],
   "660": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "661": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "662": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -361,7 +887,7 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 7
+    "score": 10
    }
   ],
   "664": [
@@ -372,7 +898,7 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 5
+    "score": 9
    }
   ],
   "665": [
@@ -388,6 +914,15 @@
   ],
   "666": [
    {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 11
+   },
+   {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
     "leaf": 682,
@@ -395,7 +930,9 @@
     "printed": "BR(T) 4, 673a",
     "how": "text",
     "score": 5
-   },
+   }
+  ],
+  "667": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -403,7 +940,7 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 4
+    "score": 14
    }
   ],
   "668": [
@@ -423,10 +960,30 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 7
+    "score": 14
+   }
+  ],
+  "669": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 4
    }
   ],
   "670": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 6
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -438,6 +995,15 @@
    }
   ],
   "671": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 9
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -456,7 +1022,7 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 10
+    "score": 17
    },
    {
     "series": "bullarium",
@@ -481,6 +1047,15 @@
   ],
   "674": [
    {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 11
+   },
+   {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
     "leaf": 682,
@@ -488,7 +1063,9 @@
     "printed": "BR(T) 4, 673a",
     "how": "text",
     "score": 10
-   },
+   }
+  ],
+  "676": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -496,10 +1073,8 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 8
-   }
-  ],
-  "676": [
+    "score": 13
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -508,7 +1083,31 @@
     "printed": "BR(T) 4, 673a",
     "how": "text",
     "score": 10
-   },
+   }
+  ],
+  "677": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "678": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "679": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -519,7 +1118,27 @@
     "score": 4
    }
   ],
+  "680": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 5
+   }
+  ],
   "681": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 620,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 19
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat04cath",
@@ -528,18 +1147,9 @@
     "printed": "BR(T) 4, 673a",
     "how": "text",
     "score": 15
-   },
-   {
-    "series": "mansi",
-    "ia": "sacrorumconcilio0027joan",
-    "leaf": 620,
-    "cite": "Mansi 27, col. 1211",
-    "printed": "Msi XXVII 1211 B",
-    "how": "text",
-    "score": 8
    }
   ],
-  "683": [
+  "682": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -550,7 +1160,18 @@
     "score": 5
    }
   ],
-  "685": [
+  "683": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "684": [
    {
     "series": "mansi",
     "ia": "sacrorumconcilio0027joan",
@@ -561,6 +1182,17 @@
     "score": 6
    }
   ],
+  "685": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 9
+   }
+  ],
   "687": [
    {
     "series": "mansi",
@@ -569,7 +1201,7 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 4
+    "score": 9
    }
   ],
   "688": [
@@ -580,10 +1212,52 @@
     "cite": "Mansi 27, col. 1211",
     "printed": "Msi XXVII 1211 B",
     "how": "text",
-    "score": 4
+    "score": 11
+   }
+  ],
+  "689": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 621,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "690": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0027joan",
+    "leaf": 397,
+    "cite": "Mansi 27, col. 1211",
+    "printed": "Msi XXVII 1211 B",
+    "how": "text",
+    "score": 32
+   }
+  ],
+  "691": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 531,
+    "cite": "Mansi 31, col. 1030",
+    "printed": "Msi XXXI 1030 D",
+    "how": "text",
+    "score": 41
    }
   ],
   "692": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 532,
+    "cite": "Mansi 31, col. 1030",
+    "printed": "Msi XXXI 1030 D",
+    "how": "text",
+    "score": 8
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat05cath",
@@ -602,10 +1276,19 @@
     "cite": "Mansi 31, col. 1030",
     "printed": "Msi XXXI 1030 D",
     "how": "text",
-    "score": 21
+    "score": 60
    }
   ],
   "694": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 532,
+    "cite": "Mansi 31, col. 1030",
+    "printed": "Msi XXXI 1030 D",
+    "how": "text",
+    "score": 20
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat05cath",
@@ -616,6 +1299,28 @@
     "score": 9
    }
   ],
+  "695": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 543,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 53
+   }
+  ],
+  "696": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 544,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 69
+   }
+  ],
   "697": [
    {
     "series": "mansi",
@@ -624,7 +1329,7 @@
     "cite": "Mansi 31, col. 1054",
     "printed": "Msi XXXI 1054 B",
     "how": "text",
-    "score": 26
+    "score": 75
    },
    {
     "series": "bullarium",
@@ -644,7 +1349,7 @@
     "cite": "Mansi 31, col. 1054",
     "printed": "Msi XXXI 1054 B",
     "how": "text",
-    "score": 32
+    "score": 68
    },
    {
     "series": "bullarium",
@@ -658,13 +1363,33 @@
   ],
   "699": [
    {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 545,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 31
+   },
+   {
     "series": "bullarium",
     "ia": "bullarumdiplomat05cath",
     "leaf": 68,
     "cite": "Bullarium Romanum (Turin) 5, p. 48",
     "printed": "BR(T) 5, 48 a",
     "how": "text",
-    "score": 16
+    "score": 18
+   }
+  ],
+  "700": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 545,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 39
    }
   ],
   "701": [
@@ -675,10 +1400,19 @@
     "cite": "Mansi 31, col. 1054",
     "printed": "Msi XXXI 1054 B",
     "how": "text",
-    "score": 15
+    "score": 30
    }
   ],
   "702": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0031jonn",
+    "leaf": 546,
+    "cite": "Mansi 31, col. 1054",
+    "printed": "Msi XXXI 1054 B",
+    "how": "text",
+    "score": 18
+   },
    {
     "series": "bullarium",
     "ia": "bullarumdiplomat05cath",
@@ -730,7 +1464,7 @@
     "cite": "Bullarium Romanum (Turin) 5, p. 59",
     "printed": "BR(T) 5, 59 b",
     "how": "text",
-    "score": 10
+    "score": 12
    }
   ],
   "718": [
@@ -755,6 +1489,17 @@
     "score": 4
    }
   ],
+  "728": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat05cath",
+    "leaf": 283,
+    "cite": "Bullarium Romanum (Turin) 5, p. 265",
+    "printed": "BR(T) 5, 265 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
   "731": [
    {
     "series": "bullarium",
@@ -774,7 +1519,7 @@
     "cite": "Bullarium Romanum (Turin) 5, p. 265",
     "printed": "BR(T) 5, 265 a",
     "how": "text",
-    "score": 6
+    "score": 8
    }
   ],
   "733": [
@@ -788,6 +1533,18 @@
     "score": 6
    }
   ],
+  "738": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 150,
+    "cite": "Mansi 35, scan 151",
+    "printed": "Msi XXXII 842 A",
+    "how": "text",
+    "score": 49,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 842 A"
+   }
+  ],
   "740": [
    {
     "series": "bullarium",
@@ -797,6 +1554,102 @@
     "printed": "BR(T) 5, 6",
     "how": "text",
     "score": 19
+   }
+  ],
+  "741": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 175,
+    "cite": "Mansi 35, scan 176",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "743": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 175,
+    "cite": "Mansi 35, scan 176",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 6,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "744": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 175,
+    "cite": "Mansi 35, scan 176",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "746": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 175,
+    "cite": "Mansi 35, scan 176",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "747": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 175,
+    "cite": "Mansi 35, scan 176",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "748": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 175,
+    "cite": "Mansi 35, scan 176",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "749": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 176,
+    "cite": "Mansi 35, scan 177",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "750": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 176,
+    "cite": "Mansi 35, scan 177",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 15,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
    }
   ],
   "753": [
@@ -830,6 +1683,30 @@
     "printed": "BR(T) 5, 6",
     "how": "text",
     "score": 8
+   }
+  ],
+  "758": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 176,
+    "cite": "Mansi 35, scan 177",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 6,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "759": [
+   {
+    "series": "mansi",
+    "ia": "sacrorumconcilio0035joan",
+    "leaf": 176,
+    "cite": "Mansi 35, scan 177",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 10,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
    }
   ],
   "762": [
@@ -975,7 +1852,76 @@
     "score": 10
    }
   ],
+  "788": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 22,
+    "cite": "Mansi 33, scan 23",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 23,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "794": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 25,
+    "cite": "Mansi 33, scan 26",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 22,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "795": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 25,
+    "cite": "Mansi 33, scan 26",
+    "printed": "Msi XXXII 967 C",
+    "how": "text",
+    "score": 28,
+    "found": "by searching the series; the 1911 Denzinger cites Msi XXXII 967 C"
+   }
+  ],
+  "805": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 27,
+    "cite": "Mansi 33, col. 33",
+    "printed": "Msi XXXIII 33 A",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "813": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 28,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 6
+   }
+  ],
   "814": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 28,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "816": [
    {
     "series": "mansi",
     "ia": "Mansi33",
@@ -994,6 +1940,50 @@
     "cite": "Mansi 33, col. 40",
     "printed": "Msi XXXIII 40A",
     "how": "text",
+    "score": 8
+   }
+  ],
+  "820": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "821": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "822": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "823": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
     "score": 4
    }
   ],
@@ -1005,7 +1995,7 @@
     "cite": "Mansi 33, col. 40",
     "printed": "Msi XXXIII 40A",
     "how": "text",
-    "score": 4
+    "score": 10
    }
   ],
   "825": [
@@ -1016,7 +2006,18 @@
     "cite": "Mansi 33, col. 40",
     "printed": "Msi XXXIII 40A",
     "how": "text",
-    "score": 4
+    "score": 6
+   }
+  ],
+  "826": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 14
    }
   ],
   "827": [
@@ -1027,10 +2028,10 @@
     "cite": "Mansi 33, col. 40",
     "printed": "Msi XXXIII 40A",
     "how": "text",
-    "score": 7
+    "score": 12
    }
   ],
-  "834": [
+  "829": [
    {
     "series": "mansi",
     "ia": "Mansi33",
@@ -1038,21 +2039,10 @@
     "cite": "Mansi 33, col. 40",
     "printed": "Msi XXXIII 40A",
     "how": "text",
-    "score": 7
+    "score": 4
    }
   ],
-  "835": [
-   {
-    "series": "mansi",
-    "ia": "Mansi33",
-    "leaf": 29,
-    "cite": "Mansi 33, col. 40",
-    "printed": "Msi XXXIII 40A",
-    "how": "text",
-    "score": 13
-   }
-  ],
-  "836": [
+  "830": [
    {
     "series": "mansi",
     "ia": "Mansi33",
@@ -1063,6 +2053,83 @@
     "score": 5
    }
   ],
+  "832": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "833": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "834": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "835": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 18
+   }
+  ],
+  "836": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 29,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "839": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 30,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "842": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 30,
+    "cite": "Mansi 33, col. 40",
+    "printed": "Msi XXXIII 40A",
+    "how": "text",
+    "score": 19
+   }
+  ],
   "843": [
    {
     "series": "mansi",
@@ -1070,6 +2137,83 @@
     "leaf": 30,
     "cite": "Mansi 33, col. 52",
     "printed": "Msi XXXIII 52 A",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "844": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 34,
+    "cite": "Mansi 33, col. 52",
+    "printed": "Msi XXXIII 52 A",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "846": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 34,
+    "cite": "Mansi 33, col. 52",
+    "printed": "Msi XXXIII 52 A",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "847": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 34,
+    "cite": "Mansi 33, col. 52",
+    "printed": "Msi XXXIII 52 A",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "849": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 34,
+    "cite": "Mansi 33, col. 52",
+    "printed": "Msi XXXIII 52 A",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "850": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 34,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "852": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "854": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
     "how": "text",
     "score": 5
    }
@@ -1082,7 +2226,84 @@
     "cite": "Mansi 33, col. 53",
     "printed": "Msi XXXIII 53 C",
     "how": "text",
-    "score": 6
+    "score": 9
+   }
+  ],
+  "861": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "862": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "865": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "866": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "867": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "868": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "869": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 35,
+    "cite": "Mansi 33, col. 53",
+    "printed": "Msi XXXIII 53 C",
+    "how": "text",
+    "score": 11
    }
   ],
   "870": [
@@ -1093,7 +2314,150 @@
     "cite": "Mansi 33, col. 55",
     "printed": "Msi XXXIII 55 A",
     "how": "text",
-    "score": 6
+    "score": 9
+   }
+  ],
+  "876": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 49,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 26
+   }
+  ],
+  "877": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 49,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "878": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 49,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 27
+   }
+  ],
+  "882": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 50,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 24
+   }
+  ],
+  "883": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 119,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "886": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 50,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 20
+   }
+  ],
+  "888": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 51,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "893": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 51,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "895": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 54,
+    "cite": "Mansi 33, col. 55",
+    "printed": "Msi XXXIII 55 A",
+    "how": "text",
+    "score": 41
+   }
+  ],
+  "906": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 57,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "911": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "912": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "913": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 8
    }
   ],
   "915": [
@@ -1104,7 +2468,7 @@
     "cite": "Mansi 33, col. 97",
     "printed": "Msi XXXIII 97 E",
     "how": "text",
-    "score": 9
+    "score": 14
    }
   ],
   "917": [
@@ -1115,7 +2479,7 @@
     "cite": "Mansi 33, col. 97",
     "printed": "Msi XXXIII 97 E",
     "how": "text",
-    "score": 13
+    "score": 17
    }
   ],
   "918": [
@@ -1123,6 +2487,50 @@
     "series": "mansi",
     "ia": "Mansi33",
     "leaf": 58,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "919": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "920": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 23
+   }
+  ],
+  "921": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "922": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
     "cite": "Mansi 33, col. 97",
     "printed": "Msi XXXIII 97 E",
     "how": "text",
@@ -1137,10 +2545,10 @@
     "cite": "Mansi 33, col. 97",
     "printed": "Msi XXXIII 97 E",
     "how": "text",
-    "score": 6
+    "score": 10
    }
   ],
-  "926": [
+  "924": [
    {
     "series": "mansi",
     "ia": "Mansi33",
@@ -1151,7 +2559,51 @@
     "score": 6
    }
   ],
+  "925": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "926": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 97",
+    "printed": "Msi XXXIII 97 E",
+    "how": "text",
+    "score": 12
+   }
+  ],
   "927": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 102",
+    "printed": "Msi XXXIII 102 A",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "928": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 59,
+    "cite": "Mansi 33, col. 102",
+    "printed": "Msi XXXIII 102 A",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "929": [
    {
     "series": "mansi",
     "ia": "Mansi33",
@@ -1162,7 +2614,73 @@
     "score": 5
    }
   ],
-  "956": [
+  "930": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 69,
+    "cite": "Mansi 33, col. 122",
+    "printed": "Msi XXXIII 122 B",
+    "how": "text",
+    "score": 35
+   }
+  ],
+  "931": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 69,
+    "cite": "Mansi 33, col. 122",
+    "printed": "Msi XXXIII 122 B",
+    "how": "text",
+    "score": 31
+   }
+  ],
+  "935": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 70,
+    "cite": "Mansi 33, col. 123",
+    "printed": "Msi XXXIII 123 C",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "939": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 73,
+    "cite": "Mansi 33, col. 123",
+    "printed": "Msi XXXIII 123 C",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "942": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 73,
+    "cite": "Mansi 33, col. 123",
+    "printed": "Msi XXXIII 123 C",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "944": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 73,
+    "cite": "Mansi 33, col. 123",
+    "printed": "Msi XXXIII 123 C",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "950": [
    {
     "series": "mansi",
     "ia": "Mansi33",
@@ -1173,6 +2691,61 @@
     "score": 5
    }
   ],
+  "954": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 74,
+    "cite": "Mansi 33, col. 138",
+    "printed": "Msi XXXIII 138B",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "956": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 74,
+    "cite": "Mansi 33, col. 138",
+    "printed": "Msi XXXIII 138B",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "958": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 77,
+    "cite": "Mansi 33, col. 138",
+    "printed": "Msi XXXIII 138B",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "960": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 138",
+    "printed": "Msi XXXIII 138B",
+    "how": "text",
+    "score": 38
+   }
+  ],
+  "961": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 189",
+    "printed": "Msi XXXIII 189 D",
+    "how": "text",
+    "score": 7
+   }
+  ],
   "962": [
    {
     "series": "mansi",
@@ -1181,7 +2754,29 @@
     "cite": "Mansi 33, col. 189",
     "printed": "Msi XXXIII 189 D",
     "how": "text",
-    "score": 6
+    "score": 12
+   }
+  ],
+  "963": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 189",
+    "printed": "Msi XXXIII 189 D",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "964": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 189",
+    "printed": "Msi XXXIII 189 D",
+    "how": "text",
+    "score": 7
    }
   ],
   "965": [
@@ -1192,7 +2787,62 @@
     "cite": "Mansi 33, col. 189",
     "printed": "Msi XXXIII 189 D",
     "how": "text",
+    "score": 6
+   }
+  ],
+  "967": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 189",
+    "printed": "Msi XXXIII 189 D",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "968": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 78,
+    "cite": "Mansi 33, col. 149",
+    "printed": "Msi XXXIII 149 E",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "980": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 84,
+    "cite": "Mansi 33, col. 150",
+    "printed": "Msi XXXIII 150 C",
+    "how": "text",
     "score": 4
+   }
+  ],
+  "989": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 105,
+    "cite": "Mansi 33, col. 193",
+    "printed": "Msi XXXIII 193E",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "991": [
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 84,
+    "cite": "Mansi 33, col. 152",
+    "printed": "Msi XXXIII 152 A",
+    "how": "text",
+    "score": 9
    }
   ],
   "992": [
@@ -1203,7 +2853,7 @@
     "cite": "Mansi 33, col. 152",
     "printed": "Msi XXXIII 152 A",
     "how": "text",
-    "score": 6
+    "score": 8
    }
   ],
   "994": [
@@ -1214,7 +2864,16 @@
     "cite": "Bullarium Romanum (Turin) 7, p. 327",
     "printed": "BR(T) 7, 327 b",
     "how": "text",
-    "score": 71
+    "score": 79
+   },
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 18,
+    "cite": "Mansi 33, col. 220",
+    "printed": "Msi XXXIII 220 B",
+    "how": "text",
+    "score": 32
    }
   ],
   "995": [
@@ -1226,6 +2885,15 @@
     "printed": "BR(T) 7, 327 b",
     "how": "text",
     "score": 25
+   },
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 119,
+    "cite": "Mansi 33, col. 220",
+    "printed": "Msi XXXIII 220 B",
+    "how": "text",
+    "score": 9
    }
   ],
   "996": [
@@ -1236,7 +2904,7 @@
     "cite": "Bullarium Romanum (Turin) 7, p. 327",
     "printed": "BR(T) 7, 327 b",
     "how": "text",
-    "score": 49
+    "score": 52
    }
   ],
   "997": [
@@ -1248,6 +2916,15 @@
     "printed": "BR(T) 7, 327 b",
     "how": "text",
     "score": 24
+   },
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 119,
+    "cite": "Mansi 33, col. 220",
+    "printed": "Msi XXXIII 220 B",
+    "how": "text",
+    "score": 21
    }
   ],
   "998": [
@@ -1258,7 +2935,7 @@
     "cite": "Bullarium Romanum (Turin) 7, p. 327",
     "printed": "BR(T) 7, 327 b",
     "how": "text",
-    "score": 35
+    "score": 36
    }
   ],
   "999": [
@@ -1270,6 +2947,15 @@
     "printed": "BR(T) 7, 327 b",
     "how": "text",
     "score": 13
+   },
+   {
+    "series": "mansi",
+    "ia": "Mansi33",
+    "leaf": 119,
+    "cite": "Mansi 33, col. 220",
+    "printed": "Msi XXXIII 220 B",
+    "how": "text",
+    "score": 9
    }
   ],
   "1000": [
@@ -1280,7 +2966,19 @@
     "cite": "Bullarium Romanum (Turin) 7, p. 327",
     "printed": "BR(T) 7, 327 b",
     "how": "text",
-    "score": 57
+    "score": 59
+   }
+  ],
+  "1001": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 325,
+    "cite": "Bullarium Romanum (Turin) 8, scan 326",
+    "printed": "BR(T) 7, 327 b",
+    "how": "text",
+    "score": 9,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 7, 327 b"
    }
   ],
   "1002": [
@@ -1344,7 +3042,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 8
+    "score": 9
    }
   ],
   "1007": [
@@ -1417,7 +3115,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 22
+    "score": 23
    }
   ],
   "1012": [
@@ -1428,7 +3126,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 10
+    "score": 12
    },
    {
     "series": "bullarium",
@@ -1448,7 +3146,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 12
+    "score": 14
    },
    {
     "series": "bullarium",
@@ -1479,7 +3177,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 11
+    "score": 12
    }
   ],
   "1016": [
@@ -1490,7 +3188,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 7
+    "score": 8
    }
   ],
   "1017": [
@@ -1521,7 +3219,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 6
+    "score": 9
    }
   ],
   "1019": [
@@ -1572,7 +3270,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 13
+    "score": 16
    }
   ],
   "1022": [
@@ -1606,6 +3304,17 @@
     "score": 7
    }
   ],
+  "1024": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0008ssdn",
+    "leaf": 326,
+    "cite": "Bullarium Romanum (Turin) 8, p. 315",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 5
+   }
+  ],
   "1025": [
    {
     "series": "bullarium",
@@ -1625,7 +3334,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 7
+    "score": 10
    },
    {
     "series": "bullarium",
@@ -1634,7 +3343,7 @@
     "cite": "Bullarium Romanum (Turin) 15, p. 93",
     "printed": "BR(T) 15, 93 a",
     "how": "text",
-    "score": 6
+    "score": 7
    }
   ],
   "1027": [
@@ -1705,7 +3414,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 12
+    "score": 15
    }
   ],
   "1032": [
@@ -1844,7 +3553,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 25
+    "score": 28
    }
   ],
   "1043": [
@@ -1855,7 +3564,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 4
+    "score": 5
    }
   ],
   "1044": [
@@ -1866,7 +3575,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 7
+    "score": 8
    }
   ],
   "1045": [
@@ -1990,7 +3699,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 8
+    "score": 11
    }
   ],
   "1053": [
@@ -2067,7 +3776,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 23
+    "score": 24
    }
   ],
   "1063": [
@@ -2089,7 +3798,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 11
+    "score": 14
    }
   ],
   "1065": [
@@ -2142,7 +3851,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 5
+    "score": 8
    },
    {
     "series": "bullarium",
@@ -2295,7 +4004,7 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 315",
     "printed": "BR(T) 8, 315 a",
     "how": "text",
-    "score": 7
+    "score": 8
    }
   ],
   "1079": [
@@ -2338,6 +4047,30 @@
     "score": 6
    }
   ],
+  "1081": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 898,
+    "cite": "Bullarium Romanum (Turin) 7, scan 899",
+    "printed": "BR(T) 8, 315 a",
+    "how": "text",
+    "score": 68,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 8, 315 a"
+   }
+  ],
+  "1082": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0007vari_t2g0",
+    "leaf": 898,
+    "cite": "Bullarium Romanum (Turin) 7, scan 899",
+    "printed": "BR(T) 8, 133a",
+    "how": "text",
+    "score": 16,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 8, 133a"
+   }
+  ],
   "1083": [
    {
     "series": "bullarium",
@@ -2368,7 +4101,18 @@
     "cite": "Bullarium Romanum (Turin) 8, p. 133",
     "printed": "BR(T) 8, 133a",
     "how": "text",
-    "score": 17
+    "score": 18
+   }
+  ],
+  "1086": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat10cath",
+    "leaf": 248,
+    "cite": "Bullarium Romanum (Turin) 10, p. 212",
+    "printed": "BR(T) 10, 212 a",
+    "how": "text",
+    "score": 7
    }
   ],
   "1087": [
@@ -2393,6 +4137,30 @@
     "score": 9
    }
   ],
+  "1092": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0016vari",
+    "leaf": 277,
+    "cite": "Bullarium Romanum (Turin) 16, scan 278",
+    "printed": "BR(T) 15, 720 a",
+    "how": "text",
+    "score": 16,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 15, 720 a"
+   }
+  ],
+  "1094": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0016vari",
+    "leaf": 277,
+    "cite": "Bullarium Romanum (Turin) 16, scan 278",
+    "printed": "BR(T) 15, 720 a",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 15, 720 a"
+   }
+  ],
   "1095": [
    {
     "series": "bullarium",
@@ -2404,6 +4172,30 @@
     "score": 9
    }
   ],
+  "1096": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat0016vari",
+    "leaf": 278,
+    "cite": "Bullarium Romanum (Turin) 16, scan 279",
+    "printed": "BR(T) 15, 720 a",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 15, 720 a"
+   }
+  ],
+  "1099": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 398,
+    "cite": "Bullarium Romanum (Turin) 17, scan 399",
+    "printed": "BR(T) 15, 720 a",
+    "how": "text",
+    "score": 15,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 15, 720 a"
+   }
+  ],
   "1100": [
    {
     "series": "bullarium",
@@ -2412,7 +4204,7 @@
     "cite": "Bullarium Romanum (Turin) 16, p. 739",
     "printed": "BR(T) 16, 739 b",
     "how": "text",
-    "score": 72
+    "score": 75
    }
   ],
   "1101": [
@@ -2435,6 +4227,390 @@
     "printed": "BR(T) 17, 336 b",
     "how": "text",
     "score": 4
+   }
+  ],
+  "1117": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 456,
+    "cite": "Bullarium Romanum (Turin) 17, scan 457",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 15,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1127": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 457,
+    "cite": "Bullarium Romanum (Turin) 17, scan 458",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 9,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1131": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 499,
+    "cite": "Bullarium Romanum (Turin) 17, scan 500",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 9,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1136": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 499,
+    "cite": "Bullarium Romanum (Turin) 17, scan 500",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1140": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 500,
+    "cite": "Bullarium Romanum (Turin) 17, scan 501",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 11,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1141": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 500,
+    "cite": "Bullarium Romanum (Turin) 17, scan 501",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1144": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat17cath",
+    "leaf": 500,
+    "cite": "Bullarium Romanum (Turin) 17, scan 501",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1151": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 179,
+    "cite": "Bullarium Romanum (Turin) 19, scan 180",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 20,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1162": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 179,
+    "cite": "Bullarium Romanum (Turin) 19, scan 180",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1167": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 5,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1168": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1169": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1171": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 10,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1175": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 6,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1176": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 25,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1177": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1178": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 13,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1180": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 180,
+    "cite": "Bullarium Romanum (Turin) 19, scan 181",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1187": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "BR(T) 16, 739 b",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 16, 739 b"
+   }
+  ],
+  "1191": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 6,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1192": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1194": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 11,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1195": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1196": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 10,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1197": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 17,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1198": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 9,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1199": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 181,
+    "cite": "Bullarium Romanum (Turin) 19, scan 182",
+    "printed": "",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1204": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 182,
+    "cite": "Bullarium Romanum (Turin) 19, scan 183",
+    "printed": "",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1209": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 182,
+    "cite": "Bullarium Romanum (Turin) 19, scan 183",
+    "printed": "",
+    "how": "text",
+    "score": 6,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1210": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 182,
+    "cite": "Bullarium Romanum (Turin) 19, scan 183",
+    "printed": "",
+    "how": "text",
+    "score": 6,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1211": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 182,
+    "cite": "Bullarium Romanum (Turin) 19, scan 183",
+    "printed": "",
+    "how": "text",
+    "score": 11,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1212": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 182,
+    "cite": "Bullarium Romanum (Turin) 19, scan 183",
+    "printed": "",
+    "how": "text",
+    "score": 13,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
    }
   ],
   "1222": [
@@ -2545,6 +4721,17 @@
     "printed": "BR(T) 19, 775 b",
     "how": "text",
     "score": 10
+   }
+  ],
+  "1234": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 812,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 9
    }
   ],
   "1235": [
@@ -2789,6 +4976,17 @@
     "score": 8
    }
   ],
+  "1263": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat19cath",
+    "leaf": 814,
+    "cite": "Bullarium Romanum (Turin) 19, p. 775",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 6
+   }
+  ],
   "1265": [
    {
     "series": "bullarium",
@@ -2819,7 +5017,7 @@
     "cite": "Bullarium Romanum (Turin) 19, p. 775",
     "printed": "BR(T) 19, 775 b",
     "how": "text",
-    "score": 16
+    "score": 17
    }
   ],
   "1273": [
@@ -2896,7 +5094,7 @@
     "cite": "Bullarium Romanum (Turin) 19, p. 775",
     "printed": "BR(T) 19, 775 b",
     "how": "text",
-    "score": 12
+    "score": 14
    }
   ],
   "1281": [
@@ -2963,6 +5161,78 @@
     "printed": "BR(T) 19, 775 b",
     "how": "text",
     "score": 5
+   }
+  ],
+  "1290": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 115,
+    "cite": "Bullarium Romanum (Turin) 20, scan 116",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 15,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 19, 775 b"
+   }
+  ],
+  "1291": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 209,
+    "cite": "Bullarium Romanum (Turin) 20, scan 210",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 7,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 19, 775 b"
+   }
+  ],
+  "1294": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 209,
+    "cite": "Bullarium Romanum (Turin) 20, scan 210",
+    "printed": "BR(T) 19, 775 b",
+    "how": "text",
+    "score": 8,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 19, 775 b"
+   }
+  ],
+  "1296": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 209,
+    "cite": "Bullarium Romanum (Turin) 20, scan 210",
+    "printed": "",
+    "how": "text",
+    "score": 12,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1297": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 209,
+    "cite": "Bullarium Romanum (Turin) 20, scan 210",
+    "printed": "",
+    "how": "text",
+    "score": 10,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
+   }
+  ],
+  "1300": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat20cath",
+    "leaf": 209,
+    "cite": "Bullarium Romanum (Turin) 20, scan 210",
+    "printed": "",
+    "how": "text",
+    "score": 9,
+    "found": "by searching the series; the 1911 Denzinger gives no reference"
    }
   ],
   "1318": [
@@ -3072,7 +5342,7 @@
     "cite": "Bullarium Romanum (Turin) 20, p. 870",
     "printed": "BR(T) 20, 870 b",
     "how": "text",
-    "score": 18
+    "score": 20
    }
   ],
   "1335": [
@@ -3183,6 +5453,18 @@
     "printed": "BR(T) 20, 870 b",
     "how": "text",
     "score": 18
+   }
+  ],
+  "1350": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 291,
+    "cite": "Bullarium Romanum (Turin) 21, scan 292",
+    "printed": "BR(T) 20, 870 b",
+    "how": "text",
+    "score": 37,
+    "found": "by searching the series; the 1911 Denzinger cites BR(T) 20, 870 b"
    }
   ],
   "1352": [
@@ -3306,6 +5588,17 @@
     "score": 9
    }
   ],
+  "1365": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 664,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 5
+   }
+  ],
   "1367": [
    {
     "series": "bullarium",
@@ -3314,7 +5607,7 @@
     "cite": "Bullarium Romanum (Turin) 21, p. 235",
     "printed": "BR(T) 21, 235 b",
     "how": "text",
-    "score": 12
+    "score": 15
    }
   ],
   "1369": [
@@ -3336,7 +5629,7 @@
     "cite": "Bullarium Romanum (Turin) 21, p. 235",
     "printed": "BR(T) 21, 235 b",
     "how": "text",
-    "score": 12
+    "score": 14
    }
   ],
   "1371": [
@@ -3446,7 +5739,7 @@
     "cite": "Bullarium Romanum (Turin) 21, p. 235",
     "printed": "BR(T) 21, 235 b",
     "how": "text",
-    "score": 7
+    "score": 8
    }
   ],
   "1384": [
@@ -3556,7 +5849,7 @@
     "cite": "Bullarium Romanum (Turin) 21, p. 235",
     "printed": "BR(T) 21, 235 b",
     "how": "text",
-    "score": 18
+    "score": 19
    }
   ],
   "1398": [
@@ -3897,7 +6190,7 @@
     "cite": "Bullarium Romanum (Turin) 21, p. 235",
     "printed": "BR(T) 21, 235 b",
     "how": "text",
-    "score": 8
+    "score": 11
    }
   ],
   "1436": [
@@ -3909,6 +6202,28 @@
     "printed": "BR(T) 21, 235 b",
     "how": "text",
     "score": 7
+   }
+  ],
+  "1437": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1438": [
+   {
+    "series": "bullarium",
+    "ia": "bullarumdiplomat21cath",
+    "leaf": 668,
+    "cite": "Bullarium Romanum (Turin) 21, p. 235",
+    "printed": "BR(T) 21, 235 b",
+    "how": "text",
+    "score": 6
    }
   ],
   "1439": [
@@ -4043,6 +6358,946 @@
     "score": 25
    }
   ],
+  "1686": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_2",
+    "leaf": 662,
+    "cite": "Acta Sanctae Sedis 2, p. 7",
+    "printed": "ASS 27",
+    "how": "text",
+    "score": 101
+   }
+  ],
+  "1691": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 162,
+    "cite": "Acta Sanctae Sedis 3, scan 163",
+    "printed": "ASS 27",
+    "how": "text",
+    "score": 142,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 27"
+   }
+  ],
+  "1701": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 167,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 36
+   }
+  ],
+  "1702": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 167,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1703": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 167,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 21
+   }
+  ],
+  "1704": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 167,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1705": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1706": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1707": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1709": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 24
+   }
+  ],
+  "1710": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "1711": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1713": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 168,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1714": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 169,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1715": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 169,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1717": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 169,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1718": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 169,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1719": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 169,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 27
+   }
+  ],
+  "1720": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1721": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1722": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1723": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1724": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1725": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1727": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1728": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1729": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1730": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 4
+   }
+  ],
+  "1731": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "1732": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 170,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "1733": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1734": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1735": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1736": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1739": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1741": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1743": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 171,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 13
+   }
+  ],
+  "1744": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1745": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 29
+   }
+  ],
+  "1746": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1747": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 22
+   }
+  ],
+  "1748": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 23
+   }
+  ],
+  "1749": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1750": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1751": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 172,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 12
+   }
+  ],
+  "1752": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1753": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 34
+   }
+  ],
+  "1754": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 10
+   }
+  ],
+  "1756": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 17
+   }
+  ],
+  "1757": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1758": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 11
+   }
+  ],
+  "1759": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1760": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1761": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 173,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1764": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1766": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1767": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1768": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 7
+   }
+  ],
+  "1769": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1770": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "1771": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1772": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 8
+   }
+  ],
+  "1773": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 174,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 14
+   }
+  ],
+  "1774": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 175,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 15
+   }
+  ],
+  "1775": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 175,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1776": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 175,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 5
+   }
+  ],
+  "1777": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 175,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 6
+   }
+  ],
+  "1779": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 175,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 16
+   }
+  ],
+  "1780": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1867_3",
+    "leaf": 175,
+    "cite": "Acta Sanctae Sedis 3, p. 167",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 9
+   }
+  ],
+  "1781": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 461,
+    "cite": "Acta Sanctae Sedis 5, scan 462",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 40,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1782": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 461,
+    "cite": "Acta Sanctae Sedis 5, scan 462",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 34,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1783": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 461,
+    "cite": "Acta Sanctae Sedis 5, scan 462",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 24,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1784": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 462,
+    "cite": "Acta Sanctae Sedis 5, scan 463",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 23,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1785": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 462,
+    "cite": "Acta Sanctae Sedis 5, scan 463",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 57,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1786": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 462,
+    "cite": "Acta Sanctae Sedis 5, scan 463",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 65,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1787": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 463,
+    "cite": "Acta Sanctae Sedis 5, scan 464",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 64,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1788": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 463,
+    "cite": "Acta Sanctae Sedis 5, scan 464",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 57,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1789": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 463,
+    "cite": "Acta Sanctae Sedis 5, scan 464",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 62,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1790": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 464,
+    "cite": "Acta Sanctae Sedis 5, scan 465",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 55,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1791": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 464,
+    "cite": "Acta Sanctae Sedis 5, scan 465",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 42,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1792": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 464,
+    "cite": "Acta Sanctae Sedis 5, scan 465",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 25,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1793": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 464,
+    "cite": "Acta Sanctae Sedis 5, scan 465",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 45,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1794": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 465,
+    "cite": "Acta Sanctae Sedis 5, scan 466",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 135,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
+  "1795": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5",
+    "leaf": 466,
+    "cite": "Acta Sanctae Sedis 5, scan 467",
+    "printed": "ASS 3, 167",
+    "how": "text",
+    "score": 44,
+    "found": "by searching the series; the 1911 Denzinger cites ASS 3, 167"
+   }
+  ],
   "1828": [
    {
     "series": "migne-pl",
@@ -4095,7 +7350,62 @@
     "cite": "Acta Sanctae Sedis 40, p. 724",
     "printed": "ASS 40 (1907) 724",
     "how": "text",
-    "score": 84
+    "score": 90
+   }
+  ],
+  "2115": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1908_41",
+    "leaf": 614,
+    "cite": "Acta Sanctae Sedis 41, p. 613",
+    "printed": "ASS 41 (1908) 613",
+    "how": "text",
+    "score": 35
+   }
+  ],
+  "2116": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1908_41",
+    "leaf": 614,
+    "cite": "Acta Sanctae Sedis 41, p. 613",
+    "printed": "ASS 41 (1908) 613",
+    "how": "text",
+    "score": 42
+   }
+  ],
+  "2117": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1908_41",
+    "leaf": 615,
+    "cite": "Acta Sanctae Sedis 41, p. 613",
+    "printed": "ASS 41 (1908) 613",
+    "how": "text",
+    "score": 52
+   }
+  ],
+  "2118": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1908_41",
+    "leaf": 615,
+    "cite": "Acta Sanctae Sedis 41, p. 613",
+    "printed": "ASS 41 (1908) 613",
+    "how": "text",
+    "score": 27
+   }
+  ],
+  "2119": [
+   {
+    "series": "ass",
+    "ia": "sim_acta-sanctae-sedis-ephemerides-romanae_1908_41",
+    "leaf": 615,
+    "cite": "Acta Sanctae Sedis 41, p. 613",
+    "printed": "ASS 41 (1908) 613",
+    "how": "text",
+    "score": 21
    }
   ]
  }

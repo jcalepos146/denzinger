@@ -24,8 +24,8 @@
    "title": "Migne, Patrologia Latina",
    "about": "The Latin Fathers and medieval writers to Innocent III (Paris, 1844–1855).",
    "language": "la",
-   "query": "identifier:patrologiaecursu*mign OR identifier:patrologiaecur*mign",
-   "match": "^patrologiaecur(su)?\\d+mign$",
+   "query": "identifier:patrologiaecursu*mign OR identifier:patrologiaecur*mign OR identifier:patrologiaecurs240unkngoog OR identifier:patrologiaecursu50hammuoft",
+   "match": "^(patrologiaecur(su)?\\d+mign|patrologiaecurs240unkngoog|patrologiaecursu50hammuoft)$",
    "exclude": "english"
   },
   {
@@ -42,9 +42,9 @@
    "title": "Acta Sanctae Sedis",
    "about": "The official acts of the Holy See, 1865–1908.",
    "language": "la",
-   "query": "title:(acta sanctae sedis) AND date:[1865-01-01 TO 1930-12-31]",
-   "match": "^actasanctaesedi",
-   "exclude": "english"
+   "query": "(title:(acta sanctae sedis) AND date:[1865-01-01 TO 1930-12-31]) OR identifier:sim_acta-sanctae-sedis-ephemerides-romanae_*",
+   "match": "^(actasanctaesedi|sim_acta-sanctae-sedis-ephemerides-romanae_\\d{4}(-\\d{4})?_\\d+$)",
+   "exclude": "english|boyne|index"
   },
   {
    "id": "aas",
