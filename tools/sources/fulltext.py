@@ -261,8 +261,9 @@ def shelf(args):
             docs = [d for d in ia_search(f, s['query']) if re.search(s['match'], d['identifier'])
                     and not re.search(s.get('exclude', '$^'), d['identifier'] + ' ' + str(d.get('title')), re.I)]
         seen, books = set(), []
+        edition_years = s.get('editionYears', {})
         for d in docs:
-            y = year_of(d)
+            y = edition_years.get(d['identifier'], year_of(d))
             if not y or y >= PD_BEFORE:
                 continue
             n, label = volume_of(d)

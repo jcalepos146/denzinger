@@ -100,6 +100,84 @@
     }
    ]
   },
+ {
+  "id": "medieval-councils-fr",
+  "title": "Medieval councils · Constantinople IV to Lateran IV (869–1215)",
+  "about": "Hefele’s history in Henri Leclercq’s revised French translation (Letouzey et Ané, 1911–1913), with council texts and commentary. Council links also point to H. J. Schroeder’s English scan (B. Herder, 1937) on the Internet Archive.",
+  "language": "fr",
+  "items": [
+   "histoiredesconci41hefeuoft",
+   "histoiredesconci0005char",
+   "histoiredesconci52hefeuoft"
+  ],
+  "editionYears": {
+   "histoiredesconci41hefeuoft": 1911,
+   "histoiredesconci52hefeuoft": 1913
+  },
+  "links": [
+   {
+    "label": "Constantinople IV, opening session (869)",
+    "ia": "histoiredesconci41hefeuoft",
+    "leaf": 493
+   },
+   {
+    "label": "Constantinople IV, canons (869–870)",
+    "ia": "histoiredesconci41hefeuoft",
+    "leaf": 528,
+    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n164"
+   },
+   {
+    "label": "Lateran I, council and canons (1123)",
+    "ia": "histoiredesconci0005char",
+    "leaf": 634,
+    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n184"
+   },
+   {
+    "label": "Lateran II, canons (1139)",
+    "ia": "histoiredesconci0005char",
+    "leaf": 729,
+    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n202"
+   },
+   {
+    "label": "Lateran III, canons (1179)",
+    "ia": "histoiredesconci52hefeuoft",
+    "leaf": 246,
+    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n221"
+   },
+   {
+    "label": "Lateran IV, constitutions beginning with Firmiter credimus (1215)",
+    "ia": "histoiredesconci52hefeuoft",
+    "leaf": 483,
+    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n243"
+   },
+   {
+    "label": "Lateran IV, canon 21 on annual confession and Easter communion (1215)",
+    "ia": "histoiredesconci52hefeuoft",
+    "leaf": 509
+   }
+  ]
+ },
+ {
+  "id": "medieval-church-documents-en",
+  "title": "Medieval Church documents in English · Worms and Lateran III",
+  "about": "Ernest F. Henderson’s Select Historical Documents of the Middle Ages (George Bell and Sons, 1905) includes both instruments of the Concordat of Worms and Lateran III’s two-thirds rule for electing a pope.",
+  "language": "en",
+  "items": [
+   "selectdocuments00hend"
+  ],
+  "links": [
+   {
+    "label": "Concordat of Worms (1122)",
+    "ia": "selectdocuments00hend",
+    "leaf": 428
+   },
+   {
+    "label": "Lateran III, decree on papal elections (1179)",
+    "ia": "selectdocuments00hend",
+    "leaf": 356
+   }
+  ]
+ },
   {
    "id": "bullarium",
    "title": "Bullarium Romanum, Turin edition",
