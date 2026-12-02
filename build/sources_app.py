@@ -217,6 +217,8 @@ def check_complete(d, full, index, shelf):
             leaf = link.get('leaf')
             if link.get('ia') not in books or type(leaf) is not int or leaf < 0 or not link.get('label'):
                 P.append(f'shelf.json, {s.get("id")}: a reading link needs a book in the series, a scan number and a label')
+            if 'translationUrl' in link and not str(link['translationUrl']).startswith('https://'):
+                P.append(f'shelf.json, {s.get("id")}: a translation link must use HTTPS')
         for b in s.get('books', []):
             if not IA_ID.fullmatch(str(b.get('ia', ''))) or not isinstance(b.get('year'), int) or b['year'] >= PD_BEFORE:
                 P.append(f'shelf.json, {s.get("id")}: {b.get("ia")} must be an Internet Archive item published before {PD_BEFORE}')

@@ -497,7 +497,10 @@
         return `<details ${words.length ? 'open' : ''}><summary><b>${esc(s.title)}</b> · ${books.length} ${books.length === 1 ? 'volume' : 'volumes'}</summary>
           <p class="lede">${esc(s.about)}</p><ul class="list">${books.map(b => `<li><a class="row" href="#/book/${esc(b.ia)}">
           <span class="yr">${esc(b.volume || '')}</span><span class="t">${esc(b.title)}</span><span class="m">${esc(b.year)} · ${esc(b.ia)}</span></a></li>`).join('')}</ul>
-          ${readingLinks.length ? `<ul aria-label="Reading links">${readingLinks.map(l => `<li><a href="#/book/${esc(l.ia)}/n${l.leaf}">${esc(l.label)}</a></li>`).join('')}</ul>` : ''}</details>`;
+          ${readingLinks.length ? `<ul aria-label="Reading links">${readingLinks.map(l => `<li>
+            <a href="#/book/${esc(l.ia)}/n${l.leaf}">${esc(l.label)}</a>
+            ${l.translationUrl ? ` · <a href="${esc(l.translationUrl)}" rel="noreferrer" aria-label="English scan of ${esc(l.label)}">English scan at Internet Archive</a>` : ''}
+          </li>`).join('')}</ul>` : ''}</details>`;
       }).join('');
       document.getElementById('bkList').innerHTML = html || '<p class="empty">No book matches.</p>';
       document.getElementById('bkCount').textContent = n + ' of ' + total;
@@ -575,7 +578,7 @@
       const names = (md.files || []).map(f => f.name);
       const find = suffix => names.find(n => n.endsWith(suffix));
       const dl = name => `${IA}/download/${encodeURIComponent(ia)}/${name.split('/').map(encodeURIComponent).join('/')}`;
-      const book = { ia, title: Array.isArray(m.title) ? m.title.join(' ') : m.title || ia, year: year || entry.year, series, entry,
+      const book = { ia, title: Array.isArray(m.title) ? m.title.join(' ') : m.title || ia, year: entry ? entry.year : year, series, entry,
         volume: (entry && entry.volume) || m.volume || '', pages: [], labels: [], leaves: true };
       const st = find('_hocr_searchtext.txt.gz'), pi = find('_hocr_pageindex.json.gz');
       if (st && pi) {
