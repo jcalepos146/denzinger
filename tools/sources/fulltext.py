@@ -261,8 +261,9 @@ def shelf(args):
             docs = [d for d in ia_search(f, s['query']) if re.search(s['match'], d['identifier'])
                     and not re.search(s.get('exclude', '$^'), d['identifier'] + ' ' + str(d.get('title')), re.I)]
         seen, books = set(), []
+        edition_years = s.get('editionYears', {})
         for d in docs:
-            y = year_of(d)
+            y = edition_years.get(d['identifier'], year_of(d))
             if not y or y >= PD_BEFORE:
                 continue
             n, label = volume_of(d)
@@ -277,7 +278,7 @@ def shelf(args):
         books.sort(key=lambda b: (b['n'], b['year'], b['ia']))
         for b in books:
             del b['n']
-        out.append({k: s[k] for k in ('id', 'title', 'about', 'language')} | {'books': books})
+        out.append({k: s[k] for k in ('id', 'title', 'about', 'language', 'links') if k in s} | {'books': books})
         print(f'{s["id"]}: {len(books)} volumes')
     if args.only:
         old = {x['id']: x for x in (read_json(SHELF) or {'series': []})['series']}

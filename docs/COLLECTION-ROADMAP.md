@@ -23,6 +23,14 @@ Four existing preconciliar selections now have explicit full-source records: Rer
 
 Private papal scholarship, complete diocesan archives and historical liturgical editions remain longer-term collections. They should not displace review of the existing corpus.
 
+## Preconciliar editions in the Source Library
+
+The English scan collection starts with early Church witnesses, local synods and episcopal letters, and then the first seven ecumenical councils (325–787). Where an edition includes commentary or selections from the acts, the shelf description identifies what it contains. Reading links point to the opening leaf of the named text or council section.
+
+The medieval installment covers Constantinople IV (869–870) and Lateran I–IV (1123–1215) in Hefele–Leclercq, with links to Schroeder’s English scan on the Internet Archive. Henderson’s scanned English edition includes the Concordat of Worms and the papal election decree of Lateran III. The French shelf uses the publication years on the title pages when the archive catalog gives the date range of the entire series.
+
+Continue with Lyons I and II and Vienne, then the late medieval councils, Trent and its reception, and the modern preconciliar papal documents. Prefer scans with page-level OCR and verify each reading link against the title and opening page of the text.
+
 ## How priorities change
 
 Readers can save an unsuccessful search or a missing source locally and choose to open a proposal on GitHub. Correction reports, document proposals, and the monthly broken-link report provide explicit evidence for changing priorities. No background analytics or automatic transmission of search queries is introduced. A saved query is not automatically an editorial commitment.
