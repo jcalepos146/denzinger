@@ -650,7 +650,19 @@ function renderEra(er, focusId) {
 }
 /* ---------- source catalogue and document context ---------- */
 const COVERAGE_LABEL = { none: 'External full text only', excerpts: 'Selected excerpts', summary: 'Editorial summary', editorial: 'Editorial material', unreviewed: 'Local text · extent unreviewed', 'full-text': 'Complete local text' };
-const LIB_FILTER = { q: '', collection: '', coverage: '', limit: 50 };
+const LIB_FILTER = { q: '', collection: '', coverage: '' };
+const LIBRARY_ERAS = [
+  ['Early Church', 'Before 600', 599],
+  ['Early Middle Ages', '600–1099', 1099],
+  ['Medieval councils and papacy', '1100–1499', 1499],
+  ['Reformation and Catholic reform', '1500–1699', 1699],
+  ['Eighteenth and early nineteenth centuries', '1700–1849', 1849],
+  ['Vatican I and the preconciliar papacy', '1850–1961', 1961],
+  ['Second Vatican Council era', '1962–1965', 1965],
+  ['Postconciliar Church', '1966 onward', Infinity],
+  ['Undated sources', '', null],
+];
+const LIBRARY_PAGE_SIZE = 25;
 const sourceOf = e => SOURCES.get(e.documentId);
 const sourceHref = r => '#source-' + r.id;
 function sourceLinks(r) {
@@ -662,11 +674,11 @@ function sourceContext(e) {
   return `<div class="discussed source-context"><a href="${sourceHref(r)}">${esc(r.title)} · source and context</a><br><span>${COVERAGE_LABEL[r.coverage]}</span>${r.sourceLinks.length ? ' · ' + sourceLinks(r) : ''}</div>`;
 }
 function libraryMatches(r, q) {
-  const hay = norm([r.title, r.issuer || '', r.genre || '', r.collection, ...r.collectionHeadings, ...r.entryIds, ...(r.topics || []), r.summary || '', ...r.sourceLines].join(' '));
+  const hay = norm([r.title, r.issuer || '', r.genre || '', r.year || '', r.collection, ...r.collectionHeadings, ...r.entryIds, ...(r.topics || []), r.summary || '', ...r.sourceLines].join(' '));
   return norm(q).trim().split(/\s+/).filter(Boolean).every(t => hay.includes(t));
 }
-function libraryCard(r) {
-  return `<article class="source-card"><h2><a href="${sourceHref(r)}">${esc(r.title)}</a></h2>
+function libraryCard(r, heading = 'h2') {
+  return `<article class="source-card"><${heading}><a href="${sourceHref(r)}">${esc(r.title)}</a></${heading}>
     <p class="source-meta">${esc(r.issuer || r.collectionHeadings.join('; '))}${r.year ? ' · ' + r.year + (r.yearExact ? '' : ' (approx.)') : ''}${r.genre ? ' · ' + esc(r.genre) : ''}</p>
     <p><span class="tag">${COVERAGE_LABEL[r.coverage]}</span> · ${r.entryIds.length} local entries${r.grouping === 'inferred' ? ' · inferred source group' : ''}</p>
     ${r.sourceLinks.length ? `<p>${sourceLinks(r)}</p>` : ''}</article>`;
@@ -678,21 +690,50 @@ function renderLibrary(fixedRecords) {
   const linked = LIBRARY.records.filter(r => r.sourceLinks.some(l => l.scope === 'full-document'));
   view.innerHTML = `<div class="eyebrow">Source inventory</div><h1 class="page-h">Sources and coverage</h1>
     <p class="lede">${fmt(ENTRIES.length)} entries mapped to ${fmt(catalogued.length)} catalogued records and ${fmt(LIBRARY.records.length - catalogued.length)} inferred source groups. ${linked.length} records link to complete external texts. This is a coverage inventory, not a claim to contain every teaching document.</p>
-    <p>An entry may omit text within a numbered section. “Selected excerpts” never means a complete document. Inherited groups need review before their identity, translation or extent can be certified. <a href="#weights">How authority labels work</a>.</p>
-    <div class="library-controls"><label>Title, author, citation or source heading<input id="libraryQ" type="search" value="${esc(LIB_FILTER.q)}" placeholder="e.g. Mediator Dei, Pius XII, LG25"></label>
+    <p>An entry may omit text within a numbered section. “Selected excerpts” never means a complete document. Inherited groups need review before their identity, translation or extent can be certified. Approximate years can come from the collection heading. <a href="#weights">How authority labels work</a>.</p>
+    <div class="library-controls"><label>Title, author, year, citation or source heading<input id="libraryQ" type="search" value="${esc(LIB_FILTER.q)}" placeholder="e.g. Mediator Dei, Pius XII, LG25"></label>
     <label>Collection<select id="libraryCollection"><option value="">All collections</option>${collections.map(c => `<option ${LIB_FILTER.collection === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
     <label>Local coverage<select id="libraryCoverage"><option value="">All coverage</option>${Object.entries(COVERAGE_LABEL).map(([k,v]) => `<option value="${k}" ${LIB_FILTER.coverage === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div>
     ${PAGES ? '<p class="count">Download the <a href="data/documents.json">complete source inventory (JSON)</a> or <a href="data/coverage.csv">coverage spreadsheet (CSV)</a>.</p>' : ''}
     <p>${PAGES ? '<a href="sources/">Read the documents whole in the Source Library</a> · <a href="editions/">Browse source editions and transcriptions</a> · ' : ''}<a href="#coverage">See coverage priorities or propose a missing source</a>.</p>
-    <div id="libraryList" aria-live="polite"></div>`;
+    <div id="libraryList"></div>`;
   function update() {
-    const rows = (fixedRecords || LIBRARY.records).filter(r => libraryMatches(r, LIB_FILTER.q) && (!LIB_FILTER.collection || r.collection === LIB_FILTER.collection) && (!LIB_FILTER.coverage || r.coverage === LIB_FILTER.coverage));
-    $('libraryList').innerHTML = `<p class="count">${rows.length} matching records</p>` + rows.slice(0, LIB_FILTER.limit).map(libraryCard).join('') + (!rows.length ? '<p class="empty">No source record matches. Absence from this catalogue is not evidence that the Church has not taught on a subject.</p>' : '') + (rows.length > LIB_FILTER.limit ? '<button class="btn" id="libraryMore">Show more sources</button>' : '');
-    if ($('libraryMore')) $('libraryMore').onclick = () => { LIB_FILTER.limit += 50; update(); };
+    const { q, collection, coverage } = LIB_FILTER;
+    const rows = (fixedRecords || LIBRARY.records).filter(r => libraryMatches(r, q) && (!collection || r.collection === collection) && (!coverage || r.coverage === coverage));
+    rows.sort((a, b) => (a.year || Infinity) - (b.year || Infinity) ||
+      (a.date || '').localeCompare(b.date || '') || a.title.localeCompare(b.title));
+    const groups = LIBRARY_ERAS.map(([name, dates, through]) => ({ name, dates, through, records: [] }));
+    for (const r of rows) {
+      const group = r.year ? groups.find(g => r.year <= g.through) : groups[groups.length - 1];
+      group.records.push(r);
+    }
+    const visible = groups.filter(g => g.records.length);
+    const list = $('libraryList');
+    list.innerHTML = `<p class="count" role="status">${fmt(rows.length)} matching ${rows.length === 1 ? 'record' : 'records'}</p>` +
+      (!rows.length ? '<p class="empty">No source record matches. Absence from this catalogue is not evidence that the Church has not taught on a subject.</p>' : '') +
+      visible.map(({ name, dates, records }, i) => `<details class="library-era"${i === 0 || q.trim() || collection || coverage ? ' open' : ''}>
+        <summary><h2>${name}${dates ? ` <span class="library-era-dates">${dates}</span>` : ''} <span class="count">${fmt(records.length)} ${records.length === 1 ? 'record' : 'records'}</span></h2></summary>
+        ${records.slice(0, LIBRARY_PAGE_SIZE).map(r => libraryCard(r, 'h3')).join('')}
+        ${records.length > LIBRARY_PAGE_SIZE ? '<button class="btn small" type="button" data-library-more>Show more sources</button>' : ''}
+      </details>`).join('');
+    list.querySelectorAll('.library-era').forEach((section, i) => {
+      const more = section.querySelector('[data-library-more]');
+      if (!more) return;
+      const { records } = visible[i];
+      let shown = LIBRARY_PAGE_SIZE;
+      more.onclick = () => {
+        const next = records.slice(shown, shown + LIBRARY_PAGE_SIZE);
+        const previous = more.previousElementSibling;
+        more.insertAdjacentHTML('beforebegin', next.map(r => libraryCard(r, 'h3')).join(''));
+        shown += next.length;
+        previous.nextElementSibling.querySelector('a').focus();
+        if (shown === records.length) more.remove();
+      };
+    });
   }
-  $('libraryQ').oninput = ev => { LIB_FILTER.q = ev.target.value; LIB_FILTER.limit = 50; update(); };
-  $('libraryCollection').onchange = ev => { LIB_FILTER.collection = ev.target.value; LIB_FILTER.limit = 50; update(); };
-  $('libraryCoverage').onchange = ev => { LIB_FILTER.coverage = ev.target.value; LIB_FILTER.limit = 50; update(); };
+  $('libraryQ').oninput = ev => { LIB_FILTER.q = ev.target.value; update(); };
+  $('libraryCollection').onchange = ev => { LIB_FILTER.collection = ev.target.value; update(); };
+  $('libraryCoverage').onchange = ev => { LIB_FILTER.coverage = ev.target.value; update(); };
   update(); window.scrollTo(0, 0);
 }
 function renderSource(id) {
@@ -1094,7 +1135,7 @@ function renderResults() {
   if (filters.length) html += `<div class="chips fl"><span class="lbl">Filters</span>${filters.map(f => `<span class="chip on">${FILTER_LABEL[f.key]}: ${esc(f.val)}</span>`).join('')}</div>`;
   if (errors.length) html += `<div class="jump">${errors.map(esc).join('<br>')}</div>`;
   const matchingSources = !state.topic && !state.kind && !state.weight && !state.period && !splitQuery(state.query).neg.length ? sourceSearchMatches(terms, filters) : [];
-  if (matchingSources.length) html += `<details class="search-sources" open><summary>Matching sources (${matchingSources.length})</summary>${matchingSources.slice(0, 6).map(libraryCard).join('')}${matchingSources.length > 6 ? '<p><a href="#library">Browse all sources and coverage</a></p>' : ''}</details>`;
+  if (matchingSources.length) html += `<details class="search-sources" open><summary>Matching sources (${matchingSources.length})</summary>${matchingSources.slice(0, 6).map(r => libraryCard(r)).join('')}${matchingSources.length > 6 ? '<p><a href="#library">Browse all sources and coverage</a></p>' : ''}</details>`;
   const plain = !filters.length;
   const num = !state.topic && plain ? numberQuery(state.query) : null;
   const dq = !state.topic && plain ? dsQuery(state.query) : null;
