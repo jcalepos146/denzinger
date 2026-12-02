@@ -277,7 +277,7 @@ def shelf(args):
         books.sort(key=lambda b: (b['n'], b['year'], b['ia']))
         for b in books:
             del b['n']
-        out.append({k: s[k] for k in ('id', 'title', 'about', 'language')} | {'books': books})
+        out.append({k: s[k] for k in ('id', 'title', 'about', 'language', 'links') if k in s} | {'books': books})
         print(f'{s["id"]}: {len(books)} volumes')
     if args.only:
         old = {x['id']: x for x in (read_json(SHELF) or {'series': []})['series']}

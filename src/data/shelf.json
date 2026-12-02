@@ -3,6 +3,125 @@
  "publishedBefore": 1931,
  "series": [
   {
+   "id": "apostolic-fathers-en",
+   "title": "Early Church witnesses · Apostolic Fathers",
+   "about": "J. B. Lightfoot and J. R. Harmer’s edition (Macmillan, 1891) pairs the original texts with English translations. Start with the Roman church’s letter to Corinth, traditionally attributed to Clement.",
+   "language": "en",
+   "links": [
+    {
+     "label": "First Letter of Clement to the Corinthians (late first century)",
+     "ia": "apostolicfathers00lighuoft",
+     "leaf": 72
+    }
+   ],
+   "books": [
+    {
+     "ia": "apostolicfathers00lighuoft",
+     "title": "The Apostolic fathers : comprising the Epistles (genuine and spurious) of Clement of Rome, the Epistles of S. Ignatius, the Epistles of S. Polycarp, the Martyrdom of S. Polycarp, the Teaching of the A",
+     "year": 1891,
+     "volume": ""
+    }
+   ]
+  },
+  {
+   "id": "cyprian-carthage-en",
+   "title": "Early local councils and episcopal letters · Cyprian of Carthage",
+   "about": "Robert Ernest Wallis’s English translation (T. & T. Clark, 1868–1869) includes Cyprian’s letters and the record of a local council at Carthage on the baptism of heretics.",
+   "language": "en",
+   "links": [
+    {
+     "label": "Cyprian to Jubaianus on the baptism of heretics (256)",
+     "ia": "writingsofcypria01cypruoft",
+     "leaf": 299
+    },
+    {
+     "label": "Council of Carthage on the baptism of heretics (256)",
+     "ia": "the_writings_of_cyprian_vol_ii_1869",
+     "leaf": 205
+    }
+   ],
+   "books": [
+    {
+     "ia": "writingsofcypria01cypruoft",
+     "title": "The writings of Cyprian : bishop of Carthage",
+     "year": 1868,
+     "volume": "1"
+    },
+    {
+     "ia": "the_writings_of_cyprian_vol_ii_1869",
+     "title": "The writings of Cyprian, bishop of Carthage. Vol. II.",
+     "year": 1869,
+     "volume": "II"
+    }
+   ]
+  },
+  {
+   "id": "early-ecumenical-councils-en",
+   "title": "Early ecumenical councils · Nicaea I to Nicaea II (325–787)",
+   "about": "Henry R. Percival’s English collection (Nicene and Post-Nicene Fathers, second series, vol. 14, 1900) includes creeds, canons, definitions and selected acts, with related papal letters, local synods and editorial notes.",
+   "language": "en",
+   "links": [
+    {
+     "label": "Nicaea I (325)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 43
+    },
+    {
+     "label": "Creed of Nicaea I (325)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 45
+    },
+    {
+     "label": "Constantinople I (381)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 203
+    },
+    {
+     "label": "Ephesus (431)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 233
+    },
+    {
+     "label": "Leo I’s Tome to Flavian (449)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 296
+    },
+    {
+     "label": "Chalcedon (451)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 285
+    },
+    {
+     "label": "Chalcedon’s Definition of Faith (451)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 304
+    },
+    {
+     "label": "Constantinople II (553)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 339
+    },
+    {
+     "label": "Constantinople III (680–681)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 367
+    },
+    {
+     "label": "Nicaea II (787)",
+     "ia": "sevenecumenicalc00perc",
+     "leaf": 563
+    }
+   ],
+   "books": [
+    {
+     "ia": "sevenecumenicalc00perc",
+     "title": "The Seven ecumenical councils of the undivided church : their canons and dogmatic decrees, together with the canons of all the local synods which have received ecumenical acceptance",
+     "year": 1900,
+     "volume": ""
+    }
+   ]
+  },
+  {
    "id": "bullarium",
    "title": "Bullarium Romanum, Turin edition",
    "about": "The bulls and briefs of the popes from Leo I, ed. Tomassetti (Turin, 1857–1872), with the appendix volumes.",
