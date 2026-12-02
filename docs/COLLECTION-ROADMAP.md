@@ -29,7 +29,9 @@ The English scan collection starts with early Church witnesses, local synods and
 
 The medieval installment covers Constantinople IV (869–870) and Lateran I–IV (1123–1215) in Hefele–Leclercq, with links to Schroeder’s English scan on the Internet Archive. Henderson’s scanned English edition includes the Concordat of Worms and the papal election decree of Lateran III. The French shelf uses the publication years on the title pages when the archive catalog gives the date range of the entire series.
 
-Continue with Lyons I and II and Vienne, then the late medieval councils, Trent and its reception, and the modern preconciliar papal documents. Prefer scans with page-level OCR and verify each reading link against the title and opening page of the text.
+The collection now continues through Lyons I (1245), Lyons II (1274), and Vienne (1311–1312) in the same French edition, with direct links to Schroeder’s English scan where available. The reading links include Lyons II’s decree on the procession of the Holy Spirit and its conclave constitution, Vienne’s decree on Christ and the rational soul, and Henderson’s English translation of Boniface VIII’s Unam sanctam (1302).
+
+Continue with Constance and the later medieval councils, then Trent and its reception, and the modern preconciliar papal documents. Prefer scans with page-level OCR and verify each reading link against the title and opening page of the text.
 
 ## How priorities change
 
