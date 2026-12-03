@@ -6790,5 +6790,41 @@
       "scope": "the whole letter, from the address to the date",
       "comparison": "56% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
     }
+  },
+  {
+    "id": "hormisdas-sicut-rationi-520",
+    "title": "Hormisdas, Sicut rationi (520), to Bishop Possessor",
+    "entryIds": [
+      "173a"
+    ],
+    "issuer": "Hormisdas",
+    "genre": "Papal letter",
+    "date": "0520-08-13",
+    "collection": "Hormisdas",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/sacrorumconcilio0008joan/page/n262",
+        "label": "Mansi, Sacrorum conciliorum collectio 8 (1762), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Mansi, Sacrorum conciliorum collectio 8 (1762) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the heading to the date, transcribed for this site from the scan of Mansi, Sacrorum conciliorum collectio 8 (1762): the OCR corrected by hand and compared with it word by word (55% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Mansi, Sacrorum conciliorum collectio 8 (1762) was published in 1762 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Possessor, an African bishop in Constantinople, had asked about the books of Faustus of Riez, which the Scythian monks were attacking. Hormisdas first describes these monks, who had spent almost a year in Rome stirring up quarrels and crowds and had been expelled as heretics, and warns Possessor against them. On Faustus he answers that neither he nor any writer not received among the authorities of the Fathers can create doubt or bind the faithful: what agrees with right faith is admitted, what disagrees is set aside, and reading such books is no fault, only following them. The faith is bounded by the canonical books, the synods and the decrees of the Fathers. What the Roman Church holds on free choice and grace can be learned from Augustine, especially the books to Hilary and Prosper, and from chapters kept in the Roman archives, which he offers to send.",
+    "completenessEvidence": {
+      "edition": "Hormisdas, letter LXX to Bishop Possessor (Sicut rationi), in Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 8 (Florence, 1762), cols. 498–500",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the heading to the date",
+      "comparison": "55% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
+    }
   }
 ]
