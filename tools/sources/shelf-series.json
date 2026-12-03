@@ -101,6 +101,22 @@
    ]
   },
  {
+  "id": "early-papal-letters-en",
+  "title": "Early papal and synodal letters · Nicene and Post-Nicene Fathers",
+  "about": "Volumes of the Nicene and Post-Nicene Fathers (second series, 1890–1900) that hold the letters of the early popes and synods in English: Leo the Great and Gregory the Great (XII, 1895), among others.",
+  "language": "en",
+  "items": [
+   "selectlibraryofn12scha"
+  ],
+  "links": [
+   {
+    "label": "Leo I, Letter 98: Chalcedon to Leo (451)",
+    "ia": "selectlibraryofn12scha",
+    "leaf": 117
+   }
+  ]
+ },
+ {
   "id": "medieval-councils-fr",
   "title": "Medieval councils · Constantinople IV to Lateran IV (869–1215)",
   "about": "Hefele’s history in Henri Leclercq’s revised French translation (Letouzey et Ané, 1911–1913), with council texts and commentary. Council links also point to H. J. Schroeder’s English scan (B. Herder, 1937) on the Internet Archive.",

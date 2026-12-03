@@ -306,6 +306,106 @@
     "( Found in Labbe",
     "Ancient Epitome"
    ]
+  },
+  {
+   "doc": "sardica-343",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3815.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 457
+   },
+   "parts": [
+    {
+     "heading": "The Canons",
+     "start": "The holy synod assembled in Sardica from various provinces",
+     "end": "About this page"
+    }
+   ],
+   "drop": [
+    "( Found in Greek",
+    "The second portion of this canon",
+    "The first part in the Greek and Latin",
+    "Between the Latin and the Greek",
+    "Some scholars have supposed",
+    "Here the Latin is not only",
+    "Hefele :",
+    "The first part of this Canon is",
+    "This is Canon",
+    "It is clear that the reason why these two canons",
+    "This proposition of Hosius in the Roman Codex"
+   ],
+   "dropNotes": [
+    "Hefele .",
+    "Van Espen ."
+   ]
+  },
+  {
+   "doc": "constantinople-382-synodal",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3809.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 230
+   },
+   "start": "The Synodical Letter",
+   "end": "About this page"
+  },
+  {
+   "doc": "african-code-scripture-grace",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3816.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 495
+   },
+   "parts": [
+    {
+     "start": "Canon 24. (Greek xxvii.)",
+     "through": "that they may confirm this canon"
+    },
+    {
+     "start": "Canon 108. (Greek cxii.)",
+     "end": "Canon 117. (Greek cxviii.)"
+    }
+   ]
+  },
+  {
+   "doc": "justinian-origen-543",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3812.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 362
+   },
+   "start": "The Anathemas of the Emperor Justinian Against Origen",
+   "end": "The Decretal Epistle of Pope Vigilius"
+  },
+  {
+   "doc": "chalcedon-to-leo-451",
+   "language": "en",
+   "edition": "Leo the Great, Letter 98 (from the Synod of Chalcedon), tr. C. L. Feltoe, Nicene and Post-Nicene Fathers, 2nd series, XII (1895)",
+   "published": 1895,
+   "url": "https://www.newadvent.org/fathers/3604098.htm",
+   "transcription": "Transcription by New Advent of the 1895 translation, compared with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn12scha",
+    "leaf": 117
+   },
+   "start": "From the Synod of Chalcedon to Leo.",
+   "end": "About this page"
   }
  ]
 }

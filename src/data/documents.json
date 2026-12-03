@@ -5156,9 +5156,7 @@
     "title": "Council of Chalcedon (451): the Definition of Faith and the canons",
     "entryIds": [
       "148",
-      "148-2",
-      "149",
-      "149-2"
+      "148-2"
     ],
     "issuer": "Council of Chalcedon",
     "genre": "Definition of faith and canons",
@@ -5386,6 +5384,236 @@
       "date": "2026-12-03",
       "scope": "the Decree of the seventh session (the creed abbreviated as Percival prints it) and the twenty-two canons with their titles; the Ancient Epitomes left out",
       "comparison": "all paragraphs found in the scan, 90.1% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "sardica-343",
+    "title": "Council of Serdica (343): canons, in the Greek and Latin versions",
+    "entryIds": [
+      "57b",
+      "57d",
+      "57b-2",
+      "57d-2",
+      "57e"
+    ],
+    "issuer": "Council of Serdica",
+    "genre": "Canons",
+    "date": "0343-01-01",
+    "collection": "Serdica",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3815.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n457",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the canons in both the Greek and the Latin versions as Percival prints them side by side, with the subscription; his introduction and the notes of Hefele, Van Espen and others left out, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (84.1% of four-word runs matching the OCR; the OCR of pp. 419–424 is partly illegible, and canons 5, 8 and 9 there, which scored low, were read against the page images and agree apart from New Advent’s modernized forms (ye → you)). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Serdica was called as a general council but the Eastern bishops withdrew. Its canons on the appeal of a deposed bishop to the bishop of Rome (Greek canons 3–5, Latin 3, 4 and 7) became a basis of Roman appellate jurisdiction, and in the West were long cited as canons of Nicaea. The date is 343 or 344; Percival discusses both.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the canons in both the Greek and the Latin versions as Percival prints them side by side, with the subscription; his introduction and the notes of Hefele, Van Espen and others left out",
+      "comparison": "84.1% of four-word runs matching the OCR; the OCR of pp. 419–424 is partly illegible, and canons 5, 8 and 9 there, which scored low, were read against the page images and agree apart from New Advent’s modernized forms (ye → you)"
+    }
+  },
+  {
+    "id": "constantinople-382-synodal",
+    "title": "Synod of Constantinople (382): letter to Pope Damasus and the Western bishops",
+    "entryIds": [],
+    "issuer": "Synod of Constantinople (382)",
+    "genre": "Synodal letter",
+    "date": "0382-01-01",
+    "collection": "Constantinople I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3809.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n230",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "none",
+    "translation": "English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 91.0% of four-word runs matching the OCR).",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Eastern bishops, meeting again at Constantinople the year after the council, sent the Westerns a summary of their faith in the consubstantial Trinity and the Incarnation, and reported the ordinations of Nectarius, Flavian and Cyril. Chalcedon later read the Creed of 381 with this tradition.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter",
+      "comparison": "all paragraphs found in the scan, 91.0% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "african-code-scripture-grace",
+    "title": "Councils of Carthage (397, 418): the canon of Scripture and the canons on grace, from the African Code",
+    "entryIds": [
+      "92",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109"
+    ],
+    "issuer": "Councils of Carthage",
+    "genre": "Canons",
+    "date": "0418-05-01",
+    "collection": "Carthage",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3816.htm",
+        "label": "Percival’s translation (1900) of the Code of Canons of the African Church, as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n495",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of canon 24 of the African Code (the canon of Scripture, from Hippo 393 and Carthage 397) and canons 108–116 (the council of Carthage of 1 May 418 against Pelagius and Celestius, including the bracketed canon found only in some manuscripts), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 91.4% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The canon of Scripture lists the books read as divine Scripture, the deuterocanonical books among them, and asks Rome to confirm it. The canons of 418 on original sin and grace were sent to Pope Zosimus, whose Tractoria confirmed the condemnation of Pelagianism; they were later received throughout the West.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "canon 24 of the African Code (the canon of Scripture, from Hippo 393 and Carthage 397) and canons 108–116 (the council of Carthage of 1 May 418 against Pelagius and Celestius, including the bracketed canon found only in some manuscripts)",
+      "comparison": "all paragraphs found in the scan, 91.4% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "justinian-origen-543",
+    "title": "Justinian, anathemas against Origen (543)",
+    "entryIds": [
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "208",
+      "209",
+      "210",
+      "211"
+    ],
+    "issuer": "Emperor Justinian, with Pope Vigilius’s assent",
+    "genre": "Anathemas",
+    "date": "0543-01-01",
+    "collection": "Constantinople II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3812.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n362",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the nine anathemas and the closing anathema to Origen, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 87.0% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Justinian’s edict against Origen, issued with the agreement of Pope Vigilius and the patriarchs, condemns the pre-existence of souls and the final restoration of demons and the damned (apokatastasis). Denzinger places these anathemas under Vigilius.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the nine anathemas and the closing anathema to Origen",
+      "comparison": "all paragraphs found in the scan, 87.0% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "chalcedon-to-leo-451",
+    "title": "Council of Chalcedon, letter to Pope Leo (Repletum est gaudio, 451)",
+    "entryIds": [
+      "149",
+      "149-2"
+    ],
+    "issuer": "Council of Chalcedon",
+    "genre": "Synodal letter",
+    "date": "0451-11-01",
+    "collection": "Chalcedon",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3604098.htm",
+        "label": "Leo, Letter 98, tr. Feltoe (1895), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn12scha/page/n117",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1895 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the translator’s chapter headings, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the lowest (47%) is a chapter heading). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Feltoe’s translation was published in 1895 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council reports to Leo that he presided through his legates “as head over the members” and that the Tome was received. It asks him to confirm its canon on the see of Constantinople (canon 28), which Leo refused.",
+    "completenessEvidence": {
+      "edition": "C. L. Feltoe, Leo the Great, Letters and Sermons, Nicene and Post-Nicene Fathers, 2nd series, XII (1895)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the translator’s chapter headings",
+      "comparison": "all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the lowest (47%) is a chapter heading"
     }
   }
 ]
