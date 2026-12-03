@@ -3,6 +3,7 @@
     python3 tools/sources/scancheck.py <doc>.<lang>          # e.g. nicaea-i-325.en
     python3 tools/sources/scancheck.py --all                 # every fulltext that names a scan
     python3 tools/sources/scancheck.py --find sevenecumenicalc00perc "prerogative of honour"
+    python3 tools/sources/scancheck.py --pages patrologiaecursu0084mign 160 162   # the OCR of scan pages
 
 A complete text in src/data/fulltexts/ that names a `scan` ({"ia": ..., "leaf": ...}) is compared,
 paragraph by paragraph, with the OCR of that Internet Archive item (its hOCR search text and page index,
@@ -33,15 +34,24 @@ WORD = re.compile(r'[a-z]+')
 OCR_FIXES = [(re.compile(r'Av'), 'w')]
 
 
+def latin(s):
+    """Spellings that vary between editions and transcriptions of Latin: ae/oe for the ligatures, u for v, i for j."""
+    return s.replace('æ', 'ae').replace('œ', 'oe').replace('Æ', 'Ae').replace('Œ', 'Oe')
+
+
+def norm(ws):
+    return [w.replace('v', 'u').replace('j', 'i') for w in ws]
+
+
 def ocr_words(s):
     for rx, to in OCR_FIXES:
         s = rx.sub(to, s)
     s = re.sub(r'-\s*\n\s*', '', s)  # words broken at the end of a line
-    return WORD.findall(fold(s))
+    return norm(WORD.findall(fold(latin(s))))
 
 
 def words(s):
-    return WORD.findall(fold(s))
+    return norm(WORD.findall(fold(latin(s))))
 
 
 class Scan:
@@ -57,7 +67,8 @@ class Scan:
         except Exception:  # noqa: BLE001 - page labels are a convenience
             nums = []
         self.labels = [p.get('pageNumber') or '' for p in nums]
-        self.pages = [ocr_words(text[a:b]) for a, b, *_ in index]
+        self.raw = [text[a:b] for a, b, *_ in index]
+        self.pages = [ocr_words(r) for r in self.raw]
         self.where = {}
         for n, ws in enumerate(self.pages):
             for k in range(len(ws) - N + 1):
@@ -120,6 +131,15 @@ class Scan:
                     hole += 1
             prev_end, prev_k = last, k
 
+    def aligned(self, paragraphs, first, last):
+        """The share of the transcription's words that line up, in order, with the OCR of scan pages first..last.
+        Unlike the four-word runs, one misread letter costs one word, not four runs."""
+        import difflib
+        mine = [w for p in paragraphs for w in words(p)]
+        scan = [w for n in range(first, last + 1) for w in self.pages[n]]
+        sm = difflib.SequenceMatcher(None, scan, mine, autojunk=False)
+        return sum(b.size for b in sm.get_matching_blocks()) / (len(mine) or 1)
+
     def label(self, n):
         return self.labels[n] if n < len(self.labels) and self.labels[n] else f'scan {n + 1}'
 
@@ -164,13 +184,28 @@ def summary(rows):
     return weighted, low, scored
 
 
+def span(t, rows):
+    """The scan pages the text runs over: from its leaf to the last page a paragraph was found on, following
+    found pages on from the leaf while each lies within 25 pages of the one before (a stray match in an index
+    at the back of the volume does not stretch the span)."""
+    first = t['scan'].get('leaf', 0)
+    last = first
+    for n in sorted({n for r in rows for n in r['pages'] if n >= first}):
+        if n - last > 25:
+            break
+        last = n
+    return first, last
+
+
 def report(name, t, s, rows):
     weighted, low, scored = summary(rows)
+    first, last = span(t, rows)
     lines = [f'# Scan check: {name}', '',
              f'- Text: {t["edition"]}', f'- Transcription: {t.get("transcription", "")}',
              f'- Scan: https://archive.org/details/{s.ia}', f'- Paragraphs: {len(rows)}; checked (12 words or more): {len(scored)}',
              f'- Four-word runs found in the scan, weighted by length: {weighted:.1%}',
-             f'- Paragraphs below 60%: {len(low)}', '',
+             f'- Paragraphs below 60%: {len(low)}',
+             f'- Words lining up in order with the OCR of scan pages {first}–{last}: {s.aligned(t["paragraphs"], first, last):.1%}', '',
              'OCR errors keep a faithful copy below 100%. A paragraph well below its neighbours, or one found on no page, '
              'is to be read against the page image before the text is called checked.', '',
              '| ¶ | words | found | scan pages | begins |', '|---|---|---|---|---|']
@@ -190,10 +225,19 @@ def main():
     ap.add_argument('--report', action='store_true', help='write docs/scan-checks/<name>.md')
     ap.add_argument('--gaps', action='store_true', help='list what the scan prints between paragraphs')
     ap.add_argument('--find', nargs=2, metavar=('IA', 'PHRASE'), help='the scan pages a phrase occurs on')
+    ap.add_argument('--pages', nargs=3, metavar=('IA', 'FROM', 'TO'), help='print the OCR of scan pages FROM to TO')
     a = ap.parse_args()
+    if a.pages:
+        s = Scan(a.pages[0])
+        for n in range(int(a.pages[1]), int(a.pages[2]) + 1):
+            print(f'===== n{n} (p. {s.label(n)})')
+            print(s.raw[n])
+        return
     if a.find:
         s = Scan(a.find[0])
         share, pages = s.match(a.find[1])
+        if share is None:
+            sys.exit('give a phrase of at least four words')
         print(f'{share:.0%} of runs found;', ', '.join(f'n{n} (p. {s.label(n)})' for n in pages) or 'no page')
         return
     names = a.names or ([f[:-5] for f in sorted(os.listdir(FULL)) if f.endswith('.json')] if a.all else [])
@@ -206,7 +250,9 @@ def main():
             continue
         t, s, rows = out
         weighted, low, scored = summary(rows)
-        print(f'{name}: {len(rows)} paragraphs, {weighted:.1%} of four-word runs found in {s.ia}; {len(low)} below 60%')
+        first, last = span(t, rows)
+        print(f'{name}: {len(rows)} paragraphs, {weighted:.1%} of four-word runs found in {s.ia}; {len(low)} below 60%; '
+              f'{s.aligned(t["paragraphs"], first, last):.1%} of words in order with the OCR')
         for r in low:
             print(f'   ¶{r["n"]} {r["share"]:.0%} ({r["words"]} words) {r["start"]}')
         if a.report:

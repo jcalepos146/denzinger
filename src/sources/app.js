@@ -239,7 +239,9 @@
     ].filter(f => f[1]);
     const links = d.links.map(l => `<a class="btn" href="${esc(l.url)}" rel="noreferrer">${esc(l.label)}${l.language ? ' (' + esc(l.language) + ')' : ''}</a>`
       + (iaLink(l.url) ? ` <a class="btn" href="${iaLink(l.url)}">Read the scan here</a>` : '')).join(' ');
-    const complete = (d.full || []).map(f => `<a class="btn primary" href="#/full/${esc(d.id)}/${esc(f.file)}">Complete ${esc(LANG[f.language] || f.language)} text · ${esc(f.published)}</a>`).join(' ')
+    const complete = (d.full || []).map(f => `<a class="btn primary" href="#/full/${esc(d.id)}/${esc(f.file)}">${f.site
+        ? `Complete ${esc(LANG[f.language] || f.language)} · translated for this site${f.reviewed ? '' : ', unreviewed'}`
+        : `Complete ${esc(LANG[f.language] || f.language)} text · ${esc(f.published)}`}</a>`).join(' ')
       + (d.scans || []).map(id => { const s = scanInfo(id); return s ? ` <a class="btn" href="#/scan/${esc(id)}">Whole document in ${esc(s.series)} ${esc(s.volume)} · scan text</a>` : ''; }).join('');
     let last = null;
     const body = rows.map(r => { const h = entryHtml(r, '#/doc/' + esc(d.id), null, last); last = r.topic; return h; }).join('');
@@ -376,7 +378,7 @@
       : `${hits.length} ${hits.length === 1 ? 'passage has' : 'passages have'} “${esc(words[0])}”`;
     const [fullHits, official, scanHits] = await Promise.all([searchFull(words, re, phrase, quoted), searchIndex(words), searchScans(words, re, phrase, quoted)]);
     if (run !== searchRun) return;
-    const fullRows = fullHits.slice(0, 100).map(([t, k, para]) => `<li><div class="where"><a href="#/full/${esc(t.doc)}/${esc(t.file)}/${k + 1}">¶ ${k + 1}</a> · ${esc(docById.get(t.doc).title)} · complete ${esc(LANG[t.language] || t.language)} text, ${esc(t.published)}</div>
+    const fullRows = fullHits.slice(0, 100).map(([t, k, para]) => `<li><div class="where"><a href="#/full/${esc(t.doc)}/${esc(t.file)}/${k + 1}">¶ ${k + 1}</a> · ${esc(docById.get(t.doc).title)} · ${t.basis === 'site-translation' ? `${esc(LANG[t.language] || t.language)} translated for this site${t.review.status === 'reviewed' ? '' : ', unreviewed'}` : `complete ${esc(LANG[t.language] || t.language)} text, ${esc(t.published)}`}</div>
         <p class="snip" lang="${esc(t.language)}">${snippet(para, words)}</p></li>`).join('');
     const offRows = official.slice(0, 150).map(([doc, url, art]) => `<li><div class="where"><a href="${esc(url)}" rel="noreferrer">${esc(/^\d/.test(art[0]) ? 'Article ' + art[0] : art[0])}</a> · ${esc(doc.title)} · official text on vatican.va</div>
         <p class="snip">${esc(art[1])} …</p></li>`).join('');
@@ -421,15 +423,30 @@
       const a = Math.min(...s.paragraphs), b = Math.max(...s.paragraphs);
       return [b, `${a === b ? '¶ ' + a + ' is' : '¶ ' + a + '–' + b + ' are'} missing from the web transcription; supplied from the printed edition (${s.from})`];
     }));
-    const body = t.paragraphs.map((p, k) => `<article class="ent" id="e-p${k + 1}" data-id="p${k + 1}"><a class="no" href="#/full/${esc(id)}/${esc(f.file)}/${k + 1}">¶ ${k + 1}</a><p>${esc(p)}</p>${supplied.has(k + 1) ? `<p class="note">${esc(supplied.get(k + 1))}.</p>` : ''}</article>`).join('');
+    // a translation made for this site: beside its public-domain original, paragraph for paragraph
+    const site = t.basis === 'site-translation';
+    const orig = site ? (d.full || []).find(x => x.file === t.from) : null;
+    const origLang = orig ? (LANG[orig.language] || orig.language) : '';
+    const beside = k => orig ? ` · <a class="no" href="#/full/${esc(id)}/${esc(orig.file)}/${k + 1}" title="The same paragraph in the original">${esc(origLang)}</a>` : '';
+    const body = t.paragraphs.map((p, k) => `<article class="ent" id="e-p${k + 1}" data-id="p${k + 1}"><a class="no" href="#/full/${esc(id)}/${esc(f.file)}/${k + 1}">¶ ${k + 1}</a>${beside(k)}<p>${esc(p)}</p>${supplied.has(k + 1) ? `<p class="note">${esc(supplied.get(k + 1))}.</p>` : ''}</article>`).join('');
     const scan = t.scan ? ` <a class="btn" href="#/book/${esc(t.scan.ia)}/n${t.scan.leaf}">The printed edition (scan)</a>` : '';
+    // a text transcribed straight from the scan has no web page of its own to point back to
+    const fromScan = t.scan && String(t.url).startsWith(`https://archive.org/details/${t.scan.ia}/`);
+    const origin = site ? (orig ? `<a class="btn" href="#/full/${esc(id)}/${esc(orig.file)}">The ${esc(origLang)} original</a>` : '')
+      : fromScan ? '' : `<a class="btn" href="${esc(t.url)}" rel="noreferrer">The page it was taken from</a>`;
+    const reviewed = site && t.review.status === 'reviewed';
+    const how = site ? `Translated for this site from the ${esc(origLang)} of ${esc(orig ? orig.edition : t.from)}${reviewed ? '' : '; not yet reviewed by an editor'}. Each paragraph renders the paragraph of the same number in the original; quote the original, not this translation.`
+      : fromScan ? 'Transcribed from the printed edition and divided as it divides the text; check quotations against the scan.'
+      : 'Copied from the page above and divided as it divides the text; check quotations against the printed edition.';
+    const made = site ? `<dt>Translated</dt><dd>${esc(t.translator)}, ${esc(t.translated)}</dd><dt>Review</dt><dd>${reviewed
+      ? `Reviewed by ${esc(t.review.reviewer)}, ${esc(t.review.date)}` : 'Not yet reviewed'}${t.review.note ? ' · ' + esc(t.review.note) : ''}</dd>` : '';
     const fixes = (t.corrections || []).length ? `<dt>Corrected</dt><dd>${t.corrections.map(c => `${esc(c.was)} → ${esc(c.now)}`).join('; ')} (against the printed edition)</dd>` : '';
     show(`<header class="doc-head"><p class="by"><a href="#/doc/${esc(id)}">${esc(d.title)}</a> · complete text</p>
         <h1>${esc(d.title)}</h1>
         <dl class="facts"><dt>Edition</dt><dd>${esc(t.edition)}</dd>${t.transcription ? `<dt>Transcription</dt><dd>${esc(t.transcription)}</dd>` : ''}
-        <dt>Language</dt><dd>${esc(LANG[t.language] || t.language)}</dd><dt>Reuse</dt><dd>${esc(t.basisNote)}</dd>${fixes}</dl>
-        <p class="jump"><a class="btn" href="${esc(t.url)}" rel="noreferrer">The page it was taken from</a>${scan} <a class="btn" href="#/doc/${esc(id)}">The collection’s passages, in English</a></p>
-      </header><p class="note">Copied from the page above and divided as it divides the text; check quotations against the printed edition.</p>
+        <dt>Language</dt><dd>${esc(LANG[t.language] || t.language)}</dd>${made}<dt>Reuse</dt><dd>${esc(t.basisNote)}</dd>${fixes}</dl>
+        <p class="jump">${origin}${scan} <a class="btn" href="#/doc/${esc(id)}">The collection’s passages, in English</a></p>
+      </header><p class="note">${how}</p>
       <div class="text" lang="${esc(t.language)}">${body}</div>
       <nav class="pager"><a href="#/doc/${esc(id)}">← ${esc(d.title)}</a></nav>`, { title: d.title + ' (complete)' });
     scrollToEntry(para ? 'p' + para : null);

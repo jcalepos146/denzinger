@@ -187,12 +187,35 @@ def load_shelf():
         return json.load(fh)
 
 
+# site translation: a translation made for this site of a public-domain original that is itself shown whole.
+# It is published beside that original, paragraph for paragraph, and says who made it and whether it has been reviewed.
+SITE = 'site-translation'
+SITE_REVIEW = ('unreviewed', 'reviewed')
+
+
+def check_site_translation(where, t, full):
+    P = []
+    src = full.get(str(t.get('from')))
+    if not src or src.get('basis') != 'public-domain' or src.get('doc') != t.get('doc') or src.get('language') == t.get('language'):
+        P.append(f'{where}: a site translation must name, in "from", a public-domain text of the same document in another language')
+    elif len(src.get('paragraphs', [])) != len(t.get('paragraphs', [])):
+        P.append(f'{where}: a site translation must have one paragraph for each paragraph of {t["from"]}')
+    review = t.get('review') or {}
+    if not t.get('translator') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(t.get('translated', ''))):
+        P.append(f'{where}: a site translation must say who made it and when (translator, translated)')
+    if review.get('status') not in SITE_REVIEW or (review['status'] == 'reviewed' and not (review.get('reviewer') and review.get('date'))):
+        P.append(f'{where}: a site translation must be marked unreviewed, or reviewed with a reviewer and a date')
+    return P
+
+
 def check_complete(d, full, index, shelf):
     docs = {r['id'] for r in d['document_metadata']}
     P = []
     for name, t in full.items():
         where = f'fulltexts/{name}.json'
-        if t.get('basis') != 'public-domain' or not isinstance(t.get('published'), int) or t['published'] >= PD_BEFORE:
+        if t.get('basis') == SITE:
+            P += check_site_translation(where, t, full)
+        elif t.get('basis') != 'public-domain' or not isinstance(t.get('published'), int) or t['published'] >= PD_BEFORE:
             P.append(f'{where}: only texts published before {PD_BEFORE} may be shown whole')
         if t.get('doc') not in docs:
             P.append(f'{where}: unknown document {t.get("doc")}')
@@ -314,10 +337,12 @@ def publish_complete(root, cat, full, index, shelf):
     by_doc = {doc['id']: doc for doc in cat['docs']}
     for name, t in full.items():
         _write(os.path.join(root, 'data', 'full', f'{name}.json'), _dump(
-            {k: t[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription', 'basisNote', 'scan',
-                            'supplements', 'corrections', 'paragraphs') if k in t}))
-        by_doc[t['doc']].setdefault('full', []).append(
-            {'file': name, 'language': t['language'], 'edition': t['edition'], 'published': t['published']})
+            {k: t[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription', 'basis', 'basisNote', 'scan',
+                            'supplements', 'corrections', 'from', 'translator', 'translated', 'review', 'paragraphs') if k in t}))
+        row = {'file': name, 'language': t['language'], 'edition': t['edition'], 'published': t.get('published') or t.get('translated', '')[:4]}
+        if t.get('basis') == SITE:
+            row.update(site=True, reviewed=t['review']['status'] == 'reviewed')
+        by_doc[t['doc']].setdefault('full', []).append(row)
     # the word index, in shards by the first two letters, so a search loads only what its words need
     ids = sorted(index)
     shards, previews = {}, []

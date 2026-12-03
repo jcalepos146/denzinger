@@ -6,6 +6,7 @@
 - Paragraphs: 71; checked (12 words or more): 46
 - Four-word runs found in the scan, weighted by length: 88.5%
 - Paragraphs below 60%: 0
+- Words lining up in order with the OCR of scan pages 233–713: 95.0%
 
 OCR errors keep a faithful copy below 100%. A paragraph well below its neighbours, or one found on no page, is to be read against the page image before the text is called checked.
 

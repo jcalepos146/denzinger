@@ -103,6 +103,45 @@ class CompleteTextRightsTests(unittest.TestCase):
         self.assertTrue(self.check(self.data, {}, {}, bad))
 
 
+class SiteTranslationTests(unittest.TestCase):
+    """A translation made for this site is shown only beside its public-domain original, paragraph for paragraph."""
+
+    @classmethod
+    def setUpClass(cls):
+        from sources_app import load_fulltexts, check_complete
+        cls.data = load_all()
+        cls.full = load_fulltexts()
+        cls.check = staticmethod(check_complete)
+        cls.src = 'athanasian-creed.la'
+        o = cls.full[cls.src]
+        cls.good = {'doc': o['doc'], 'language': 'en', 'basis': 'site-translation', 'from': cls.src,
+                    'edition': 'Translated for this site', 'url': o['url'], 'translator': 'Claude (AI assistant)',
+                    'translated': '2026-12-03', 'review': {'status': 'unreviewed'},
+                    'paragraphs': ['x'] * len(o['paragraphs'])}
+
+    def problems(self, t):
+        return self.check(self.data, {self.src: self.full[self.src], 'test.en': t}, {}, {'series': []})
+
+    def test_a_translation_beside_its_original_passes(self):
+        self.assertEqual(self.problems(self.good), [])
+        reviewed = dict(self.good, review={'status': 'reviewed', 'reviewer': 'An editor', 'date': '2026-12-04'})
+        self.assertEqual(self.problems(reviewed), [])
+
+    def test_it_needs_a_public_domain_original_of_the_same_document(self):
+        self.assertTrue(self.problems(dict(self.good, **{'from': 'no-such-text.la'})))
+        self.assertTrue(self.problems(dict(self.good, doc='nicaea-i-325')))
+        self.assertTrue(self.problems(dict(self.good, language='la')))
+
+    def test_it_follows_the_original_paragraph_for_paragraph(self):
+        self.assertTrue(self.problems(dict(self.good, paragraphs=self.good['paragraphs'][:-1])))
+
+    def test_it_says_who_made_it_and_whether_it_was_reviewed(self):
+        self.assertTrue(self.problems(dict(self.good, translator='')))
+        self.assertTrue(self.problems(dict(self.good, translated='December')))
+        self.assertTrue(self.problems(dict(self.good, review={'status': 'approved'})))
+        self.assertTrue(self.problems(dict(self.good, review={'status': 'reviewed'})))
+
+
 class ShelfMapTests(unittest.TestCase):
     """Places in the scanned books point at shelf volumes, and say how they were found."""
 
