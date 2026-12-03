@@ -6606,5 +6606,41 @@
       "scope": "the heading, the council's reply to the king's tome and its whole confession of faith, ending with the sentence that turns to the canons; the opening narrative, the king's tome, the thirteen canons and the signatures are not included",
       "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
     }
+  },
+  {
+    "id": "celestine-cuperemus-428",
+    "title": "Celestine I, Cuperemus quidem (428), to the bishops of Vienne and Narbonne",
+    "entryIds": [
+      "111"
+    ],
+    "issuer": "Celestine I",
+    "genre": "Decretal letter",
+    "date": "0428-07-26",
+    "collection": "Celestine I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu50hammuoft/page/n220",
+        "label": "Migne, Patrologia Latina 50 (1846), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 50 (1846) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the address to the date, transcribed for this site from the scan of Migne, Patrologia Latina 50 (1846): read from the page images and compared word by word with the OCR, which is poor (68% of the words line up in order with it). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 50 (1846) was published in 1846 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Celestine writes to the bishops of southern Gaul about abuses reported to Rome. Some bishops who came from the monasteries wear the philosopher's cloak and girdle, taking the Gospel by the letter; clergy are to be distinguished from the people by teaching and life, not dress. Penance must not be refused to the dying who ask for it: conversion is weighed by the heart, not the hour, as the penitent thief shows. Laymen are not to be made bishops without passing through the lower orders, and Daniel, a man under grave charges who was ordained while summoned to Rome, is suspended. Each province is to keep to its own metropolitan, no bishop is to be imposed on an unwilling clergy and people or brought in from outside while worthy local clergy exist, and men twice married or married to widows are not to be ordained.",
+    "completenessEvidence": {
+      "edition": "Celestine I, letter IV to the bishops of the provinces of Vienne and Narbonne (Cuperemus quidem), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 50 (Paris, 1846), cols. 429–436",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the address to the date",
+      "comparison": "71% of the words line up in order with the OCR, which is poor; the text was read from the page images"
+    }
   }
 ]
