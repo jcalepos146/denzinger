@@ -6753,5 +6753,42 @@
       "scope": "the whole council, from the preface through the twenty-five chapters and the conclusion to the signatures",
       "comparison": "54% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
     }
+  },
+  {
+    "id": "boniface-ii-per-filium-531",
+    "title": "Boniface II, Per filium nostrum (531), to Caesarius of Arles, confirming Orange II",
+    "entryIds": [
+      "200a",
+      "200b"
+    ],
+    "issuer": "Boniface II",
+    "genre": "Papal letter",
+    "date": "0531-01-25",
+    "collection": "Boniface II",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/sacrorumconcilio0008joan/page/n366",
+        "label": "Mansi, Sacrorum conciliorum collectio 8 (1762), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Mansi, Sacrorum conciliorum collectio 8 (1762) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the address to the date, transcribed for this site from the scan of Mansi, Sacrorum conciliorum collectio 8 (1762): the OCR corrected by hand and compared with it word by word (56% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Mansi, Sacrorum conciliorum collectio 8 (1762) was published in 1762 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Caesarius had asked Pope Felix IV to confirm the decisions on grace reached with the bishops of Gaul; his letter reached Felix's successor. Boniface answers that some bishops of Gaul hold that all other goods come from grace but that faith itself belongs to nature. Augustine and the earlier popes have settled the question, so he does not argue it at length. Faith, like every good, comes from grace: the divine mercy goes before us while we are still unwilling, so that we may will, is with us when we will, and follows us so that we persevere. He approves Caesarius's confession as agreeing with the Catholic rules of the Fathers. Those who ascribe to grace the goods that follow faith must ascribe faith to grace too, since nothing is good without faith. The letter is dated in the consulship of Lampadius and Orestes (530); since Boniface became pope only in the autumn of that year, Sirmond and Denzinger take it as 25 January 531.",
+    "completenessEvidence": {
+      "edition": "Boniface II, letter II to Caesarius of Arles (Per filium nostrum), in Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 8 (Florence, 1762), cols. 735–738",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the address to the date",
+      "comparison": "56% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
+    }
   }
 ]
