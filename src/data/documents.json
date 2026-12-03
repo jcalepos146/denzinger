@@ -6570,5 +6570,41 @@
       "scope": "the heading, the Nicene–Constantinopolitan creed recited by the council and its defence of the Response sent to Rome, chapter by chapter; the king's opening tome, the second part of the acts on his oaths, and the signatures are not included",
       "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
     }
+  },
+  {
+    "id": "toledo-xvi-693",
+    "title": "Sixteenth council of Toledo (693): the creed",
+    "entryIds": [
+      "296"
+    ],
+    "issuer": "Sixteenth council of Toledo",
+    "genre": "Creed",
+    "date": "0693-05-02",
+    "collection": "Councils of Toledo",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n271",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the council's reply to the king's tome and its whole confession of faith, ending with the sentence that turns to the canons; the opening narrative, the king's tome, the thirteen canons and the signatures are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (83% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Opening its sessions in Toledo under King Egica, the council answers his call to watchfulness by first professing the faith in a long creed. It sets out the Trinity, the Father the fount of the Godhead, the Son his full image, the Spirit proceeding from both without beginning, one God in substance and three persons in relation, the Spirit named the Gift because he is given by the Father and the Son. It then confesses that the Son alone took flesh of the ever-virgin Mary, with two wills, divine and human, and restates the teaching of the Fifteenth Council that will, like wisdom and essence, is said of God substantially, so that the Father who is will begot the Son who is will. It ends with Christ's passion, descent, resurrection and coming in judgement, the resurrection of this same flesh, and the Church outside which, and against the councils, there is no salvation.",
+    "completenessEvidence": {
+      "edition": "Sixteenth council of Toledo (693), the heading and the council's confession of faith, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 527–536",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the council's reply to the king's tome and its whole confession of faith, ending with the sentence that turns to the canons; the opening narrative, the king's tome, the thirteen canons and the signatures are not included",
+      "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
   }
 ]
