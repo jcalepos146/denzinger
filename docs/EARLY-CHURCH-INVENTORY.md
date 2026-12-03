@@ -23,30 +23,27 @@ Status as of 3 December 2026.
 
 Not included, with reasons: the acts beyond the definitions and canons (Percival prints extracts only); the fifteen anathemas against Origen (conciliar origin disputed; Justinian’s nine anathemas are Denzinger 203–211 and belong to the next batch); Agatho’s letter to the council, which Percival abridges (record `agatho-tome`).
 
-## Next: more of Percival’s volume (public-domain English, same method)
+## Done: the rest of Percival, and the papal texts with a public-domain English edition
 
-| Text | Entries | Source |
-|---|---|---|
-| Serdica (343): canons, including the appeals to Rome | 57b–57e | Percival; New Advent 3815 |
-| Carthage (397) canon on the Scriptures, Carthage (418) canons on grace, both in the African Code | 92, 101–109a | Percival; New Advent 3816 |
-| Synod of Constantinople (382): letter to Damasus and the Westerns | — | Percival; New Advent 3809 |
-| Justinian’s anathemas against Origen (543) | 203–211 | Percival; New Advent 3812 |
-| Letter of Chalcedon to Leo (*Repletum est gaudio*) | 149, 149-2 | Leo, Ep. 98, NPNF II/12 (1895) |
-
-## Papal and synodal texts with a public-domain English edition
-
-These have a pre-1931 English translation. Each still needs its edition identified by volume and page, the scan found, and a check made.
-
-| Era | Text | Entries | English edition (to confirm) |
+| Text | Entries | Held | Source |
 |---|---|---|---|
-| Clement I | 1 Clement | 41–42 | Lightfoot 1891 (on the shelf) |
-| Cornelius I | Letter to Fabius of Antioch (Eusebius, HE VI.43); letter to Cyprian | 44–45 | NPNF II/1 (1890); Cyprian, Wallis 1868–9 (on the shelf) |
-| Stephen I | Known through Cyprian’s and Firmilian’s letters (Cyprian, Epp. 74–75) | 46–47 | Wallis (on the shelf); ANF V |
-| Dionysius | Letter against the Sabellians (Athanasius, *De decretis* 26) | 48–51 | NPNF II/4 (1892) |
-| Julius I | Letter to the Eusebians (Athanasius, *Apologia contra Arianos* 21–35) | 57a | NPNF II/4 |
-| Leo I | Letters beyond the Tome, including Ep. 168 on secret confession | 145–147 | NPNF II/12 (1895). Uncorrected Latin OCR of Ep. 168 is already cut from the scan (`ocr/145`) |
-| Gregory I | Letters on baptism, the Agnoetae and the Roman primacy | 248–250* | NPNF II/12–13 (1895–98). The Register in NPNF is a selection; confirm each letter |
-| Creeds | Athanasian Creed and the early forms of the Apostles’ Creed | 1–40 | Schaff, *Creeds of Christendom* II (1877) |
+| Serdica (343): canons in the Greek and Latin versions | 57b–57e | Complete | Percival |
+| African Code: Carthage (397) on the Scriptures, Carthage (418) on grace | 92, 101–109a | Complete | Percival |
+| Synod of Constantinople (382): letter to Damasus and the Westerns | — | Complete | Percival |
+| Justinian’s anathemas against Origen (543) | 203–211 | Complete | Percival |
+| Chalcedon to Leo (*Repletum est gaudio*, 451) | 149, 149-2 | Complete | Leo, Ep. 98, NPNF II/12 (1895) |
+| Clement I, 1 Clement | 41–42 | Complete | Keith, ANF IX (1896) |
+| Cornelius I to Cyprian (251) | 44 | Complete | Cyprian Ep. 45, Wallis, ANF V (1886) |
+| Cornelius I to Fabius (251) | 45 | Complete (the extracts in Eusebius) | Eusebius VI.43, NPNF II/1 (1890) |
+| Stephen I on heretical baptism (256) | 46–47 | Complete (Cyprian’s letter that quotes him) | Cyprian Ep. 73, ANF V |
+| Dionysius against the Sabellians (c. 260) | 48–51 | Complete (the fragment in Athanasius) | *De decretis* 26, NPNF II/4 (1892) |
+| Julius I to the Eusebians (341) | 57a | Complete | *Apologia contra Arianos* 21–35, NPNF II/4 |
+| Leo I to Theodore of Forum Julii (452) | 146–147 | Complete | Leo, Ep. 108, NPNF II/12 |
+| Gregory I to Eulogius on the Agnoetae (600) | 248 | Complete | Register X.39, NPNF II/13 (1898) |
+| Gregory I to Quiricus and the bishops of Hiberia (601) | 249–250* | Complete | Register XI.67, NPNF II/13 |
+| The Athanasian Creed | 39–40 | Complete, Latin and English | Schaff, *Creeds of Christendom* II (1877), transcribed by hand from the scan |
+
+Not found in a public-domain English edition, so moved to the translation list below: Leo, Ep. 168 on secret confession (145; not in NPNF, uncorrected Latin OCR in `ocr/145`). Still to do from Schaff: the early forms of the Apostles’ Creed and the creeds of the Fathers (1–38). Most are not magisterial acts, and they come after the binding texts below.
 
 ## Latin or Greek only: translation needed
 
@@ -60,6 +57,7 @@ No pre-1931 English translation is known to us for these. The originals are on t
 | Siricius | Letter to Himerius of Tarragona (385) and other letters | 87–91 | PL 13 |
 | Anastasius I | Letter on Origen | 93, 93* | PL 20 |
 | Innocent I | Letters to Exuperius, Decentius, Carthage and Milevis | 94–100* | PL 20 |
+| Leo I | Letter 168 on secret confession | 145 | PL 54 (uncorrected OCR: `ocr/145`) |
 | Boniface I, Celestine I | Letters | 110, 111 | PL 20, PL 50 |
 | Ephesus period | *Indiculus* (Capitula Caelestini) | 129–142 | PL 51 |
 | Simplicius | Letter to Basiliscus | 159–160 | PL 58 |

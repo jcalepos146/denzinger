@@ -5592,7 +5592,7 @@
         "scope": "full-document"
       },
       {
-        "url": "https://archive.org/details/selectlibraryofn12scha/page/n117",
+        "url": "https://archive.org/details/selectlibraryofn12scha/page/n118",
         "label": "The printed edition, scan",
         "language": "en",
         "scope": "source-page"
@@ -5614,6 +5614,429 @@
       "date": "2026-12-03",
       "scope": "the whole letter, with the translator’s chapter headings",
       "comparison": "all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the lowest (47%) is a chapter heading"
+    }
+  },
+  {
+    "id": "clement-corinthians",
+    "title": "Clement of Rome, First Letter to the Corinthians (c. 96)",
+    "entryIds": [
+      "41",
+      "42"
+    ],
+    "issuer": "Clement I",
+    "genre": "Letter",
+    "date": "0096-01-01",
+    "collection": "Clement I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/1010.htm",
+        "label": "1 Clement, tr. Keith (1896), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/antenicenefather0009unse_s0x0/page/n241",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1896 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, chapters 1–65, with the translator’s chapter headings, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 81.2% of four-word runs matching the OCR; the two below 60% are chapter headings). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Keith’s translation was published in 1896 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The church of Rome writes to the church of Corinth, which had deposed its presbyters, and asks that they be restored. Written in the name of the Roman church, it is traditionally ascribed to Clement; Denzinger takes from it the Roman see’s concern for another church as evidence of the primacy.",
+    "completenessEvidence": {
+      "edition": "John Keith, The First Epistle of Clement to the Corinthians, Ante-Nicene Fathers IX (1896)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, chapters 1–65, with the translator’s chapter headings",
+      "comparison": "all paragraphs found in the scan, 81.2% of four-word runs matching the OCR; the two below 60% are chapter headings"
+    }
+  },
+  {
+    "id": "cornelius-to-cyprian-251",
+    "title": "Cornelius I, letter to Cyprian on the return of the confessors (251)",
+    "entryIds": [
+      "44"
+    ],
+    "issuer": "Cornelius I",
+    "genre": "Letter",
+    "date": "0251-01-01",
+    "collection": "Cornelius I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/050645.htm",
+        "label": "Cyprian, Epistle 45 (Cornelius to Cyprian), tr. Wallis (1886), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/antenicenefather05robeuoft/page/n350",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1886 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the translator’s heading, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 92.1% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Wallis’s translation was published in 1886 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Cornelius tells Cyprian that the Roman confessors who had sided with Novatian have returned to the Church, and gives the words of their confession: one bishop in the Catholic Church. Denzinger cites it on the monarchical episcopate. Denzinger’s “epistle (6)” is Cornelius’s own numbering; it is Epistle 45 in the Ante-Nicene Fathers and 49 in Hartel.",
+    "completenessEvidence": {
+      "edition": "R. E. Wallis, The Epistles of Cyprian, Ante-Nicene Fathers V (1886), Epistle 45 (Ep. 49 in Hartel’s numbering)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the translator’s heading",
+      "comparison": "all paragraphs found in the scan, 92.1% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "cornelius-to-fabius-251",
+    "title": "Cornelius I, letter to Fabius of Antioch on Novatian (251)",
+    "entryIds": [
+      "45"
+    ],
+    "issuer": "Cornelius I",
+    "genre": "Letter",
+    "date": "0251-01-01",
+    "collection": "Cornelius I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/250106.htm",
+        "label": "Eusebius, Church History VI, tr. McGiffert (1890), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/cu31924031002102/page/n299",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1890 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of chapter 43 of book VI of Eusebius, in which the surviving extracts of the letter stand, with Eusebius’s own framing sentences, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 90.5% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "McGiffert’s translation was published in 1890 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The letter survives only in the extracts Eusebius quotes. Cornelius describes Novatian’s schism and lists the clergy of the Roman church: forty-six presbyters, seven deacons, seven subdeacons, forty-two acolytes and fifty-two exorcists, readers and doorkeepers. Denzinger cites it for the orders of the hierarchy.",
+    "completenessEvidence": {
+      "edition": "A. C. McGiffert, Eusebius, Church History, Nicene and Post-Nicene Fathers, 2nd series, I (1890), VI.43",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "chapter 43 of book VI of Eusebius, in which the surviving extracts of the letter stand, with Eusebius’s own framing sentences",
+      "comparison": "all paragraphs found in the scan, 90.5% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "stephen-baptism-256",
+    "title": "Stephen I on the baptism of heretics (256), in Cyprian’s letter to Pompey",
+    "entryIds": [
+      "46",
+      "47"
+    ],
+    "issuer": "Stephen I",
+    "genre": "Letter (fragment)",
+    "date": "0256-01-01",
+    "collection": "Stephen I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/050673.htm",
+        "label": "Cyprian, Epistle 73 to Pompey, tr. Wallis (1886), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/antenicenefather05robeuoft/page/n418",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1886 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole of Cyprian’s letter to Pompey, which quotes Stephen’s ruling and argues against it, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the one below 60% is the heading). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Wallis’s translation was published in 1886 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Stephen’s letter is lost. Its ruling, that those baptized by heretics are not to be baptized again but received by the imposition of hands, “let nothing be innovated beyond what has been handed down”, survives only as quoted by Cyprian, who rejects it. The text held here is Cyprian’s letter, not Stephen’s.",
+    "completenessEvidence": {
+      "edition": "R. E. Wallis, The Epistles of Cyprian, Ante-Nicene Fathers V (1886), Epistle 73 (Ep. 74 in Hartel’s numbering)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole of Cyprian’s letter to Pompey, which quotes Stephen’s ruling and argues against it",
+      "comparison": "all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the one below 60% is the heading"
+    }
+  },
+  {
+    "id": "dionysius-sabellians-260",
+    "title": "Dionysius of Rome, letter against the Sabellians and Tritheists (c. 260)",
+    "entryIds": [
+      "48",
+      "49",
+      "50",
+      "51"
+    ],
+    "issuer": "Dionysius",
+    "genre": "Letter (fragment)",
+    "date": "0260-01-01",
+    "collection": "Dionysius",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/2809.htm",
+        "label": "Athanasius, De decretis, tr. Newman and Robertson (1892), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn0004henr/page/n521",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1892 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of section 26 of Athanasius’s De decretis, which quotes the surviving fragment of the letter with Athanasius’s introduction, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (both paragraphs found in the scan, 86.9% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Newman and Robertson’s translation was published in 1892 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The fragment survives only in Athanasius. Dionysius rejects both the Sabellian confusion of the Persons and the division of the Godhead into three separate powers, and denies that the Son is a creature. It was written in the controversy over Dionysius of Alexandria.",
+    "completenessEvidence": {
+      "edition": "J. H. Newman and A. Robertson, Athanasius, De decretis 26, Nicene and Post-Nicene Fathers, 2nd series, IV (1892)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "section 26 of Athanasius’s De decretis, which quotes the surviving fragment of the letter with Athanasius’s introduction",
+      "comparison": "both paragraphs found in the scan, 86.9% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "julius-to-eusebians-341",
+    "title": "Julius I, letter to the Eusebians at Antioch (341)",
+    "entryIds": [
+      "57a"
+    ],
+    "issuer": "Julius I",
+    "genre": "Letter",
+    "date": "0341-01-01",
+    "collection": "Julius I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/28081.htm",
+        "label": "Athanasius, Apologia contra Arianos, tr. Atkinson and Robertson (1892), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn0004henr/page/n407",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1892 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter as Athanasius preserves it (Apologia 21–35), with the translator’s chapter heading and Athanasius’s closing sentence, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 86.2% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Atkinson and Robertson’s translation was published in 1892 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Writing for the Roman synod of 341, Julius rebukes the Eastern bishops who had deposed Athanasius and Marcellus without referring the matter to Rome: “are you ignorant that the custom has been for word to be written first to us, and then for a just sentence to be passed from this place?”",
+    "completenessEvidence": {
+      "edition": "M. Atkinson and A. Robertson, Athanasius, Apologia contra Arianos 21–35, Nicene and Post-Nicene Fathers, 2nd series, IV (1892)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter as Athanasius preserves it (Apologia 21–35), with the translator’s chapter heading and Athanasius’s closing sentence",
+      "comparison": "all paragraphs found in the scan, 86.2% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "leo-to-theodore-452",
+    "title": "Leo I, letter to Theodore of Forum Julii (Sollicitudinis quidem tuae, 452)",
+    "entryIds": [
+      "146",
+      "147"
+    ],
+    "issuer": "Leo I",
+    "genre": "Letter",
+    "date": "0452-06-11",
+    "collection": "Leo I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3604108.htm",
+        "label": "Leo, Letter 108, tr. Feltoe (1895), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn12scha/page/n125",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1895 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the translator’s chapter summaries, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 88.8% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Feltoe’s translation was published in 1895 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Leo answers a bishop’s question on penitents who fall ill before reconciliation: the remedy of penance is given through the prayers of the priests, and those who ask for it, even at the end, are not to be refused. Denzinger cites it on the sacrament of penance.",
+    "completenessEvidence": {
+      "edition": "C. L. Feltoe, Leo the Great, Letters and Sermons, Nicene and Post-Nicene Fathers, 2nd series, XII (1895), Letter 108",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the translator’s chapter summaries",
+      "comparison": "all paragraphs found in the scan, 88.8% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "gregory-to-eulogius-600",
+    "title": "Gregory I, letter to Eulogius of Alexandria on the Agnoetae (Sicut aqua frigida, 600)",
+    "entryIds": [
+      "248"
+    ],
+    "issuer": "Gregory I",
+    "genre": "Letter",
+    "date": "0600-08-01",
+    "collection": "Gregory I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/360210039.htm",
+        "label": "Gregory, Register X.39, tr. Barmby (1898), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn13schaff/page/n63",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1898 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 86.6% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Barmby’s translation was published in 1898 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Gregory agrees with Eulogius against the Agnoetae, who held that Christ in his human nature did not know the day of judgement: he knew it in his humanity, but not from his humanity.",
+    "completenessEvidence": {
+      "edition": "J. Barmby, Gregory the Great, Register of Epistles X.39, Nicene and Post-Nicene Fathers, 2nd series, XIII (1898)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter",
+      "comparison": "all paragraphs found in the scan, 86.6% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "gregory-to-quiricus-601",
+    "title": "Gregory I, letter to Quiricus and the bishops of Hiberia (Quia caritati, 601)",
+    "entryIds": [
+      "249",
+      "250",
+      "250*"
+    ],
+    "issuer": "Gregory I",
+    "genre": "Letter",
+    "date": "0601-06-22",
+    "collection": "Gregory I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/360211067.htm",
+        "label": "Gregory, Register XI.67, tr. Barmby (1898), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn13schaff/page/n98",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1898 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the dating note of the manuscripts, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.1% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Barmby’s translation was published in 1898 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Gregory rules on the reception of Nestorians and other heretics: those baptized in the name of the Trinity are received by anointing, the imposition of hands or profession of faith, not rebaptized. He also teaches that the Word was not first conceived and later united to the flesh. Denzinger, following older editions, gives the addressees as the bishops of Spain; they were the bishops of Hiberia in the Caucasus.",
+    "completenessEvidence": {
+      "edition": "J. Barmby, Gregory the Great, Register of Epistles XI.67, Nicene and Post-Nicene Fathers, 2nd series, XIII (1898)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the dating note of the manuscripts",
+      "comparison": "all paragraphs found in the scan, 89.1% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "athanasian-creed",
+    "title": "The Athanasian Creed (Quicunque vult)",
+    "entryIds": [
+      "39",
+      "40"
+    ],
+    "issuer": "Unknown (Western, 5th–6th century)",
+    "genre": "Creed",
+    "date": "0500-01-01",
+    "collection": "Creeds",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/creedschristendo02scha/page/n79",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete Latin and English of the 1877 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete Latin and English of the whole creed, 44 verses, as Schaff prints them on facing pages, with his verse numbers and bracketed variants (his italics and notes are not kept). Transcribed by hand from the Internet Archive scan and checked word by word against its OCR; every difference was an OCR misreading of the italic or old type, and doubtful readings were read against the page images. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Schaff’s edition was published in 1877 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The creed bears Athanasius’s name but is a Latin text of the West, probably from southern Gaul in the late fifth or sixth century. It sets out the doctrine of the Trinity and the Incarnation and was received into the liturgy and the creeds of the Church.",
+    "completenessEvidence": {
+      "edition": "Philip Schaff, The Creeds of Christendom, II (New York, 1877), pp. 66–70: the Latin text and the old English translation revised",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole creed, 44 verses, in Latin and English on facing pages, with Schaff’s verse numbers and bracketed variants",
+      "comparison": "transcribed by hand from the scan and checked word by word against its OCR, every difference being an OCR misreading of the italic or old type; doubtful readings were read against the page images. Matching runs: English 75.8%, Latin 42.5%, low because the Latin is set in italic, which the OCR reads badly"
     }
   }
 ]

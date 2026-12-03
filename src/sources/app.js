@@ -423,13 +423,18 @@
     }));
     const body = t.paragraphs.map((p, k) => `<article class="ent" id="e-p${k + 1}" data-id="p${k + 1}"><a class="no" href="#/full/${esc(id)}/${esc(f.file)}/${k + 1}">¶ ${k + 1}</a><p>${esc(p)}</p>${supplied.has(k + 1) ? `<p class="note">${esc(supplied.get(k + 1))}.</p>` : ''}</article>`).join('');
     const scan = t.scan ? ` <a class="btn" href="#/book/${esc(t.scan.ia)}/n${t.scan.leaf}">The printed edition (scan)</a>` : '';
+    // a text transcribed straight from the scan has no web page of its own to point back to
+    const fromScan = t.scan && String(t.url).startsWith(`https://archive.org/details/${t.scan.ia}/`);
+    const origin = fromScan ? '' : `<a class="btn" href="${esc(t.url)}" rel="noreferrer">The page it was taken from</a>`;
+    const how = fromScan ? 'Transcribed from the printed edition and divided as it divides the text; check quotations against the scan.'
+      : 'Copied from the page above and divided as it divides the text; check quotations against the printed edition.';
     const fixes = (t.corrections || []).length ? `<dt>Corrected</dt><dd>${t.corrections.map(c => `${esc(c.was)} → ${esc(c.now)}`).join('; ')} (against the printed edition)</dd>` : '';
     show(`<header class="doc-head"><p class="by"><a href="#/doc/${esc(id)}">${esc(d.title)}</a> · complete text</p>
         <h1>${esc(d.title)}</h1>
         <dl class="facts"><dt>Edition</dt><dd>${esc(t.edition)}</dd>${t.transcription ? `<dt>Transcription</dt><dd>${esc(t.transcription)}</dd>` : ''}
         <dt>Language</dt><dd>${esc(LANG[t.language] || t.language)}</dd><dt>Reuse</dt><dd>${esc(t.basisNote)}</dd>${fixes}</dl>
-        <p class="jump"><a class="btn" href="${esc(t.url)}" rel="noreferrer">The page it was taken from</a>${scan} <a class="btn" href="#/doc/${esc(id)}">The collection’s passages, in English</a></p>
-      </header><p class="note">Copied from the page above and divided as it divides the text; check quotations against the printed edition.</p>
+        <p class="jump">${origin}${scan} <a class="btn" href="#/doc/${esc(id)}">The collection’s passages, in English</a></p>
+      </header><p class="note">${how}</p>
       <div class="text" lang="${esc(t.language)}">${body}</div>
       <nav class="pager"><a href="#/doc/${esc(id)}">← ${esc(d.title)}</a></nav>`, { title: d.title + ' (complete)' });
     scrollToEntry(para ? 'p' + para : null);

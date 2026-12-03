@@ -102,17 +102,73 @@
   },
  {
   "id": "early-papal-letters-en",
-  "title": "Early papal and synodal letters · Nicene and Post-Nicene Fathers",
-  "about": "Volumes of the Nicene and Post-Nicene Fathers (second series, 1890–1900) that hold the letters of the early popes and synods in English: Leo the Great and Gregory the Great (XII, 1895), among others.",
+  "title": "Early papal and synodal letters · Ante-Nicene and Nicene Fathers",
+  "about": "Volumes of the Nicene and Post-Nicene Fathers (second series, 1890–1900) and of the Ante-Nicene Fathers (1885–1897) that hold the letters of the early popes and synods in English: 1 Clement (ANF IX), Cornelius and Stephen in Cyprian’s letters (ANF V), Cornelius in Eusebius (NPNF II/1), Dionysius and Julius in Athanasius (NPNF II/4), Leo (NPNF II/12) and Gregory (NPNF II/13); and the Athanasian Creed in Latin and English in Schaff’s Creeds of Christendom II (1877).",
   "language": "en",
   "items": [
-   "selectlibraryofn12scha"
+   "antenicenefather0009unse_s0x0",
+   "antenicenefather05robeuoft",
+   "cu31924031002102",
+   "selectlibraryofn0004henr",
+   "selectlibraryofn12scha",
+   "selectlibraryofn13schaff",
+   "creedschristendo02scha"
   ],
   "links": [
    {
+    "label": "The Athanasian Creed (Quicunque), Latin and English (Schaff, Creeds of Christendom II)",
+    "ia": "creedschristendo02scha",
+    "leaf": 79
+   },
+   {
+    "label": "1 Clement to the Corinthians (Keith, ANF IX)",
+    "ia": "antenicenefather0009unse_s0x0",
+    "leaf": 241
+   },
+   {
+    "label": "Cornelius to Cyprian (251), Cyprian Ep. 45",
+    "ia": "antenicenefather05robeuoft",
+    "leaf": 350
+   },
+   {
+    "label": "Cyprian to Pompey, against Stephen’s letter on baptism (256)",
+    "ia": "antenicenefather05robeuoft",
+    "leaf": 418
+   },
+   {
+    "label": "Cornelius to Fabius (251), in Eusebius, Church History VI.43",
+    "ia": "cu31924031002102",
+    "leaf": 299
+   },
+   {
+    "label": "Dionysius of Rome against the Sabellians (c. 260), in Athanasius, De decretis 26",
+    "ia": "selectlibraryofn0004henr",
+    "leaf": 521
+   },
+   {
+    "label": "Julius I to the Eusebians (341), in Athanasius, Apologia contra Arianos",
+    "ia": "selectlibraryofn0004henr",
+    "leaf": 407
+   },
+   {
     "label": "Leo I, Letter 98: Chalcedon to Leo (451)",
     "ia": "selectlibraryofn12scha",
-    "leaf": 117
+    "leaf": 118
+   },
+   {
+    "label": "Leo I, Letter 108 to Theodore of Forum Julii (452)",
+    "ia": "selectlibraryofn12scha",
+    "leaf": 125
+   },
+   {
+    "label": "Gregory I to Eulogius on the Agnoetae (600)",
+    "ia": "selectlibraryofn13schaff",
+    "leaf": 63
+   },
+   {
+    "label": "Gregory I to Quiricus and the bishops of Hiberia (601)",
+    "ia": "selectlibraryofn13schaff",
+    "leaf": 98
    }
   ]
  },
