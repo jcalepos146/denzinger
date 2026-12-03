@@ -6483,5 +6483,55 @@
       "scope": "the heading, the council's preface and the whole creed with its closing sentence; the sixteen disciplinary canons and the signatures that follow are not included",
       "comparison": "85% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images"
     }
+  },
+  {
+    "id": "braga-i-561",
+    "title": "First council of Braga (561): chapters against the Priscillianists",
+    "entryIds": [
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245"
+    ],
+    "issuer": "First council of Braga",
+    "genre": "Canons",
+    "date": "0561-05-01",
+    "collection": "Braga I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n288",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the opening speeches and the seventeen chapters against the Priscillianists; Lucretius' following address and the twenty-two disciplinary canons are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (83% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Eight bishops of the Suevic kingdom in Galicia, meeting at Braga under its metropolitan Lucretius, first took up the faith. Lucretius recalled that Pope Leo I had written against Priscillianism through the notary Turibius, and that the Spanish bishops had then drawn up a rule of faith with chapters; it was read out but not copied into the acts. The council then restated its condemnation in seventeen anathemas of its own: against Sabellian and Gnostic teaching on the Trinity, against denying the Son's pre-existence or the reality of his birth, against teaching that souls are of God's substance or fell from heaven, that the devil is an uncreated principle of evil or the maker of creatures and weather, astral fatalism, the condemnation of marriage and of meat, and the reading of Priscillianist apocrypha.",
+    "completenessEvidence": {
+      "edition": "First council of Braga (561), opening acts and the seventeen chapters against the Priscillianists, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 561–564",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the opening speeches and the seventeen chapters against the Priscillianists; Lucretius' following address and the twenty-two disciplinary canons are not included",
+      "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
   }
 ]
