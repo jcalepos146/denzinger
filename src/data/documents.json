@@ -6327,5 +6327,114 @@
       "scope": "the whole letter, from the greeting to the date, with the seven chapter headings of the Spanish collection",
       "comparison": "75% of the words line up in order with the OCR, which runs the two columns of the last page together; every difference was reviewed against the page images"
     }
+  },
+  {
+    "id": "zosimus-quamvis-patrum-418",
+    "title": "Zosimus, letter to the African bishops (Quamvis Patrum traditio, 418)",
+    "entryIds": [
+      "109"
+    ],
+    "issuer": "Zosimus",
+    "genre": "Decretal letter",
+    "date": "0418-03-21",
+    "collection": "Zosimus",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu20mign/page/n339",
+        "label": "Migne, Patrologia Latina 20 (1845), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 20 (1845) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, with the editor’s summary heading, from the greeting to the note of receipt, transcribed for this site from the scan of Migne, Patrologia Latina 20 (1845): the OCR corrected by hand and compared with it word by word (transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 20 (1845) was published in 1845 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The African council had protested that Zosimus had believed Caelestius too readily. Zosimus first sets out the authority of the Apostolic See: received from Peter, to whom Christ gave the power to bind and loose, it is such that no one may review its judgement. Even so, he says, he decided nothing without informing them; he had only wished to deliberate with them about a man who claimed to be innocent. He assures them that he has changed nothing in the case since their letter, and that everything remains as it stood under Innocent.",
+    "completenessEvidence": {
+      "edition": "Zosimus, letter XII to the African bishops (Quamvis Patrum traditio), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 20 (Paris, 1845), cols. 676–678",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the editor’s summary heading, from the greeting to the note of receipt",
+      "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
+    }
+  },
+  {
+    "id": "boniface-retro-maioribus-422",
+    "title": "Boniface I, letter to Rufus of Thessalonica (Retro maioribus tuis, 422)",
+    "entryIds": [
+      "110"
+    ],
+    "issuer": "Boniface I",
+    "genre": "Decretal letter",
+    "date": "0422-03-11",
+    "collection": "Boniface I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu20mign/page/n388",
+        "label": "Migne, Patrologia Latina 20 (1845), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 20 (1845) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, with the editor’s summary heading, from the greeting to the date, transcribed for this site from the scan of Migne, Patrologia Latina 20 (1845): the OCR corrected by hand and compared with it word by word (transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 20 (1845) was published in 1845 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Boniface writes to Rufus, bishop of Thessalonica and vicar of the Apostolic See in Illyricum, against bishops in Thessaly who were holding a synod without him. Peter, he says, entrusted the care of those provinces to the church of Thessalonica, and Peter himself will defend the privilege of his see. He has told the synod that it may not meet without Rufus and may not reopen the case of Perigenes of Corinth, “for it has never been lawful to treat again of what has once been decided by the Apostolic See”. He asks Rufus to hear the complaint of the bishop of Perrhoea and refer it to Rome, removes three bishops from communion, and deprives another of his office.",
+    "completenessEvidence": {
+      "edition": "Boniface I, letter XIII to Rufus of Thessalonica (Retro majoribus tuis), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 20 (Paris, 1845), cols. 774–777",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the editor’s summary heading, from the greeting to the date",
+      "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
+    }
+  },
+  {
+    "id": "innocent-in-requirendis-417",
+    "title": "Innocent I, letter to the council of Carthage (In requirendis, 417)",
+    "entryIds": [
+      "100",
+      "100*"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0417-01-27",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu20mign/page/n291",
+        "label": "Migne, Patrologia Latina 20 (1845), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 20 (1845) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, with the editor’s summary heading, from the greeting with the names of the bishops to the date, transcribed for this site from the scan of Migne, Patrologia Latina 20 (1845): the OCR corrected by hand and compared with it word by word (transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 20 (1845) was published in 1845 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council of Carthage of 416 had condemned Pelagius and Caelestius and referred its judgement to Rome. Innocent praises the bishops for doing so: the Fathers decreed that whatever is done even in distant provinces is not to be considered finished until it reaches the knowledge of the Apostolic See, from which the other churches take their teaching as waters from their source. He argues that man needs the help of God's grace every day, not only free will received at birth; David prays for God's help throughout the Psalms, and Adam, having misused his freedom, would have lain in ruin had Christ not raised him. Those who deny the need of grace are enemies of the catholic faith and are cut off from communion, but may be received back if they repent.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter XXIX to the council of Carthage (In requirendis), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 20 (Paris, 1845), cols. 582–588",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the editor’s summary heading, from the greeting with the names of the bishops to the date",
+      "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
+    }
   }
 ]

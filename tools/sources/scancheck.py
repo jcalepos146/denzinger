@@ -185,10 +185,16 @@ def summary(rows):
 
 
 def span(t, rows):
-    """The scan pages the text runs over: from its leaf to the last page a paragraph was found on."""
+    """The scan pages the text runs over: from its leaf to the last page a paragraph was found on, following
+    found pages on from the leaf while each lies within 25 pages of the one before (a stray match in an index
+    at the back of the volume does not stretch the span)."""
     first = t['scan'].get('leaf', 0)
-    found = [n for r in rows for n in r['pages'] if n >= first]
-    return first, max(found + [first])
+    last = first
+    for n in sorted({n for r in rows for n in r['pages'] if n >= first}):
+        if n - last > 25:
+            break
+        last = n
+    return first, last
 
 
 def report(name, t, s, rows):
