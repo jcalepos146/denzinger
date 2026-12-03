@@ -5001,5 +5001,391 @@
       "note": "Document identity and official source link checked; the local passages were taken from the official page on this date. This does not certify a doctrinal grade."
     },
     "totalSections": 49
+  },
+  {
+    "id": "nicaea-i-325",
+    "title": "First Council of Nicaea (325): the Creed, canons and synodal letter",
+    "entryIds": [
+      "54",
+      "55",
+      "56",
+      "57",
+      "57*"
+    ],
+    "issuer": "First Council of Nicaea",
+    "genre": "Creed, canons and synodal letter",
+    "date": "0325-06-19",
+    "collection": "Nicaea I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3801.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n43",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Creed, the twenty canons and the synodal letter to the Church of Alexandria from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all 49 paragraphs of the transcription found in the scan, 95.6% of their four-word runs matching the OCR; nothing printed between the canons except the editor’s epitomes, notes and excursuses). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Creed of Nicaea, with its anathemas against Arius, defined the Son as consubstantial with the Father. The twenty canons are disciplinary. The synodal letter reports the condemnation of Arius and the agreement on the date of Easter.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Creed, the twenty canons and the synodal letter to the Church of Alexandria",
+      "comparison": "all 49 paragraphs of the transcription found in the scan, 95.6% of their four-word runs matching the OCR; nothing printed between the canons except the editor’s epitomes, notes and excursuses"
+    }
+  },
+  {
+    "id": "constantinople-i-381",
+    "title": "First Council of Constantinople (381): the Creed, letter to Theodosius and canons",
+    "entryIds": [
+      "85",
+      "85-2",
+      "86",
+      "86-2"
+    ],
+    "issuer": "First Council of Constantinople",
+    "genre": "Creed and canons",
+    "date": "0381-07-09",
+    "collection": "Constantinople I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3808.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n203",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Creed, the synodal letter to Theodosius and the seven canons as Percival prints them from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (the New Advent page omits canons 3 and 6 and numbers the rest 3 to 5; canons 3 and 6 are supplied from the scan (pp. 179, 184) and the others renumbered as printed; 93.4% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Nicene-Constantinopolitan Creed completed the article on the Holy Spirit. Canon 1 confirms the faith of Nicaea and condemns the heresies by name. Canon 3 gives Constantinople the honour next after Rome; the Roman see did not accept it at the time. Percival notes that canons 5 and 6 probably belong to a synod of 382, and that canon 7 records a later custom rather than a decree of 381.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Creed, the synodal letter to Theodosius and the seven canons as Percival prints them",
+      "comparison": "the New Advent page omits canons 3 and 6 and numbers the rest 3 to 5; canons 3 and 6 are supplied from the scan (pp. 179, 184) and the others renumbered as printed; 93.4% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "ephesus-431",
+    "title": "Council of Ephesus (431): Cyril’s letters, the decree against Nestorius and the canons",
+    "entryIds": [
+      "111a",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127"
+    ],
+    "issuer": "Council of Ephesus",
+    "genre": "Letters approved by the council, decree and canons",
+    "date": "0431-06-22",
+    "collection": "Ephesus",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3810.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n233",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of Cyril’s second letter to Nestorius, his third letter with the twelve anathematisms, the decree deposing Nestorius, and the eight canons with their preface (Nestorius’s counter-anathematisms, which Percival prints beside Cyril’s, are left out) from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (the New Advent page omits the paragraph of the third letter on the Eucharist (“we offer the Unbloody Sacrifice”), supplied from the scan (pp. 203–204); 88.5% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "At its first session the council read Cyril’s second letter to Nestorius and declared it in agreement with Nicaea; it then deposed Nestorius. Cyril’s third letter and its twelve anathematisms were read into the acts. Their exact standing at Ephesus is debated; Chalcedon and Constantinople II later received them. Canon 7 forbids any creed other than that of Nicaea.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "Cyril’s second letter to Nestorius, his third letter with the twelve anathematisms, the decree deposing Nestorius, and the eight canons with their preface (Nestorius’s counter-anathematisms, which Percival prints beside Cyril’s, are left out)",
+      "comparison": "the New Advent page omits the paragraph of the third letter on the Eucharist (“we offer the Unbloody Sacrifice”), supplied from the scan (pp. 203–204); 88.5% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "chalcedon-451",
+    "title": "Council of Chalcedon (451): the Definition of Faith and the canons",
+    "entryIds": [
+      "148",
+      "148-2",
+      "149",
+      "149-2"
+    ],
+    "issuer": "Council of Chalcedon",
+    "genre": "Definition of faith and canons",
+    "date": "0451-10-25",
+    "collection": "Chalcedon",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3811.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n285",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Definition of Faith (with the creeds abbreviated as Percival prints them) and the thirty canons, including the extracts of the acts printed as canons 29 and 30; the editor’s notes from Hefele and Bright left out from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 92.2% of four-word runs matching the OCR; the lowest (36%) is a short sentence of the acts with a bracketed note). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Definition confesses one and the same Christ in two natures, without confusion, change, division or separation. It received Cyril’s synodal letters and Leo’s Tome, which the Source Library holds separately. Canon 28, on the see of Constantinople, was rejected by Pope Leo and has no force from Rome’s confirmation; canons 29 and 30 are extracts of the acts, not canons proper.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Definition of Faith (with the creeds abbreviated as Percival prints them) and the thirty canons, including the extracts of the acts printed as canons 29 and 30; the editor’s notes from Hefele and Bright left out",
+      "comparison": "all paragraphs found in the scan, 92.2% of four-word runs matching the OCR; the lowest (36%) is a short sentence of the acts with a bracketed note"
+    }
+  },
+  {
+    "id": "constantinople-ii-553",
+    "title": "Second Council of Constantinople (553): the Sentence and fourteen capitula",
+    "entryIds": [
+      "212",
+      "213",
+      "214",
+      "215",
+      "216",
+      "217",
+      "218",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "226",
+      "227",
+      "228"
+    ],
+    "issuer": "Second Council of Constantinople",
+    "genre": "Sentence and anathemas",
+    "date": "0553-06-02",
+    "collection": "Constantinople II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3812.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n339",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Sentence of the Synod and the fourteen capitula (the fifteen anathemas against Origen, whose conciliar origin is disputed, are not included) from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.0% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council condemned the Three Chapters: the person and writings of Theodore of Mopsuestia, Theodoret’s writings against Cyril, and the letter of Ibas to Maris. Its fourteen capitula state the Christology of Ephesus and Chalcedon. Pope Vigilius confirmed it in his letter to Eutychius of 8 December 553, also in the Source Library.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Sentence of the Synod and the fourteen capitula (the fifteen anathemas against Origen, whose conciliar origin is disputed, are not included)",
+      "comparison": "all paragraphs found in the scan, 89.0% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "vigilius-decretal-553",
+    "title": "Vigilius, letter to Eutychius (8 December 553) confirming the Fifth Council",
+    "entryIds": [],
+    "issuer": "Pope Vigilius",
+    "genre": "Decretal letter",
+    "date": "0553-12-08",
+    "collection": "Constantinople II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3812.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n339",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "none",
+    "translation": "English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with its date; the editor’s introductory notes left out from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 88.1% of four-word runs matching the OCR; the lowest (52%) is the dating clause). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Vigilius withdrew his earlier defence of the Three Chapters, condemned them, and received the council. His confirmation is what gives the council its standing in the West.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with its date; the editor’s introductory notes left out",
+      "comparison": "all paragraphs found in the scan, 88.1% of four-word runs matching the OCR; the lowest (52%) is the dating clause"
+    }
+  },
+  {
+    "id": "constantinople-iii-681",
+    "title": "Third Council of Constantinople (680–681): sentence against the Monothelites and Definition of Faith",
+    "entryIds": [
+      "289",
+      "290",
+      "291",
+      "292",
+      "293"
+    ],
+    "issuer": "Third Council of Constantinople",
+    "genre": "Definition of faith",
+    "date": "0681-09-16",
+    "collection": "Constantinople III",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3813.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n367",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the sentence of the thirteenth session against the Monothelites and the Definition of Faith of the eighteenth (the creeds abbreviated as Percival prints them) from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.6% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council defined two natural wills and two natural operations in Christ, received Pope Agatho’s letter, and anathematized Sergius, Cyrus, Pyrrhus and others, with Pope Honorius. Agatho’s letter, which Percival abridges, is catalogued separately.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the sentence of the thirteenth session against the Monothelites and the Definition of Faith of the eighteenth (the creeds abbreviated as Percival prints them)",
+      "comparison": "all paragraphs found in the scan, 89.6% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "nicaea-ii-787",
+    "title": "Second Council of Nicaea (787): the Decree on holy images and the canons",
+    "entryIds": [
+      "302",
+      "303",
+      "304",
+      "305",
+      "306",
+      "307",
+      "308"
+    ],
+    "issuer": "Second Council of Nicaea",
+    "genre": "Decree and canons",
+    "date": "0787-10-13",
+    "collection": "Nicaea II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3819.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n563",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Decree of the seventh session (the creed abbreviated as Percival prints it) and the twenty-two canons with their titles; the Ancient Epitomes left out from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 90.1% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Decree defines that images of Christ, the Mother of God, the angels and the saints are to be set up and given honour and veneration, not the worship due to God alone, because the honour paid to the image passes to its original. The twenty-two canons are disciplinary.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Decree of the seventh session (the creed abbreviated as Percival prints it) and the twenty-two canons with their titles; the Ancient Epitomes left out",
+      "comparison": "all paragraphs found in the scan, 90.1% of four-word runs matching the OCR"
+    }
   }
 ]

@@ -42,3 +42,15 @@ The downloaded texts in `.sources/text/` are split into numbered articles, and `
 - **Numbering to check**: local entries whose article was not found at the source, or a source whose article count differs from the record's `totalSections`. Usually the splitter missed a number on an irregular page; sometimes the local id is wrong.
 - **Local text that differs**: a passage of a local entry, between its "..." marks, that is not in the official article word for word. Case, punctuation and bare numbers (footnote markers) are ignored, so what is left is a changed, added or missing word, or a different translation.
 - **Scanned books** (archive.org) are saved as OCR text and not split; find the passage by hand.
+
+## Complete texts, and checking them against the scan
+
+`fulltext.py public` writes the public-domain texts listed in `fulltexts.json` to `src/data/fulltexts/`. An entry can take its text in several `parts`. It can `drop` an editor's apparatus (epitomes, source lines), drop labelled notes with `dropNotes`, apply exact `fix` corrections, and `insert` passages the web transcription lacks, each with the scan page it came from. Each of these must apply exactly once, so a changed page fails loudly instead of passing silently.
+
+`scancheck.py` compares a complete text with the scan of the printed edition named in its `scan` field. It reports each paragraph's scan page and the share of its four-word runs that occur in the OCR. `--gaps` lists what the book prints between and inside paragraphs: usually the editor's notes, sometimes text the transcription dropped. That is how three canons of Constantinople I and a paragraph of Cyril's third letter were found missing from New Advent. `--report` writes `docs/scan-checks/<name>.md`. The scan's OCR is downloaded once to `.sources/scans/`.
+
+```
+python3 tools/sources/fulltext.py public --only constantinople-i-381
+python3 tools/sources/scancheck.py --gaps constantinople-i-381.en
+python3 tools/sources/scancheck.py --find sevenecumenicalc00perc "prerogative of honour"
+```

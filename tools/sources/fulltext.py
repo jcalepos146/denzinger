@@ -95,6 +95,55 @@ def between(blocks, start, end=None, through=None):
     return out
 
 
+def tidy(s):
+    """Undo the spaces a web transcription leaves around links: 'God , the' -> 'God, the', '( x )' -> '(x)'."""
+    s = re.sub(r'\s+([,.;:!?)\]])', r'\1', s)
+    return re.sub(r'([(\[])\s+', r'\1', s).strip()
+
+
+def assemble(blocks, item):
+    """The text a manifest item names: one range (start/end/through) or several (parts, each with an
+    optional heading the printed edition gives where the web page's own heading is ambiguous to search for), then
+    - drop: blocks beginning with these words are an editor's apparatus, not the text (epitomes, sources);
+    - dropNotes: a block that is exactly one of these labels is dropped with the note that follows it;
+    - fix: [was, now] whole-block or unique-substring corrections, each of which must apply exactly once;
+    - insert: {after, paragraphs, from} text the transcription lacks, supplied from the printed scan.
+    Raises ValueError when any of these does not apply, so a changed page cannot pass silently."""
+    out = []
+    for part in item.get('parts') or [item]:
+        seg = between(blocks, part['start'], part.get('end'), part.get('through'))
+        if not seg:
+            raise ValueError(f'the start words {part["start"]!r} were not found')
+        head = part.get('heading', [])
+        out += ([head] if isinstance(head, str) else head) + seg
+    drop = [fold(d) for d in item.get('drop', [])]
+    labels = {fold(x) for x in item.get('dropNotes', [])}
+    kept, skip = [], False
+    for b in out:
+        fb = fold(b)
+        if skip:
+            skip = False
+            continue
+        if fb.strip(' .') in {l.strip(' .') for l in labels}:
+            skip = True
+            continue
+        if any(fb.startswith(d) for d in drop):
+            continue
+        kept.append(tidy(b))
+    for was, now_ in item.get('fix', []):
+        hits = [k for k, b in enumerate(kept) if b == was] or [k for k, b in enumerate(kept) if was in b]
+        if len(hits) != 1:
+            raise ValueError(f'the correction {was!r} applies {len(hits)} times, not once')
+        k = hits[0]
+        kept[k] = now_ if kept[k] == was else kept[k].replace(was, now_)
+    for ins in item.get('insert', []):
+        hits = [k for k, b in enumerate(kept) if fold(ins['after']) in fold(b)]
+        if len(hits) != 1:
+            raise ValueError(f'the insertion point {ins["after"]!r} occurs {len(hits)} times, not once')
+        kept[hits[0] + 1:hits[0] + 1] = ins['paragraphs']
+    return kept
+
+
 # ---------------------------------------------------------------- public domain
 
 def public(args):
@@ -109,11 +158,17 @@ def public(args):
             continue
         body, sha = cached(f, item['url'], args.refresh)
         blocks = list(P.blocks(decode(body)))
-        text = between(blocks, item['start'], item.get('end'), item.get('through'))
-        if not text:
-            print(f'{item["doc"]}: the start words were not found; check the manifest', file=sys.stderr)
+        try:
+            text = assemble(blocks, item)
+        except ValueError as err:
+            print(f'{item["doc"]}: {err}; check the manifest', file=sys.stderr)
             continue
-        out = {k: item[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription') if k in item}
+        out = {k: item[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription', 'scan') if k in item}
+        if item.get('insert'):
+            out['supplements'] = [{'from': i['from'], 'paragraphs': [text.index(x) + 1 for x in i['paragraphs']]}
+                                  for i in item['insert']]
+        if item.get('fix'):
+            out['corrections'] = [{'was': a, 'now': b} for a, b in item['fix']]
         out.update(basis='public-domain', basisNote=f'Published {item["published"]}; in the public domain in the United States.',
                    fetched=now(), sha256=sha, paragraphs=text)
         path = os.path.join(PUBLIC, f'{safe(item["doc"])}.{item["language"]}.json')
