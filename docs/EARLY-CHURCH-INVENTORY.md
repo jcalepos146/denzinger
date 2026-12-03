@@ -28,7 +28,7 @@ Not included, with reasons: the acts beyond the definitions and canons (Percival
 | Text | Entries | Held | Source |
 |---|---|---|---|
 | Serdica (343): canons in the Greek and Latin versions | 57b–57e | Complete | Percival |
-| African Code: Carthage (397) on the Scriptures, Carthage (418) on grace | 92, 101–109a | Complete | Percival |
+| African Code: Carthage (397) on the Scriptures, Carthage (418) on grace | 92, 101–108 | Complete | Percival |
 | Synod of Constantinople (382): letter to Damasus and the Westerns | — | Complete | Percival |
 | Justinian’s anathemas against Origen (543) | 203–211 | Complete | Percival |
 | Chalcedon to Leo (*Repletum est gaudio*, 451) | 149, 149-2 | Complete | Leo, Ep. 98, NPNF II/12 (1895) |
