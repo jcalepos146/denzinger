@@ -6078,5 +6078,143 @@
       "scope": "the council’s heading, the list of bishops and presbyters, and all 81 canons with their rubrics, as the Spanish collection prints them",
       "comparison": "74% of the words align with the OCR, which is poor here: two columns run together and many letters are misread; every difference was reviewed, and readings in doubt were checked against the page images"
     }
+  },
+  {
+    "id": "arles-314",
+    "title": "First Council of Arles (314): letter to Silvester and the 22 canons",
+    "entryIds": [
+      "53*",
+      "53"
+    ],
+    "issuer": "Council of Arles",
+    "genre": "Canons",
+    "date": "0314-08-01",
+    "collection": "Arles I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n126",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the opening of the synod’s letter to Pope Silvester, and the 22 canons with their rubrics, as the Spanish collection prints them; the list of those present, which the editor moved here from the manuscripts of Arles II, is left out, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (85% of the words align with the OCR; every difference was reviewed, and the letter’s opening was checked against the page image). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Constantine called the bishops of the West to Arles in 314 to hear the Donatist appeal against Caecilian of Carthage. They reported their decisions to Pope Silvester and asked him to make them known. The canons deal with the date of Easter, Christians in the army, the theatre and public office, clergy who betrayed the Scriptures in the persecution, and the reception of those baptized by heretics. In canon 8 the Spanish collection reads “De Arianis” where other editions read “De Afris”. The rule that one baptized in the name of the Trinity is received by the laying on of hands, not rebaptized, is the passage Denzinger cites (53).",
+    "completenessEvidence": {
+      "edition": "Concilium Arelatense primum, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 237–240",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the opening of the synod’s letter to Pope Silvester, and the 22 canons with their rubrics, as the Spanish collection prints them; the list of those present, which the editor moved here from the manuscripts of Arles II, is left out",
+      "comparison": "85% of the words align with the OCR; every difference was reviewed, and the letter’s opening was checked against the page image"
+    }
+  },
+  {
+    "id": "tome-of-damasus",
+    "title": "Tome of Damasus (Roman synod, c. 377–382): anathemas sent to Paulinus of Antioch",
+    "entryIds": [
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82"
+    ],
+    "issuer": "Damasus I",
+    "genre": "Synodal letter (anathemas)",
+    "date": "0382-01-01",
+    "collection": "Damasus I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n321",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter as the Spanish collection gives it, in its three chapters: the anathemas against the heresies on the Trinity and the Incarnation, the chapter on the unity of the Trinity, and the canon on bishops who move from see to see, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (90% of the words align with the OCR; every difference was reviewed, and the doubtful readings (patiatur, Dominum Spiritum, facturum, habuerit) were checked against the page images and kept as printed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "A Roman synod under Damasus condemned the Trinitarian and Christological errors of the day: Sabellius, Arius and Eunomius, the Macedonians, Photinus and Apollinaris. Damasus sent the anathemas to Paulinus of Antioch as the faith to which those seeking his communion must subscribe. The Spanish collection, followed here, places the canon on bishops who move between sees after the anathemas; Denzinger gives it as the ninth. Its date is disputed, between 377 and 382.",
+    "completenessEvidence": {
+      "edition": "Damasus, second letter to Paulinus of Antioch (the Tome of Damasus), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 627–630",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter as the Spanish collection gives it, in its three chapters: the anathemas against the heresies on the Trinity and the Incarnation, the chapter on the unity of the Trinity, and the canon on bishops who move from see to see",
+      "comparison": "90% of the words align with the OCR; every difference was reviewed, and the doubtful readings (patiatur, Dominum Spiritum, facturum, habuerit) were checked against the page images and kept as printed"
+    }
+  },
+  {
+    "id": "siricius-to-himerius-385",
+    "title": "Siricius, letter to Himerius of Tarragona (Directa ad decessorem, 385)",
+    "entryIds": [
+      "87",
+      "88",
+      "88a",
+      "88*",
+      "89",
+      "90"
+    ],
+    "issuer": "Siricius",
+    "genre": "Decretal letter",
+    "date": "0385-02-11",
+    "collection": "Siricius",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n322",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the fifteen chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (80% of the words align with the OCR; every difference was reviewed, and readings in doubt (maturae aetatis) were checked against the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The oldest papal decretal that survives whole. Himerius had written to Damasus, and Siricius, newly elected, answers point by point with the authority of the Apostolic See, in which, he says, Peter bears the burdens of all. He forbids rebaptizing Arians, who are received by the laying on of hands. Baptism is kept to Easter and Pentecost, except for infants and those in danger. He requires continence of bishops, presbyters and deacons, and sets the ages and stages by which clerics rise. Himerius is to send the rulings to all the bishops of Spain.",
+    "completenessEvidence": {
+      "edition": "Siricius, letter to Himerius of Tarragona (Directa ad decessorem), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 629–638",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the fifteen chapter headings of the Spanish collection",
+      "comparison": "80% of the words align with the OCR; every difference was reviewed, and readings in doubt (maturae aetatis) were checked against the page images"
+    }
   }
 ]
