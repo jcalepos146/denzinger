@@ -314,7 +314,8 @@ def publish_complete(root, cat, full, index, shelf):
     by_doc = {doc['id']: doc for doc in cat['docs']}
     for name, t in full.items():
         _write(os.path.join(root, 'data', 'full', f'{name}.json'), _dump(
-            {k: t[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription', 'basisNote', 'paragraphs') if k in t}))
+            {k: t[k] for k in ('doc', 'language', 'edition', 'published', 'url', 'transcription', 'basisNote', 'scan',
+                            'supplements', 'corrections', 'paragraphs') if k in t}))
         by_doc[t['doc']].setdefault('full', []).append(
             {'file': name, 'language': t['language'], 'edition': t['edition'], 'published': t['published']})
     # the word index, in shards by the first two letters, so a search loads only what its words need

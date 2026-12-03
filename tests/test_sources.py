@@ -1,4 +1,5 @@
 """Offline checks of the source fetcher's parsing and comparison (tools/sources)."""
+import json
 import os
 import sys
 import unittest
@@ -124,3 +125,41 @@ class Priorities(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class AssembleTests(unittest.TestCase):
+    """fulltext.py: parts, apparatus dropped, corrections and insertions that must apply exactly once."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'tools', 'sources'))
+        from fulltext import assemble, tidy
+        cls.assemble, cls.tidy = staticmethod(assemble), staticmethod(tidy)
+
+    BLOCKS = ['Home', 'The Canons', 'Canon 1', 'First text , here .', 'Ancient Epitome: short.', 'Canon 2',
+              'Second text ( with a note ) .', 'Hefele .', 'A note.', 'About this page']
+
+    def test_drop_fix_insert(self):
+        out = self.assemble(self.BLOCKS, {'start': 'The Canons', 'end': 'About this page', 'drop': ['Ancient Epitome'],
+                                          'dropNotes': ['Hefele .'], 'fix': [['Canon 2', 'Canon 3']],
+                                          'insert': [{'after': 'First text', 'from': 'p. 1', 'paragraphs': ['Canon 2', 'Supplied.']}]})
+        self.assertEqual(out, ['The Canons', 'Canon 1', 'First text, here.', 'Canon 2', 'Supplied.', 'Canon 3',
+                               'Second text (with a note).'])
+
+    def test_a_correction_that_does_not_apply_fails(self):
+        with self.assertRaises(ValueError):
+            self.assemble(self.BLOCKS, {'start': 'The Canons', 'end': 'About', 'fix': [['Canon 9', 'Canon 10']]})
+        with self.assertRaises(ValueError):
+            self.assemble(self.BLOCKS, {'start': 'The Canons', 'end': 'About', 'insert': [{'after': 'Canon', 'from': 'x', 'paragraphs': ['y']}]})
+        with self.assertRaises(ValueError):
+            self.assemble(self.BLOCKS, {'parts': [{'start': 'Nowhere'}]})
+
+    def test_scan_texts_record_their_supplements(self):
+        full = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src', 'data', 'fulltexts')
+        for f in os.listdir(full):
+            with open(os.path.join(full, f), encoding='utf-8') as fh:
+                t = json.load(fh)
+            for s in t.get('supplements', []):
+                self.assertTrue(s['from'] and all(1 <= n <= len(t['paragraphs']) for n in s['paragraphs']), f)
+            if 'scan' in t:
+                self.assertIsInstance(t['scan'].get('leaf'), int, f)
