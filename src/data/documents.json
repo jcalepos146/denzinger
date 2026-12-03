@@ -6642,5 +6642,54 @@
       "scope": "the whole letter, from the address to the date",
       "comparison": "71% of the words line up in order with the OCR, which is poor; the text was read from the page images"
     }
+  },
+  {
+    "id": "indiculus-gratia",
+    "title": "Indiculus on grace (Praeteritorum sedis apostolicae episcoporum auctoritates), c. 435–442",
+    "entryIds": [
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "141",
+      "142"
+    ],
+    "issuer": "Holy See (compiled at Rome, probably by Prosper of Aquitaine)",
+    "genre": "Doctrinal collection",
+    "date": null,
+    "collection": "Celestine I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecur51mign/page/n106",
+        "label": "Migne, Patrologia Latina 51 (1861), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 51 (1861) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole Indiculus, from the preface to the tenth chapter, transcribed for this site from the scan of Migne, Patrologia Latina 51 (1861): the OCR corrected by hand and compared with it word by word (51% of the words line up in order with the OCR, which is poor and runs the notes into the text; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 51 (1861) was published in 1861 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "A short index of the authorities of the Roman see on grace, compiled against those who condemned Pelagius and Caelestius yet still attacked Augustine's teaching. It gathers sayings of Innocent I and Zosimus and three canons of the council of Carthage of 418, which Rome had made its own: all men lost their innocence in Adam and none rises except by grace; no one is good of himself; even the baptized need daily help to persevere; every holy thought and good movement of the will is from God; grace does not only forgive sins but helps us not to commit them and to love and do what we know. It adds the argument from the Church's prayers, that the law of praying establishes the law of believing, and from the exorcisms of baptism. Grace does not take away free choice but frees it, and God wills his gifts to be our merits. The deeper questions argued by Augustine's defenders are neither despised nor required.",
+    "completenessEvidence": {
+      "edition": "Indiculus (Praeteritorum sedis apostolicae episcoporum auctoritates de gratia Dei et libero voluntatis arbitrio), printed among the works of Prosper of Aquitaine in Migne, Patrologia Latina 51 (Paris, 1861), cols. 205–212",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole Indiculus, from the preface to the tenth chapter",
+      "comparison": "51% of the words line up in order with the OCR, which is poor and runs the notes into the text; the text was read from the page images"
+    }
   }
 ]
