@@ -6691,5 +6691,67 @@
       "scope": "the whole Indiculus, from the preface to the tenth chapter",
       "comparison": "51% of the words line up in order with the OCR, which is poor and runs the notes into the text; the text was read from the page images"
     }
+  },
+  {
+    "id": "orange-ii-529",
+    "title": "Second Council of Orange (529), on grace and free choice",
+    "entryIds": [
+      "173b",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "180",
+      "181",
+      "182",
+      "183",
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199"
+    ],
+    "issuer": "Council of Orange II (Caesarius of Arles), confirmed by Boniface II",
+    "genre": "Council canons",
+    "date": "0529-07-03",
+    "collection": "Orange II",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/sacrorumconcilio0008joan/page/n354",
+        "label": "Mansi, Sacrorum conciliorum collectio 8 (1762), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Mansi, Sacrorum conciliorum collectio 8 (1762) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole council, from the preface through the twenty-five chapters and the conclusion to the signatures, transcribed for this site from the scan of Mansi, Sacrorum conciliorum collectio 8 (1762): the OCR corrected by hand and compared with it word by word (54% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Mansi, Sacrorum conciliorum collectio 8 (1762) was published in 1762 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Fourteen bishops of southern Gaul under Caesarius of Arles, meeting at Orange for the dedication of a basilica built by the prefect Liberius, set out chapters sent from Rome against what was later called Semi-Pelagianism. Adam's sin harmed the whole man, body and soul, and passed to his descendants as sin, not only as death. Grace is not given in answer to prayer, but makes us pray; the very beginning of faith and the will to be cleansed come from the Holy Spirit, not from nature; no one can think or choose any saving good, or consent to the Gospel, without his illumination. The later chapters, taken mostly from Augustine through Prosper, teach that every good work is God's gift and that no merit precedes grace. The conclusion holds that free choice was so weakened that no one can love or believe in God as he ought unless grace comes first; that the baptized can, with Christ's help, fulfil what belongs to salvation; and it anathematizes anyone who holds that some are predestined to evil. Lay notables, led by Liberius, also sign.",
+    "completenessEvidence": {
+      "edition": "Second Council of Orange (Concilium Arausicanum II), in Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 8 (Florence, 1762), cols. 711–720",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole council, from the preface through the twenty-five chapters and the conclusion to the signatures",
+      "comparison": "54% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
+    }
   }
 ]
