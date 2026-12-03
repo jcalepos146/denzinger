@@ -230,6 +230,8 @@ def main():
     if a.find:
         s = Scan(a.find[0])
         share, pages = s.match(a.find[1])
+        if share is None:
+            sys.exit('give a phrase of at least four words')
         print(f'{share:.0%} of runs found;', ', '.join(f'n{n} (p. {s.label(n)})' for n in pages) or 'no page')
         return
     names = a.names or ([f[:-5] for f in sorted(os.listdir(FULL)) if f.endswith('.json')] if a.all else [])

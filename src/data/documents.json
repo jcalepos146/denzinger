@@ -6216,5 +6216,116 @@
       "scope": "the whole letter, from the greeting to the date, with the fifteen chapter headings of the Spanish collection",
       "comparison": "80% of the words align with the OCR; every difference was reviewed, and readings in doubt (maturae aetatis) were checked against the page images"
     }
+  },
+  {
+    "id": "innocent-to-decentius-416",
+    "title": "Innocent I, letter to Decentius of Gubbio (Si instituta ecclesiastica, 416)",
+    "entryIds": [
+      "98",
+      "99"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0416-03-19",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n327",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the eight chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (88% of the words align with the OCR; every difference was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Decentius had asked how the Roman Church kept certain rites. Innocent holds that the churches of the West, founded by Peter or his successors, must follow Roman custom. He answers on the place of the kiss of peace and of the reading of names in the Mass, and on confirmation, which belongs to the bishop alone. He also answers on the Saturday fast, the fermentum, the possessed, and the reconciliation of penitents on Maundy Thursday. On the anointing of the sick in the Letter of James, he says that presbyters and also the bishop may anoint, that the oil is to be blessed by the bishop, and that it may not be given to penitents, “because it is a kind of sacrament”.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter to Decentius of Gubbio (Si instituta ecclesiastica), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 639–643",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the eight chapter headings of the Spanish collection",
+      "comparison": "88% of the words align with the OCR; every difference was reviewed"
+    }
+  },
+  {
+    "id": "innocent-to-victricius-404",
+    "title": "Innocent I, letter to Victricius of Rouen (Etsi tibi, 404)",
+    "entryIds": [
+      "94"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0404-02-15",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n329",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the thirteen chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (86% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page image). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Victricius had asked for the norm of the Roman Church, and Innocent sends him a book of rules. A bishop is not to be ordained without the metropolitan, nor by one bishop alone. Disputes among clerics go to the bishops of the province, and major cases are referred to the Apostolic See after their judgement, as ancient custom requires. The letter excludes from the clergy those who served as soldiers after baptism, who married a widow, or who married twice, even if the first marriage was before baptism. Converts from the Novatians are received by the laying on of hands without rebaptism. Priests and levites are to keep continence, monks made clerics keep their purpose, and curials are not to be ordained. Consecrated virgins who marry are admitted to penance only after the man's death; virgins who had promised but were not yet veiled may do penance after a time.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter to Victricius of Rouen (Etsi tibi), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 644–648",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the thirteen chapter headings of the Spanish collection",
+      "comparison": "84% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page image"
+    }
+  },
+  {
+    "id": "innocent-to-exuperius-405",
+    "title": "Innocent I, letter to Exuperius of Toulouse (Consulenti tibi, 405)",
+    "entryIds": [
+      "95",
+      "95*",
+      "96"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0405-02-20",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n331",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the seven chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (78% of the words align with the OCR, which runs the two columns of the last page together; every difference was reviewed against the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Exuperius had sent Innocent a list of questions. Deacons and presbyters shown to be incontinent are to be removed, as Siricius had ruled; those who never received Siricius's letter keep their rank but may not rise. Those who lived in incontinence after baptism and ask for penance at death now receive communion with it, as a viaticum, where the older and harsher custom gave penance only. Officials who used torture or the death penalty after baptism are not condemned. Adultery is condemned equally in both sexes, and those who remarry after divorce while the spouse lives are adulterers. The letter ends with the list of the books received in the canon of Scripture and condemns the apocrypha under the names of Matthias, James, Peter and John, Andrew and Thomas.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter to Exuperius of Toulouse (Consulenti tibi), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 648–652",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the seven chapter headings of the Spanish collection",
+      "comparison": "75% of the words line up in order with the OCR, which runs the two columns of the last page together; every difference was reviewed against the page images"
+    }
   }
 ]
