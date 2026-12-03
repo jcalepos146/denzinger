@@ -6435,5 +6435,53 @@
       "scope": "the whole letter, with the editor’s summary heading, from the greeting with the names of the bishops to the date",
       "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
     }
+  },
+  {
+    "id": "toledo-xi-675",
+    "title": "Eleventh council of Toledo (675): the creed",
+    "entryIds": [
+      "275",
+      "276",
+      "277",
+      "278",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287"
+    ],
+    "issuer": "Eleventh council of Toledo",
+    "genre": "Creed",
+    "date": "0675-11-07",
+    "collection": "Councils of Toledo",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n233",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the council's preface and the whole creed with its closing sentence; the sixteen disciplinary canons and the signatures that follow are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "A provincial council of seventeen bishops, the first held in Toledo for eighteen years, opens with a long confession of faith which its president read on the first day and each bishop repeated on the third. The creed sets out the Trinity: the Father unbegotten and the fount of the Godhead, the Son begotten of his substance and equal to him, the Holy Spirit proceeding from both; one substance in three persons, distinguished only by their relations. It then sets out the incarnation of the Son alone, one person in two natures, born of the virgin Mary; his death, resurrection and ascension; the resurrection of this same flesh; the judgement; one baptism; and the Church's reign with Christ. The creed was widely copied and later served as a standard statement of Trinitarian doctrine.",
+    "completenessEvidence": {
+      "edition": "Eleventh council of Toledo (675), preface and creed, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 451–458",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the council's preface and the whole creed with its closing sentence; the sixteen disciplinary canons and the signatures that follow are not included",
+      "comparison": "85% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
   }
 ]
