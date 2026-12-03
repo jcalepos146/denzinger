@@ -427,7 +427,7 @@
     const site = t.basis === 'site-translation';
     const orig = site ? (d.full || []).find(x => x.file === t.from) : null;
     const origLang = orig ? (LANG[orig.language] || orig.language) : '';
-    const beside = k => orig ? ` <a class="no" href="#/full/${esc(id)}/${esc(orig.file)}/${k + 1}">${esc(origLang)}</a>` : '';
+    const beside = k => orig ? ` · <a class="no" href="#/full/${esc(id)}/${esc(orig.file)}/${k + 1}" title="The same paragraph in the original">${esc(origLang)}</a>` : '';
     const body = t.paragraphs.map((p, k) => `<article class="ent" id="e-p${k + 1}" data-id="p${k + 1}"><a class="no" href="#/full/${esc(id)}/${esc(f.file)}/${k + 1}">¶ ${k + 1}</a>${beside(k)}<p>${esc(p)}</p>${supplied.has(k + 1) ? `<p class="note">${esc(supplied.get(k + 1))}.</p>` : ''}</article>`).join('');
     const scan = t.scan ? ` <a class="btn" href="#/book/${esc(t.scan.ia)}/n${t.scan.leaf}">The printed edition (scan)</a>` : '';
     // a text transcribed straight from the scan has no web page of its own to point back to

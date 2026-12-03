@@ -3,6 +3,7 @@
     python3 tools/sources/scancheck.py <doc>.<lang>          # e.g. nicaea-i-325.en
     python3 tools/sources/scancheck.py --all                 # every fulltext that names a scan
     python3 tools/sources/scancheck.py --find sevenecumenicalc00perc "prerogative of honour"
+    python3 tools/sources/scancheck.py --pages patrologiaecursu0084mign 160 162   # the OCR of scan pages
 
 A complete text in src/data/fulltexts/ that names a `scan` ({"ia": ..., "leaf": ...}) is compared,
 paragraph by paragraph, with the OCR of that Internet Archive item (its hOCR search text and page index,
@@ -57,7 +58,8 @@ class Scan:
         except Exception:  # noqa: BLE001 - page labels are a convenience
             nums = []
         self.labels = [p.get('pageNumber') or '' for p in nums]
-        self.pages = [ocr_words(text[a:b]) for a, b, *_ in index]
+        self.raw = [text[a:b] for a, b, *_ in index]
+        self.pages = [ocr_words(r) for r in self.raw]
         self.where = {}
         for n, ws in enumerate(self.pages):
             for k in range(len(ws) - N + 1):
@@ -190,7 +192,14 @@ def main():
     ap.add_argument('--report', action='store_true', help='write docs/scan-checks/<name>.md')
     ap.add_argument('--gaps', action='store_true', help='list what the scan prints between paragraphs')
     ap.add_argument('--find', nargs=2, metavar=('IA', 'PHRASE'), help='the scan pages a phrase occurs on')
+    ap.add_argument('--pages', nargs=3, metavar=('IA', 'FROM', 'TO'), help='print the OCR of scan pages FROM to TO')
     a = ap.parse_args()
+    if a.pages:
+        s = Scan(a.pages[0])
+        for n in range(int(a.pages[1]), int(a.pages[2]) + 1):
+            print(f'===== n{n} (p. {s.label(n)})')
+            print(s.raw[n])
+        return
     if a.find:
         s = Scan(a.find[0])
         share, pages = s.match(a.find[1])

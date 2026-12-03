@@ -6038,5 +6038,45 @@
       "scope": "the whole creed, 44 verses, in Latin and English on facing pages, with Schaff’s verse numbers and bracketed variants",
       "comparison": "transcribed by hand from the scan and checked word by word against its OCR, every difference being an OCR misreading of the italic or old type; doubtful readings were read against the page images. Matching runs: English 75.8%, Latin 42.5%, low because the Latin is set in italic, which the OCR reads badly"
     }
+  },
+  {
+    "id": "elvira",
+    "title": "Council of Elvira (c. 300–306): the 81 canons",
+    "entryIds": [
+      "52a",
+      "52b",
+      "52c",
+      "52d",
+      "52e"
+    ],
+    "issuer": "Council of Elvira",
+    "genre": "Canons",
+    "date": "0305-05-15",
+    "collection": "Elvira",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n158",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the council’s heading, the list of bishops and presbyters, and all 81 canons with their rubrics, as the Spanish collection prints them, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (74% of the words align with the OCR, which is poor here: two columns run together and many letters are misread; every difference was reviewed, and readings in doubt were checked against the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The earliest Spanish council whose canons survive, held at Elvira near Granada in the first years of the fourth century; the heading’s link to Nicaea is a later tradition. Its canons fix long penances, some lasting to death, for idolatry, adultery and other grave sins. Canon 33 requires bishops, presbyters and deacons to abstain from their wives, the earliest such law. Canon 36 forbids pictures on church walls, and canons 38 and 77 deal with baptism by lay people and deacons.",
+    "completenessEvidence": {
+      "edition": "Concilium Eliberitanum, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 301–310",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the council’s heading, the list of bishops and presbyters, and all 81 canons with their rubrics, as the Spanish collection prints them",
+      "comparison": "74% of the words align with the OCR, which is poor here: two columns run together and many letters are misread; every difference was reviewed, and readings in doubt were checked against the page images"
+    }
   }
 ]
