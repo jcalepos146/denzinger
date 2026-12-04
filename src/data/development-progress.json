@@ -105,9 +105,10 @@
             "src/data/shelf-map.json",
             "src/data/dogmatica.json",
             "build/dogmatica.py",
-            "src/dogmatica/app.js"
+            "src/dogmatica/app.js",
+            "src/data/shelf.json"
           ],
-          "note": "Inherited scan locators surfaced in draft ledger; additional edition acquisition and exact page verification remain."
+          "note": "Molina 1876 catalogued; Estius and Augustine edition leads added. Printed-page verification remains pending."
         },
         {
           "id": "library-rights",
@@ -225,7 +226,7 @@
             "build/dogmatica.py",
             "src/dogmatica/app.js"
           ],
-          "note": "250 combined indexed records (153 existing plus 97 draft records), not 250 individually reviewed propositions."
+          "note": "250 combined indexed records; 17 of 97 new drafts checked against the local English text; independent original-edition and classification review remains."
         },
         {
           "id": "prop-1000",
@@ -580,9 +581,15 @@
         {
           "id": "identity-nav",
           "label": "Consistent cross-module navigation and design tokens",
-          "status": "planned",
-          "evidence": [],
-          "note": "Unify module navigation without disrupting stable links."
+          "status": "in_progress",
+          "evidence": [
+            "src/app.js",
+            "src/styles.css",
+            "src/sources/shell.html",
+            "src/dogmatica/shell.html",
+            "build/progress.py"
+          ],
+          "note": "Persistent workspace links and consistent module access added; shared design tokens and browser accessibility audit remain."
         },
         {
           "id": "identity-a11y",

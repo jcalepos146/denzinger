@@ -36,6 +36,15 @@ def make_dogmatica(d, shelf, spec, shelfmap):
         seen.add(p["id"])
         check_refs([p["ref"]], entries, p["id"])
         check_refs([p["topic"]], articles, p["id"])
+        review = p.get("localReview")
+        if review:
+            from datetime import date
+            date.fromisoformat(review["date"])
+            if review["status"] != "local_text_checked" or not all(review.get(k) for k in ("locator","note","method","anchor")):
+                raise ValueError("Invalid local text review " + p["id"])
+            text = " ".join(entries[p["ref"]]["text"])
+            if review["anchor"] not in text:
+                raise ValueError("Local source anchor changed; recheck " + p["id"])
         matches = [pid for pid, (_, prior) in props.items() if prior.get("ref") == p["ref"]]
         drafts.append(dict(p, source_href="../#n" + quote(p["ref"], safe=""), places=places(p["ref"]),
                            existing_same_passage=matches, formal_object=None, assent=None, binding_status=None))
@@ -52,8 +61,11 @@ def make_dogmatica(d, shelf, spec, shelfmap):
             check_refs(author["books"], books, s["id"])
     for acq in spec["acquisitions"]:
         check_refs(acq["books"], books, acq["title"])
+        for link in acq.get("external", []):
+            if not link["url"].startswith("https://") or not link["label"]:
+                raise ValueError("Invalid acquisition lead")
     return dict(spec, drafts=drafts, existing_count=len(props), existing_review_status="Case-level verification is not individual proposition review",
-                individually_reviewed=0, indexed_count=len(props)+len(drafts),
+                individually_reviewed=0, local_text_checked=sum(bool(p.get("localReview")) for p in drafts), indexed_count=len(props)+len(drafts),
                 linked_scan_drafts=sum(bool(p["places"]) for p in drafts),
                 cited_books={b: {"title": books[b]["title"], "year": books[b]["year"]} for b in {b for a in articles.values() for b in a["books"]}})
 
