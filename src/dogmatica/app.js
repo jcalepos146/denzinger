@@ -8,7 +8,7 @@ const linkProp=p=>a(p,"../research/#graph?node="+encodeURIComponent("prop:"+p));
 const book=b=>a("Scan · "+b,"../sources/#/book/"+encodeURIComponent(b));
 const linkDraft=p=>a(p,"#ledger?draft="+encodeURIComponent(p));
 function links(parent,items,draw){const x=el("div",null,"refs");for(const item of items)x.append(draw(item));parent.append(x)}
-function filter(parent,label,opts,cb){const l=el("label",label),x=el(opts?"select":"input");if(opts){for(const [v,t] of opts){const o=el("option",t);o.value=v;x.append(o)}}else{x.type="search";x.placeholder="Filter…"}x.addEventListener(opts?"change":"input",cb);l.append(x);parent.append(l);return x}
+function filter(parent,label,opts,cb){const l=el("label"),name=el("span",label),x=el(opts?"select":"input");x.id="filter-"+label.toLowerCase().replace(/[^a-z0-9]+/g,"-");l.htmlFor=x.id;x.setAttribute("aria-label",label);l.append(name);if(opts){for(const [v,t] of opts){const o=el("option",t);o.value=v;x.append(o)}}else{x.type="search";x.placeholder="Filter…"}x.addEventListener(opts?"change":"input",cb);l.append(x);parent.append(l);return x}
 function btn(t,cb){const b=el("button",t);b.type="button";b.addEventListener("click",cb);return b}
 fetch("data.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{
  $("stats").textContent=d.articles.length+" pilot article drafts · "+d.schools.length+" research profiles · "+d.existing_count+" existing + "+d.drafts.length+" draft proposition records · "+(d.local_text_checked||0)+" locally checked · "+d.individually_reviewed+" fully reviewed";
