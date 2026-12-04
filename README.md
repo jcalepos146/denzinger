@@ -10,6 +10,7 @@ Eodem Sensu is a searchable English edition of Denzinger’s *Enchiridion Symbol
 | Read a document | [Lumen gentium §25](https://jcalepos146.github.io/denzinger/lg/25/) or [all included passages](https://jcalepos146.github.io/denzinger/lg/) |
 | Verify a source | [Sources and coverage](https://jcalepos146.github.io/denzinger/#library) and [Source editions](https://jcalepos146.github.io/denzinger/editions/) |
 | Browse a teaching | [Doctrinal threads](https://jcalepos146.github.io/denzinger/#threads) and [continuity research](https://jcalepos146.github.io/denzinger/#continuity) |
+| Track development | [Development & roadmap](https://jcalepos146.github.io/denzinger/progress/) and [editorial progress method](docs/DEVELOPMENT-OBSERVATORY.md) |
 | Use the data | [Export index](https://jcalepos146.github.io/denzinger/data/index.json), [AI client guide](https://jcalepos146.github.io/denzinger/llms.txt), and [Atom feed](https://jcalepos146.github.io/denzinger/feed.xml) |
 
 The name comes from Vincent of Lérins’s rule, taken up by Vatican I, that doctrine grows *eodem sensu*, “in the same dogma, the same sense and the same meaning.” Doctrinal grades and the continuity studies are editorial aids. The research on Constance, Basel, and Vatican I remains [sealed](#sealed-research).
