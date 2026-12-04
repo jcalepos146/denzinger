@@ -80,6 +80,458 @@
    "transcription": "Transcription by New Advent of the 1895 translation",
    "start": "Eutyches has been driven",
    "through": "13 June, 449"
+  },
+  {
+   "doc": "nicaea-i-325",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3801.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 43
+   },
+   "start": "The Nicene Creed",
+   "end": "About this page",
+   "drop": [
+    "The Synod at Nice set forth this Creed"
+   ]
+  },
+  {
+   "doc": "constantinople-i-381",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3808.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 203
+   },
+   "start": "Creed",
+   "end": "About this page",
+   "fix": [
+    [
+     "Canon 5",
+     "Canon 7"
+    ],
+    [
+     "Canon 4",
+     "Canon 5"
+    ],
+    [
+     "Canon 3",
+     "Canon 4"
+    ],
+    [
+     "Aristori",
+     "Aristeri"
+    ]
+   ],
+   "insert": [
+    {
+     "after": "governed according to the custom which has prevailed from the times of the Fathers",
+     "from": "scan n220, p. 179",
+     "paragraphs": [
+      "Canon 3",
+      "The Bishop of Constantinople, however, shall have the prerogative of honour after the Bishop of Rome; because Constantinople is New Rome."
+     ]
+    },
+    {
+     "after": "who confess the unity of the Godhead of the Father",
+     "from": "scan n225, p. 184",
+     "paragraphs": [
+      "Canon 6",
+      "(Probably adopted at a Council held in Constantinople the next year, 382. Vide Introduction on the number of Canons.)",
+      "Forasmuch as many wishing to confuse and overturn ecclesiastical order, do contentiously and slanderously fabricate charges against the orthodox bishops who have the administration of the Churches, intending nothing else than to stain the reputation of the priests and raise up disturbances amongst the peaceful laity; therefore it seemed right to the Holy Synod of Bishops assembled together in Constantinople, not to admit accusers without examination; and neither to allow all persons whatsoever to bring accusations against the rulers of the Church, nor, on the other hand, to exclude all. If then, any one shall bring a private complaint against the Bishop, that is, one relating to his own affairs, as, for example, that he has been defrauded, or otherwise unjustly treated by him, in such accusations no examination shall be made, either of the person or of the religion of the accuser; for it is by all means necessary that the conscience of the Bishop should be free, and that he who says he has been wronged should meet with righteous judgment, of whatever religion he may be. But if the charge alleged against the Bishop be that of some ecclesiastical offence, then it is necessary to examine carefully the persons of the accusers, so that, in the first place, heretics may not be suffered to bring accusations touching ecclesiastical matters against orthodox bishops. And by heretics we mean both those who were aforetime cast out and those whom we ourselves have since anathematized, and also those professing to hold the true faith who have separated from our canonical bishops, and set up conventicles in opposition [to them]. Moreover, if there be any who have been condemned for faults and cast out of the Church, or excommunicated, whether of the clergy or the laity, neither shall it be lawful for these to bring an accusation against the bishop, until they have cleared away the charge against themselves. In like manner, persons who are under previous accusations are not to be permitted to bring charges against a bishop or any other clergyman, until they shall have proved their own innocence of the accusation brought against them. But if any, being neither heretics, nor excommunicate, nor condemned, nor under previous accusation for alleged faults, should declare that they have any ecclesiastical charge against the bishop, the Holy Synod bids them first lay their charges before all the Bishops of the Province, and before them prove the accusations, whatsoever they may be, which they have brought against the bishop. And if the comprovincials should be unable rightly to settle the charges brought against the bishop, then the parties must betake themselves to a greater synod of the bishops of that diocese called together for this purpose; and they shall not produce their allegations before they have promised in writing to undergo an equal penalty to be exacted from themselves, if, in the course of the examination, they shall be proved to have slandered the accused bishop. And if anyone, despising what has been decreed concerning these things, shall presume to annoy the ears of the Emperor, or the courts of temporal judges, or, to the dishonour of all the Bishops of his Province, shall trouble an Ecumenical Synod, such an one shall by no means be admitted as an accuser; forasmuch as he has cast contempt upon the Canons, and brought reproach upon the order of the Church."
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "ephesus-431",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3810.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 233
+   },
+   "parts": [
+    {
+     "start": "Intelligo quosdam",
+     "end": "Extracts from the Acts (Continued)"
+    },
+    {
+     "start": "Cum salvator noster",
+     "end": "Extracts from the Acts (Continued)"
+    },
+    {
+     "start": "Decree of the Council Against Nestorius",
+     "end": "Session II"
+    },
+    {
+     "start": "Session VII (The Canons)",
+     "end": "The Letter of the Same Holy Synod of Ephesus"
+    }
+   ],
+   "drop": [
+    "Nestorius :",
+    "( Found in all the Concilia"
+   ],
+   "insert": [
+    {
+     "after": "in order to judge the world in righteousness, as it is written",
+     "from": "scan n244-245, pp. 203-204",
+     "paragraphs": [
+      "We will necessarily add this also. Proclaiming the death, according to the flesh, of the Only-begotten Son of God, that is Jesus Christ, confessing his resurrection from the dead, and his ascension into heaven, we offer the Unbloody Sacrifice in the churches, and so go on to the mystical thanksgivings, and are sanctified, having received his Holy Flesh and the Precious Blood of Christ the Saviour of us all. And not as common flesh do we receive it; God forbid: nor as of a man sanctified and associated with the Word according to the unity of worth, or as having a divine indwelling, but as truly the Life-giving and very flesh of the Word himself. For he is the Life according to his nature as God, and when he became united to his Flesh, he made it also to be Life-giving, as also he said to us: \"Verily, verily, I say unto you, Except ye eat the flesh of the Son of Man and drink his Blood.\" For we must not think that it is flesh of a man like us (for how can the flesh of man be life-giving by its own nature?) but as having become truly the very own of him who for us both became and was called Son of Man. Besides, what the Gospels say our Saviour said of himself, we do not divide between two hypostases or persons. For neither is he, the one and only Christ, to be thought of as double, although of two (ἐκ δύο) and they diverse, yet he has joined them in an indivisible union, just as everyone knows a man is not double although made up of soul and body, but is one of both. Wherefore when thinking rightly, we transfer the human and the divine to the same person (παρ᾽ ἑνὸς εἰρῆσθαι)."
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "chalcedon-451",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3811.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 285
+   },
+   "parts": [
+    {
+     "start": "The Definition of Faith of the Council of Chalcedon",
+     "through": "defines that no one shall be suffered to bring forward a different faith"
+    },
+    {
+     "start": "The 30 Canons of the Holy and Fourth",
+     "end": "Session XVI"
+    }
+   ],
+   "dropNotes": [
+    "Hefele .",
+    "Bright."
+   ]
+  },
+  {
+   "doc": "constantinople-ii-553",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3812.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 339
+   },
+   "start": "The Sentence of the Synod",
+   "end": "The Anathemas Against Origen"
+  },
+  {
+   "doc": "vigilius-decretal-553",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3812.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 339
+   },
+   "start": "The Decretal Epistle of Pope Vigilius",
+   "end": "About this page",
+   "drop": [
+    "At last the Pope Vigilius resigned",
+    "The manuscript from which this letter"
+   ]
+  },
+  {
+   "doc": "constantinople-iii-681",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3813.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 367
+   },
+   "parts": [
+    {
+     "start": "Session XIII - The Sentence Against the Monothelites",
+     "end": "Session XVI - Extracts"
+    },
+    {
+     "heading": "The Definition of Faith",
+     "start": "Found in the Acts, Session XVIII",
+     "end": "The Prosphoneticus"
+    }
+   ],
+   "drop": [
+    "( Found in the Acts"
+   ]
+  },
+  {
+   "doc": "nicaea-ii-787",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3819.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 563
+   },
+   "parts": [
+    {
+     "heading": "The Decree",
+     "start": "Concilia. Tom. VII., col. 552",
+     "end": "[ After all had signed"
+    },
+    {
+     "heading": [
+      "The Canons",
+      "Canon 1"
+     ],
+     "start": "That the sacred Canons are in all things to be observed",
+     "end": "The Letter of the Synod to the Emperor and Empress"
+    }
+   ],
+   "drop": [
+    "( Found in Labbe",
+    "Ancient Epitome"
+   ]
+  },
+  {
+   "doc": "sardica-343",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3815.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 457
+   },
+   "parts": [
+    {
+     "heading": "The Canons",
+     "start": "The holy synod assembled in Sardica from various provinces",
+     "end": "About this page"
+    }
+   ],
+   "drop": [
+    "( Found in Greek",
+    "The second portion of this canon",
+    "The first part in the Greek and Latin",
+    "Between the Latin and the Greek",
+    "Some scholars have supposed",
+    "Here the Latin is not only",
+    "Hefele :",
+    "The first part of this Canon is",
+    "This is Canon",
+    "It is clear that the reason why these two canons",
+    "This proposition of Hosius in the Roman Codex"
+   ],
+   "dropNotes": [
+    "Hefele .",
+    "Van Espen ."
+   ]
+  },
+  {
+   "doc": "constantinople-382-synodal",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3809.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 230
+   },
+   "start": "The Synodical Letter",
+   "end": "About this page"
+  },
+  {
+   "doc": "african-code-scripture-grace",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3816.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 495
+   },
+   "parts": [
+    {
+     "start": "Canon 24. (Greek xxvii.)",
+     "through": "that they may confirm this canon"
+    },
+    {
+     "start": "Canon 108. (Greek cxii.)",
+     "end": "Canon 117. (Greek cxviii.)"
+    }
+   ]
+  },
+  {
+   "doc": "justinian-origen-543",
+   "language": "en",
+   "edition": "The Seven Ecumenical Councils, ed. Henry R. Percival, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+   "published": 1900,
+   "url": "https://www.newadvent.org/fathers/3812.htm",
+   "transcription": "Transcription by New Advent of the 1900 edition, which modernizes archaic forms (hath, ye, thou) and drops quotation marks; compared paragraph by paragraph with the Internet Archive scan, and anything the transcription lacks supplied from the scan",
+   "scan": {
+    "ia": "sevenecumenicalc00perc",
+    "leaf": 362
+   },
+   "start": "The Anathemas of the Emperor Justinian Against Origen",
+   "end": "The Decretal Epistle of Pope Vigilius"
+  },
+  {
+   "doc": "chalcedon-to-leo-451",
+   "language": "en",
+   "edition": "Leo the Great, Letter 98 (from the Synod of Chalcedon), tr. C. L. Feltoe, Nicene and Post-Nicene Fathers, 2nd series, XII (1895)",
+   "published": 1895,
+   "url": "https://www.newadvent.org/fathers/3604098.htm",
+   "transcription": "Transcription by New Advent of the 1895 translation, compared with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn12scha",
+    "leaf": 118
+   },
+   "start": "From the Synod of Chalcedon to Leo.",
+   "end": "About this page"
+  },
+  {
+   "doc": "clement-corinthians",
+   "language": "en",
+   "edition": "First Epistle of Clement to the Corinthians, tr. John Keith, Ante-Nicene Fathers IX (1896)",
+   "published": 1896,
+   "url": "https://www.newadvent.org/fathers/1010.htm",
+   "transcription": "Transcription by New Advent of the 1896 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "antenicenefather0009unse_s0x0",
+    "leaf": 241
+   },
+   "start": "Chapter 1. The Salutation",
+   "end": "About this page"
+  },
+  {
+   "doc": "cornelius-to-cyprian-251",
+   "language": "en",
+   "edition": "Cyprian, Epistle 45 (Cornelius to Cyprian), tr. R. E. Wallis, Ante-Nicene Fathers V (1886)",
+   "published": 1886,
+   "url": "https://www.newadvent.org/fathers/050645.htm",
+   "transcription": "Transcription by New Advent of the 1886 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "antenicenefather05robeuoft",
+    "leaf": 350
+   },
+   "start": "Cornelius to Cyprian, on the Return of the Confessors to Unity.",
+   "end": "About this page"
+  },
+  {
+   "doc": "cornelius-to-fabius-251",
+   "language": "en",
+   "edition": "Eusebius, Church History VI.43, tr. A. C. McGiffert, Nicene and Post-Nicene Fathers, 2nd series, I (1890)",
+   "published": 1890,
+   "url": "https://www.newadvent.org/fathers/250106.htm",
+   "transcription": "Transcription by New Advent of the 1890 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "cu31924031002102",
+    "leaf": 299
+   },
+   "start": "Chapter 43. Novatus, his Manner of Life and his Heresy.",
+   "end": "Chapter 44. Dionysius"
+  },
+  {
+   "doc": "stephen-baptism-256",
+   "language": "en",
+   "edition": "Cyprian, Epistle 73 to Pompey, against the letter of Stephen, tr. R. E. Wallis, Ante-Nicene Fathers V (1886)",
+   "published": 1886,
+   "url": "https://www.newadvent.org/fathers/050673.htm",
+   "transcription": "Transcription by New Advent of the 1886 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "antenicenefather05robeuoft",
+    "leaf": 418
+   },
+   "start": "To Pompey, Against the Epistle of Stephen About the Baptism of Heretics.",
+   "end": "About this page"
+  },
+  {
+   "doc": "dionysius-sabellians-260",
+   "language": "en",
+   "edition": "Athanasius, De decretis 26 (Dionysius of Rome against the Sabellians), tr. J. H. Newman and A. Robertson, Nicene and Post-Nicene Fathers, 2nd series, IV (1892)",
+   "published": 1892,
+   "url": "https://www.newadvent.org/fathers/2809.htm",
+   "transcription": "Transcription by New Advent of the 1892 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn0004henr",
+    "leaf": 521
+   },
+   "start": "26. And that the Word of God is not a work or creature",
+   "end": "27. And concerning the everlasting co-existence"
+  },
+  {
+   "doc": "julius-to-eusebians-341",
+   "language": "en",
+   "edition": "Athanasius, Apologia contra Arianos 21–35 (Julius to the Eusebians at Antioch), tr. M. Atkinson and A. Robertson, Nicene and Post-Nicene Fathers, 2nd series, IV (1892)",
+   "published": 1892,
+   "url": "https://www.newadvent.org/fathers/28081.htm",
+   "transcription": "Transcription by New Advent of the 1892 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn0004henr",
+    "leaf": 407
+   },
+   "start": "Chapter 2. Letter of Julius to the Eusebians at Antioch.",
+   "through": "36. Thus wrote the Council of Rome by Julius"
+  },
+  {
+   "doc": "leo-to-theodore-452",
+   "language": "en",
+   "edition": "Leo the Great, Letter 108 to Theodore of Forum Julii, tr. C. L. Feltoe, Nicene and Post-Nicene Fathers, 2nd series, XII (1895)",
+   "published": 1895,
+   "url": "https://www.newadvent.org/fathers/3604108.htm",
+   "transcription": "Transcription by New Advent of the 1895 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn12scha",
+    "leaf": 125
+   },
+   "start": "To Theodore, Bishop of Forum Julii",
+   "end": "About this page"
+  },
+  {
+   "doc": "gregory-to-eulogius-600",
+   "language": "en",
+   "edition": "Gregory the Great, Register X.39 to Eulogius of Alexandria, tr. J. Barmby, Nicene and Post-Nicene Fathers, 2nd series, XIII (1898)",
+   "published": 1898,
+   "url": "https://www.newadvent.org/fathers/360210039.htm",
+   "transcription": "Transcription by New Advent of the 1898 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn13schaff",
+    "leaf": 63
+   },
+   "start": "To Eulogius, Patriarch of Alexandria.",
+   "end": "About this page"
+  },
+  {
+   "doc": "gregory-to-quiricus-601",
+   "language": "en",
+   "edition": "Gregory the Great, Register XI.67 to Quiricus and the bishops of Hiberia, tr. J. Barmby, Nicene and Post-Nicene Fathers, 2nd series, XIII (1898)",
+   "published": 1898,
+   "url": "https://www.newadvent.org/fathers/360211067.htm",
+   "transcription": "Transcription by New Advent of the 1898 translation, which modernizes archaic forms (hath, ye, thou); compared paragraph by paragraph with the Internet Archive scan",
+   "scan": {
+    "ia": "selectlibraryofn13schaff",
+    "leaf": 98
+   },
+   "start": "To Quiricus, Bishop, etc.",
+   "end": "About this page"
   }
  ]
 }

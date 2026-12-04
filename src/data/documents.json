@@ -5001,5 +5001,1830 @@
       "note": "Document identity and official source link checked; the local passages were taken from the official page on this date. This does not certify a doctrinal grade."
     },
     "totalSections": 49
+  },
+  {
+    "id": "nicaea-i-325",
+    "title": "First Council of Nicaea (325): the Creed, canons and synodal letter",
+    "entryIds": [
+      "54",
+      "55",
+      "56",
+      "57",
+      "57*"
+    ],
+    "issuer": "First Council of Nicaea",
+    "genre": "Creed, canons and synodal letter",
+    "date": "0325-06-19",
+    "collection": "Nicaea I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3801.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n43",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Creed, the twenty canons and the synodal letter to the Church of Alexandria from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all 49 paragraphs of the transcription found in the scan, 95.6% of their four-word runs matching the OCR; nothing printed between the canons except the editor’s epitomes, notes and excursuses). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Creed of Nicaea, with its anathemas against Arius, defined the Son as consubstantial with the Father. The twenty canons are disciplinary. The synodal letter reports the condemnation of Arius and the agreement on the date of Easter.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Creed, the twenty canons and the synodal letter to the Church of Alexandria",
+      "comparison": "all 49 paragraphs of the transcription found in the scan, 95.6% of their four-word runs matching the OCR; nothing printed between the canons except the editor’s epitomes, notes and excursuses"
+    }
+  },
+  {
+    "id": "constantinople-i-381",
+    "title": "First Council of Constantinople (381): the Creed, letter to Theodosius and canons",
+    "entryIds": [
+      "85",
+      "85-2",
+      "86",
+      "86-2"
+    ],
+    "issuer": "First Council of Constantinople",
+    "genre": "Creed and canons",
+    "date": "0381-07-09",
+    "collection": "Constantinople I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3808.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n203",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Creed, the synodal letter to Theodosius and the seven canons as Percival prints them from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (the New Advent page omits canons 3 and 6 and numbers the rest 3 to 5; canons 3 and 6 are supplied from the scan (pp. 179, 184) and the others renumbered as printed; 93.4% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Nicene-Constantinopolitan Creed completed the article on the Holy Spirit. Canon 1 confirms the faith of Nicaea and condemns the heresies by name. Canon 3 gives Constantinople the honour next after Rome; the Roman see did not accept it at the time. Percival notes that canons 5 and 6 probably belong to a synod of 382, and that canon 7 records a later custom rather than a decree of 381.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Creed, the synodal letter to Theodosius and the seven canons as Percival prints them",
+      "comparison": "the New Advent page omits canons 3 and 6 and numbers the rest 3 to 5; canons 3 and 6 are supplied from the scan (pp. 179, 184) and the others renumbered as printed; 93.4% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "ephesus-431",
+    "title": "Council of Ephesus (431): Cyril’s letters, the decree against Nestorius and the canons",
+    "entryIds": [
+      "111a",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127"
+    ],
+    "issuer": "Council of Ephesus",
+    "genre": "Letters approved by the council, decree and canons",
+    "date": "0431-06-22",
+    "collection": "Ephesus",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3810.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n233",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of Cyril’s second letter to Nestorius, his third letter with the twelve anathematisms, the decree deposing Nestorius, and the eight canons with their preface (Nestorius’s counter-anathematisms, which Percival prints beside Cyril’s, are left out) from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (the New Advent page omits the paragraph of the third letter on the Eucharist (“we offer the Unbloody Sacrifice”), supplied from the scan (pp. 203–204); 88.5% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "At its first session the council read Cyril’s second letter to Nestorius and declared it in agreement with Nicaea; it then deposed Nestorius. Cyril’s third letter and its twelve anathematisms were read into the acts. Their exact standing at Ephesus is debated; Chalcedon and Constantinople II later received them. Canon 7 forbids any creed other than that of Nicaea.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "Cyril’s second letter to Nestorius, his third letter with the twelve anathematisms, the decree deposing Nestorius, and the eight canons with their preface (Nestorius’s counter-anathematisms, which Percival prints beside Cyril’s, are left out)",
+      "comparison": "the New Advent page omits the paragraph of the third letter on the Eucharist (“we offer the Unbloody Sacrifice”), supplied from the scan (pp. 203–204); 88.5% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "chalcedon-451",
+    "title": "Council of Chalcedon (451): the Definition of Faith and the canons",
+    "entryIds": [
+      "148",
+      "148-2"
+    ],
+    "issuer": "Council of Chalcedon",
+    "genre": "Definition of faith and canons",
+    "date": "0451-10-25",
+    "collection": "Chalcedon",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3811.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n285",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Definition of Faith (with the creeds abbreviated as Percival prints them) and the thirty canons, including the extracts of the acts printed as canons 29 and 30; the editor’s notes from Hefele and Bright left out from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 92.2% of four-word runs matching the OCR; the lowest (36%) is a short sentence of the acts with a bracketed note). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Definition confesses one and the same Christ in two natures, without confusion, change, division or separation. It received Cyril’s synodal letters and Leo’s Tome, which the Source Library holds separately. Canon 28, on the see of Constantinople, was rejected by Pope Leo and has no force from Rome’s confirmation; canons 29 and 30 are extracts of the acts, not canons proper.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Definition of Faith (with the creeds abbreviated as Percival prints them) and the thirty canons, including the extracts of the acts printed as canons 29 and 30; the editor’s notes from Hefele and Bright left out",
+      "comparison": "all paragraphs found in the scan, 92.2% of four-word runs matching the OCR; the lowest (36%) is a short sentence of the acts with a bracketed note"
+    }
+  },
+  {
+    "id": "constantinople-ii-553",
+    "title": "Second Council of Constantinople (553): the Sentence and fourteen capitula",
+    "entryIds": [
+      "212",
+      "213",
+      "214",
+      "215",
+      "216",
+      "217",
+      "218",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "226",
+      "227",
+      "228"
+    ],
+    "issuer": "Second Council of Constantinople",
+    "genre": "Sentence and anathemas",
+    "date": "0553-06-02",
+    "collection": "Constantinople II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3812.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n339",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Sentence of the Synod and the fourteen capitula (the fifteen anathemas against Origen, whose conciliar origin is disputed, are not included) from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.0% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council condemned the Three Chapters: the person and writings of Theodore of Mopsuestia, Theodoret’s writings against Cyril, and the letter of Ibas to Maris. Its fourteen capitula state the Christology of Ephesus and Chalcedon. Pope Vigilius confirmed it in his letter to Eutychius of 8 December 553, also in the Source Library.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Sentence of the Synod and the fourteen capitula (the fifteen anathemas against Origen, whose conciliar origin is disputed, are not included)",
+      "comparison": "all paragraphs found in the scan, 89.0% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "vigilius-decretal-553",
+    "title": "Vigilius, letter to Eutychius (8 December 553) confirming the Fifth Council",
+    "entryIds": [],
+    "issuer": "Pope Vigilius",
+    "genre": "Decretal letter",
+    "date": "0553-12-08",
+    "collection": "Constantinople II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3812.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n339",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "none",
+    "translation": "English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with its date; the editor’s introductory notes left out from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 88.1% of four-word runs matching the OCR; the lowest (52%) is the dating clause). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Vigilius withdrew his earlier defence of the Three Chapters, condemned them, and received the council. His confirmation is what gives the council its standing in the West.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with its date; the editor’s introductory notes left out",
+      "comparison": "all paragraphs found in the scan, 88.1% of four-word runs matching the OCR; the lowest (52%) is the dating clause"
+    }
+  },
+  {
+    "id": "constantinople-iii-681",
+    "title": "Third Council of Constantinople (680–681): sentence against the Monothelites and Definition of Faith",
+    "entryIds": [
+      "289",
+      "290",
+      "291",
+      "292",
+      "293"
+    ],
+    "issuer": "Third Council of Constantinople",
+    "genre": "Definition of faith",
+    "date": "0681-09-16",
+    "collection": "Constantinople III",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3813.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n367",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the sentence of the thirteenth session against the Monothelites and the Definition of Faith of the eighteenth (the creeds abbreviated as Percival prints them) from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.6% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council defined two natural wills and two natural operations in Christ, received Pope Agatho’s letter, and anathematized Sergius, Cyrus, Pyrrhus and others, with Pope Honorius. Agatho’s letter, which Percival abridges, is catalogued separately.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the sentence of the thirteenth session against the Monothelites and the Definition of Faith of the eighteenth (the creeds abbreviated as Percival prints them)",
+      "comparison": "all paragraphs found in the scan, 89.6% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "nicaea-ii-787",
+    "title": "Second Council of Nicaea (787): the Decree on holy images and the canons",
+    "entryIds": [
+      "302",
+      "303",
+      "304",
+      "305",
+      "306",
+      "307",
+      "308"
+    ],
+    "issuer": "Second Council of Nicaea",
+    "genre": "Decree and canons",
+    "date": "0787-10-13",
+    "collection": "Nicaea II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3819.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n563",
+        "label": "The printed edition: Percival 1900, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the Decree of the seventh session (the creed abbreviated as Percival prints it) and the twenty-two canons with their titles; the Ancient Epitomes left out from Percival (1900), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 90.1% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Decree defines that images of Christ, the Mother of God, the angels and the saints are to be set up and given honour and veneration, not the worship due to God alone, because the honour paid to the image passes to its original. The twenty-two canons are disciplinary.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the Decree of the seventh session (the creed abbreviated as Percival prints it) and the twenty-two canons with their titles; the Ancient Epitomes left out",
+      "comparison": "all paragraphs found in the scan, 90.1% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "sardica-343",
+    "title": "Council of Serdica (343): canons, in the Greek and Latin versions",
+    "entryIds": [
+      "57b",
+      "57d",
+      "57b-2",
+      "57d-2",
+      "57e"
+    ],
+    "issuer": "Council of Serdica",
+    "genre": "Canons",
+    "date": "0343-01-01",
+    "collection": "Serdica",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3815.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n457",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the canons in both the Greek and the Latin versions as Percival prints them side by side, with the subscription; his introduction and the notes of Hefele, Van Espen and others left out, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (84.1% of four-word runs matching the OCR; the OCR of pp. 419–424 is partly illegible, and canons 5, 8 and 9 there, which scored low, were read against the page images and agree apart from New Advent’s modernized forms (ye → you)). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Serdica was called as a general council but the Eastern bishops withdrew. Its canons on the appeal of a deposed bishop to the bishop of Rome (Greek canons 3–5, Latin 3, 4 and 7) became a basis of Roman appellate jurisdiction, and in the West were long cited as canons of Nicaea. The date is 343 or 344; Percival discusses both.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the canons in both the Greek and the Latin versions as Percival prints them side by side, with the subscription; his introduction and the notes of Hefele, Van Espen and others left out",
+      "comparison": "84.1% of four-word runs matching the OCR; the OCR of pp. 419–424 is partly illegible, and canons 5, 8 and 9 there, which scored low, were read against the page images and agree apart from New Advent’s modernized forms (ye → you)"
+    }
+  },
+  {
+    "id": "constantinople-382-synodal",
+    "title": "Synod of Constantinople (382): letter to Pope Damasus and the Western bishops",
+    "entryIds": [],
+    "issuer": "Synod of Constantinople (382)",
+    "genre": "Synodal letter",
+    "date": "0382-01-01",
+    "collection": "Constantinople I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3809.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n230",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "none",
+    "translation": "English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 91.0% of four-word runs matching the OCR).",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The Eastern bishops, meeting again at Constantinople the year after the council, sent the Westerns a summary of their faith in the consubstantial Trinity and the Incarnation, and reported the ordinations of Nectarius, Flavian and Cyril. Chalcedon later read the Creed of 381 with this tradition.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter",
+      "comparison": "all paragraphs found in the scan, 91.0% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "african-code-scripture-grace",
+    "title": "Councils of Carthage (397, 418): the canon of Scripture and the canons on grace, from the African Code",
+    "entryIds": [
+      "92",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108"
+    ],
+    "issuer": "Councils of Carthage",
+    "genre": "Canons",
+    "date": "0418-05-01",
+    "collection": "Carthage",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3816.htm",
+        "label": "Percival’s translation (1900) of the Code of Canons of the African Church, as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n495",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of canon 24 of the African Code (the canon of Scripture, from Hippo 393 and Carthage 397) and canons 108–116 (the council of Carthage of 1 May 418 against Pelagius and Celestius, including the bracketed canon found only in some manuscripts), taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 91.4% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The canon of Scripture lists the books read as divine Scripture, the deuterocanonical books among them, and asks Rome to confirm it. The canons of 418 on original sin and grace were sent to Pope Zosimus, whose Tractoria confirmed the condemnation of Pelagianism; they were later received throughout the West.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "canon 24 of the African Code (the canon of Scripture, from Hippo 393 and Carthage 397) and canons 108–116 (the council of Carthage of 1 May 418 against Pelagius and Celestius, including the bracketed canon found only in some manuscripts)",
+      "comparison": "all paragraphs found in the scan, 91.4% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "justinian-origen-543",
+    "title": "Justinian, anathemas against Origen (543)",
+    "entryIds": [
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "208",
+      "209",
+      "210",
+      "211"
+    ],
+    "issuer": "Emperor Justinian, with Pope Vigilius’s assent",
+    "genre": "Anathemas",
+    "date": "0543-01-01",
+    "collection": "Constantinople II",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3812.htm",
+        "label": "Percival’s translation (1900), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/sevenecumenicalc00perc/page/n362",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1900 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the nine anathemas and the closing anathema to Origen, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 87.0% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Percival’s translation was published in 1900 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Justinian’s edict against Origen, issued with the agreement of Pope Vigilius and the patriarchs, condemns the pre-existence of souls and the final restoration of demons and the damned (apokatastasis). Denzinger places these anathemas under Vigilius.",
+    "completenessEvidence": {
+      "edition": "H. R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, 2nd series, XIV (1900)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the nine anathemas and the closing anathema to Origen",
+      "comparison": "all paragraphs found in the scan, 87.0% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "chalcedon-to-leo-451",
+    "title": "Council of Chalcedon, letter to Pope Leo (Repletum est gaudio, 451)",
+    "entryIds": [
+      "149",
+      "149-2"
+    ],
+    "issuer": "Council of Chalcedon",
+    "genre": "Synodal letter",
+    "date": "0451-11-01",
+    "collection": "Chalcedon",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3604098.htm",
+        "label": "Leo, Letter 98, tr. Feltoe (1895), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn12scha/page/n118",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1895 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the translator’s chapter headings, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the lowest (47%) is a chapter heading). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Feltoe’s translation was published in 1895 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council reports to Leo that he presided through his legates “as head over the members” and that the Tome was received. It asks him to confirm its canon on the see of Constantinople (canon 28), which Leo refused.",
+    "completenessEvidence": {
+      "edition": "C. L. Feltoe, Leo the Great, Letters and Sermons, Nicene and Post-Nicene Fathers, 2nd series, XII (1895)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the translator’s chapter headings",
+      "comparison": "all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the lowest (47%) is a chapter heading"
+    }
+  },
+  {
+    "id": "clement-corinthians",
+    "title": "Clement of Rome, First Letter to the Corinthians (c. 96)",
+    "entryIds": [
+      "41",
+      "42"
+    ],
+    "issuer": "Clement I",
+    "genre": "Letter",
+    "date": "0096-01-01",
+    "collection": "Clement I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/1010.htm",
+        "label": "1 Clement, tr. Keith (1896), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/antenicenefather0009unse_s0x0/page/n241",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1896 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, chapters 1–65, with the translator’s chapter headings, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 81.2% of four-word runs matching the OCR; the two below 60% are chapter headings). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Keith’s translation was published in 1896 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The church of Rome writes to the church of Corinth, which had deposed its presbyters, and asks that they be restored. Written in the name of the Roman church, it is traditionally ascribed to Clement; Denzinger takes from it the Roman see’s concern for another church as evidence of the primacy.",
+    "completenessEvidence": {
+      "edition": "John Keith, The First Epistle of Clement to the Corinthians, Ante-Nicene Fathers IX (1896)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, chapters 1–65, with the translator’s chapter headings",
+      "comparison": "all paragraphs found in the scan, 81.2% of four-word runs matching the OCR; the two below 60% are chapter headings"
+    }
+  },
+  {
+    "id": "cornelius-to-cyprian-251",
+    "title": "Cornelius I, letter to Cyprian on the return of the confessors (251)",
+    "entryIds": [
+      "44"
+    ],
+    "issuer": "Cornelius I",
+    "genre": "Letter",
+    "date": "0251-01-01",
+    "collection": "Cornelius I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/050645.htm",
+        "label": "Cyprian, Epistle 45 (Cornelius to Cyprian), tr. Wallis (1886), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/antenicenefather05robeuoft/page/n350",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1886 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the translator’s heading, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 92.1% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Wallis’s translation was published in 1886 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Cornelius tells Cyprian that the Roman confessors who had sided with Novatian have returned to the Church, and gives the words of their confession: one bishop in the Catholic Church. Denzinger cites it on the monarchical episcopate. Denzinger’s “epistle (6)” is Cornelius’s own numbering; it is Epistle 45 in the Ante-Nicene Fathers and 49 in Hartel.",
+    "completenessEvidence": {
+      "edition": "R. E. Wallis, The Epistles of Cyprian, Ante-Nicene Fathers V (1886), Epistle 45 (Ep. 49 in Hartel’s numbering)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the translator’s heading",
+      "comparison": "all paragraphs found in the scan, 92.1% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "cornelius-to-fabius-251",
+    "title": "Cornelius I, letter to Fabius of Antioch on Novatian (251)",
+    "entryIds": [
+      "45"
+    ],
+    "issuer": "Cornelius I",
+    "genre": "Letter",
+    "date": "0251-01-01",
+    "collection": "Cornelius I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/250106.htm",
+        "label": "Eusebius, Church History VI, tr. McGiffert (1890), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/cu31924031002102/page/n299",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1890 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of chapter 43 of book VI of Eusebius, in which the surviving extracts of the letter stand, with Eusebius’s own framing sentences, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 90.5% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "McGiffert’s translation was published in 1890 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The letter survives only in the extracts Eusebius quotes. Cornelius describes Novatian’s schism and lists the clergy of the Roman church: forty-six presbyters, seven deacons, seven subdeacons, forty-two acolytes and fifty-two exorcists, readers and doorkeepers. Denzinger cites it for the orders of the hierarchy.",
+    "completenessEvidence": {
+      "edition": "A. C. McGiffert, Eusebius, Church History, Nicene and Post-Nicene Fathers, 2nd series, I (1890), VI.43",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "chapter 43 of book VI of Eusebius, in which the surviving extracts of the letter stand, with Eusebius’s own framing sentences",
+      "comparison": "all paragraphs found in the scan, 90.5% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "stephen-baptism-256",
+    "title": "Stephen I on the baptism of heretics (256), in Cyprian’s letter to Pompey",
+    "entryIds": [
+      "46",
+      "47"
+    ],
+    "issuer": "Stephen I",
+    "genre": "Letter (fragment)",
+    "date": "0256-01-01",
+    "collection": "Stephen I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/050673.htm",
+        "label": "Cyprian, Epistle 73 to Pompey, tr. Wallis (1886), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/antenicenefather05robeuoft/page/n418",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1886 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole of Cyprian’s letter to Pompey, which quotes Stephen’s ruling and argues against it, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the one below 60% is the heading). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Wallis’s translation was published in 1886 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Stephen’s letter is lost. Its ruling, that those baptized by heretics are not to be baptized again but received by the imposition of hands, “let nothing be innovated beyond what has been handed down”, survives only as quoted by Cyprian, who rejects it. The text held here is Cyprian’s letter, not Stephen’s.",
+    "completenessEvidence": {
+      "edition": "R. E. Wallis, The Epistles of Cyprian, Ante-Nicene Fathers V (1886), Epistle 73 (Ep. 74 in Hartel’s numbering)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole of Cyprian’s letter to Pompey, which quotes Stephen’s ruling and argues against it",
+      "comparison": "all paragraphs found in the scan, 89.2% of four-word runs matching the OCR; the one below 60% is the heading"
+    }
+  },
+  {
+    "id": "dionysius-sabellians-260",
+    "title": "Dionysius of Rome, letter against the Sabellians and Tritheists (c. 260)",
+    "entryIds": [
+      "48",
+      "49",
+      "50",
+      "51"
+    ],
+    "issuer": "Dionysius",
+    "genre": "Letter (fragment)",
+    "date": "0260-01-01",
+    "collection": "Dionysius",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/2809.htm",
+        "label": "Athanasius, De decretis, tr. Newman and Robertson (1892), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn0004henr/page/n521",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1892 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of section 26 of Athanasius’s De decretis, which quotes the surviving fragment of the letter with Athanasius’s introduction, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (both paragraphs found in the scan, 86.9% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Newman and Robertson’s translation was published in 1892 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The fragment survives only in Athanasius. Dionysius rejects both the Sabellian confusion of the Persons and the division of the Godhead into three separate powers, and denies that the Son is a creature. It was written in the controversy over Dionysius of Alexandria.",
+    "completenessEvidence": {
+      "edition": "J. H. Newman and A. Robertson, Athanasius, De decretis 26, Nicene and Post-Nicene Fathers, 2nd series, IV (1892)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "section 26 of Athanasius’s De decretis, which quotes the surviving fragment of the letter with Athanasius’s introduction",
+      "comparison": "both paragraphs found in the scan, 86.9% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "julius-to-eusebians-341",
+    "title": "Julius I, letter to the Eusebians at Antioch (341)",
+    "entryIds": [
+      "57a"
+    ],
+    "issuer": "Julius I",
+    "genre": "Letter",
+    "date": "0341-01-01",
+    "collection": "Julius I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/28081.htm",
+        "label": "Athanasius, Apologia contra Arianos, tr. Atkinson and Robertson (1892), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn0004henr/page/n407",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1892 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter as Athanasius preserves it (Apologia 21–35), with the translator’s chapter heading and Athanasius’s closing sentence, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 86.2% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Atkinson and Robertson’s translation was published in 1892 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Writing for the Roman synod of 341, Julius rebukes the Eastern bishops who had deposed Athanasius and Marcellus without referring the matter to Rome: “are you ignorant that the custom has been for word to be written first to us, and then for a just sentence to be passed from this place?”",
+    "completenessEvidence": {
+      "edition": "M. Atkinson and A. Robertson, Athanasius, Apologia contra Arianos 21–35, Nicene and Post-Nicene Fathers, 2nd series, IV (1892)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter as Athanasius preserves it (Apologia 21–35), with the translator’s chapter heading and Athanasius’s closing sentence",
+      "comparison": "all paragraphs found in the scan, 86.2% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "leo-to-theodore-452",
+    "title": "Leo I, letter to Theodore of Forum Julii (Sollicitudinis quidem tuae, 452)",
+    "entryIds": [
+      "146",
+      "147"
+    ],
+    "issuer": "Leo I",
+    "genre": "Letter",
+    "date": "0452-06-11",
+    "collection": "Leo I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/3604108.htm",
+        "label": "Leo, Letter 108, tr. Feltoe (1895), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn12scha/page/n125",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1895 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the translator’s chapter summaries, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 88.8% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Feltoe’s translation was published in 1895 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Leo answers a bishop’s question on penitents who fall ill before reconciliation: the remedy of penance is given through the prayers of the priests, and those who ask for it, even at the end, are not to be refused. Denzinger cites it on the sacrament of penance.",
+    "completenessEvidence": {
+      "edition": "C. L. Feltoe, Leo the Great, Letters and Sermons, Nicene and Post-Nicene Fathers, 2nd series, XII (1895), Letter 108",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the translator’s chapter summaries",
+      "comparison": "all paragraphs found in the scan, 88.8% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "gregory-to-eulogius-600",
+    "title": "Gregory I, letter to Eulogius of Alexandria on the Agnoetae (Sicut aqua frigida, 600)",
+    "entryIds": [
+      "248"
+    ],
+    "issuer": "Gregory I",
+    "genre": "Letter",
+    "date": "0600-08-01",
+    "collection": "Gregory I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/360210039.htm",
+        "label": "Gregory, Register X.39, tr. Barmby (1898), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn13schaff/page/n63",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1898 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 86.6% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Barmby’s translation was published in 1898 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Gregory agrees with Eulogius against the Agnoetae, who held that Christ in his human nature did not know the day of judgement: he knew it in his humanity, but not from his humanity.",
+    "completenessEvidence": {
+      "edition": "J. Barmby, Gregory the Great, Register of Epistles X.39, Nicene and Post-Nicene Fathers, 2nd series, XIII (1898)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter",
+      "comparison": "all paragraphs found in the scan, 86.6% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "gregory-to-quiricus-601",
+    "title": "Gregory I, letter to Quiricus and the bishops of Hiberia (Quia caritati, 601)",
+    "entryIds": [
+      "249",
+      "250",
+      "250*"
+    ],
+    "issuer": "Gregory I",
+    "genre": "Letter",
+    "date": "0601-06-22",
+    "collection": "Gregory I",
+    "sourceLinks": [
+      {
+        "url": "https://www.newadvent.org/fathers/360211067.htm",
+        "label": "Gregory, Register XI.67, tr. Barmby (1898), as transcribed by New Advent",
+        "language": "en",
+        "scope": "full-document"
+      },
+      {
+        "url": "https://archive.org/details/selectlibraryofn13schaff/page/n98",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete English of the 1898 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete English of the whole letter, with the dating note of the manuscripts, taken from New Advent and compared paragraph by paragraph with the scan of the printed volume (all paragraphs found in the scan, 89.1% of four-word runs matching the OCR). The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Barmby’s translation was published in 1898 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Gregory rules on the reception of Nestorians and other heretics: those baptized in the name of the Trinity are received by anointing, the imposition of hands or profession of faith, not rebaptized. He also teaches that the Word was not first conceived and later united to the flesh. Denzinger, following older editions, gives the addressees as the bishops of Spain; they were the bishops of Hiberia in the Caucasus.",
+    "completenessEvidence": {
+      "edition": "J. Barmby, Gregory the Great, Register of Epistles XI.67, Nicene and Post-Nicene Fathers, 2nd series, XIII (1898)",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the dating note of the manuscripts",
+      "comparison": "all paragraphs found in the scan, 89.1% of four-word runs matching the OCR"
+    }
+  },
+  {
+    "id": "athanasian-creed",
+    "title": "The Athanasian Creed (Quicunque vult)",
+    "entryIds": [
+      "39",
+      "40"
+    ],
+    "issuer": "Unknown (Western, 5th–6th century)",
+    "genre": "Creed",
+    "date": "0500-01-01",
+    "collection": "Creeds",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/creedschristendo02scha/page/n79",
+        "label": "The printed edition, scan",
+        "language": "en",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; complete Latin and English of the 1877 edition in the Source Library",
+    "textVerification": "The Source Library holds the complete Latin and English of the whole creed, 44 verses, as Schaff prints them on facing pages, with his verse numbers and bracketed variants (his italics and notes are not kept). Transcribed by hand from the Internet Archive scan and checked word by word against its OCR; every difference was an OCR misreading of the italic or old type, and doubtful readings were read against the page images. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Schaff’s edition was published in 1877 and is in the public domain in the United States; the text is shown whole in the Source Library.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The creed bears Athanasius’s name but is a Latin text of the West, probably from southern Gaul in the late fifth or sixth century. It sets out the doctrine of the Trinity and the Incarnation and was received into the liturgy and the creeds of the Church.",
+    "completenessEvidence": {
+      "edition": "Philip Schaff, The Creeds of Christendom, II (New York, 1877), pp. 66–70: the Latin text and the old English translation revised",
+      "reviewer": "Claude (AI assistant), automated comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole creed, 44 verses, in Latin and English on facing pages, with Schaff’s verse numbers and bracketed variants",
+      "comparison": "transcribed by hand from the scan and checked word by word against its OCR, every difference being an OCR misreading of the italic or old type; doubtful readings were read against the page images. Matching runs: English 75.8%, Latin 42.5%, low because the Latin is set in italic, which the OCR reads badly"
+    }
+  },
+  {
+    "id": "elvira",
+    "title": "Council of Elvira (c. 300–306): the 81 canons",
+    "entryIds": [
+      "52a",
+      "52b",
+      "52c",
+      "52d",
+      "52e"
+    ],
+    "issuer": "Council of Elvira",
+    "genre": "Canons",
+    "date": "0305-05-15",
+    "collection": "Elvira",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n158",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the council’s heading, the list of bishops and presbyters, and all 81 canons with their rubrics, as the Spanish collection prints them, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (74% of the words align with the OCR, which is poor here: two columns run together and many letters are misread; every difference was reviewed, and readings in doubt were checked against the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The earliest Spanish council whose canons survive, held at Elvira near Granada in the first years of the fourth century; the heading’s link to Nicaea is a later tradition. Its canons fix long penances, some lasting to death, for idolatry, adultery and other grave sins. Canon 33 requires bishops, presbyters and deacons to abstain from their wives, the earliest such law. Canon 36 forbids pictures on church walls, and canons 38 and 77 deal with baptism by lay people and deacons.",
+    "completenessEvidence": {
+      "edition": "Concilium Eliberitanum, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 301–310",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the council’s heading, the list of bishops and presbyters, and all 81 canons with their rubrics, as the Spanish collection prints them",
+      "comparison": "74% of the words align with the OCR, which is poor here: two columns run together and many letters are misread; every difference was reviewed, and readings in doubt were checked against the page images"
+    }
+  },
+  {
+    "id": "arles-314",
+    "title": "First Council of Arles (314): letter to Silvester and the 22 canons",
+    "entryIds": [
+      "53*",
+      "53"
+    ],
+    "issuer": "Council of Arles",
+    "genre": "Canons",
+    "date": "0314-08-01",
+    "collection": "Arles I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n126",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the opening of the synod’s letter to Pope Silvester, and the 22 canons with their rubrics, as the Spanish collection prints them; the list of those present, which the editor moved here from the manuscripts of Arles II, is left out, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (85% of the words align with the OCR; every difference was reviewed, and the letter’s opening was checked against the page image). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Constantine called the bishops of the West to Arles in 314 to hear the Donatist appeal against Caecilian of Carthage. They reported their decisions to Pope Silvester and asked him to make them known. The canons deal with the date of Easter, Christians in the army, the theatre and public office, clergy who betrayed the Scriptures in the persecution, and the reception of those baptized by heretics. In canon 8 the Spanish collection reads “De Arianis” where other editions read “De Afris”. The rule that one baptized in the name of the Trinity is received by the laying on of hands, not rebaptized, is the passage Denzinger cites (53).",
+    "completenessEvidence": {
+      "edition": "Concilium Arelatense primum, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 237–240",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the opening of the synod’s letter to Pope Silvester, and the 22 canons with their rubrics, as the Spanish collection prints them; the list of those present, which the editor moved here from the manuscripts of Arles II, is left out",
+      "comparison": "85% of the words align with the OCR; every difference was reviewed, and the letter’s opening was checked against the page image"
+    }
+  },
+  {
+    "id": "tome-of-damasus",
+    "title": "Tome of Damasus (Roman synod, c. 377–382): anathemas sent to Paulinus of Antioch",
+    "entryIds": [
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82"
+    ],
+    "issuer": "Damasus I",
+    "genre": "Synodal letter (anathemas)",
+    "date": "0382-01-01",
+    "collection": "Damasus I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n321",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter as the Spanish collection gives it, in its three chapters: the anathemas against the heresies on the Trinity and the Incarnation, the chapter on the unity of the Trinity, and the canon on bishops who move from see to see, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (90% of the words align with the OCR; every difference was reviewed, and the doubtful readings (patiatur, Dominum Spiritum, facturum, habuerit) were checked against the page images and kept as printed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "A Roman synod under Damasus condemned the Trinitarian and Christological errors of the day: Sabellius, Arius and Eunomius, the Macedonians, Photinus and Apollinaris. Damasus sent the anathemas to Paulinus of Antioch as the faith to which those seeking his communion must subscribe. The Spanish collection, followed here, places the canon on bishops who move between sees after the anathemas; Denzinger gives it as the ninth. Its date is disputed, between 377 and 382.",
+    "completenessEvidence": {
+      "edition": "Damasus, second letter to Paulinus of Antioch (the Tome of Damasus), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 627–630",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter as the Spanish collection gives it, in its three chapters: the anathemas against the heresies on the Trinity and the Incarnation, the chapter on the unity of the Trinity, and the canon on bishops who move from see to see",
+      "comparison": "90% of the words align with the OCR; every difference was reviewed, and the doubtful readings (patiatur, Dominum Spiritum, facturum, habuerit) were checked against the page images and kept as printed"
+    }
+  },
+  {
+    "id": "siricius-to-himerius-385",
+    "title": "Siricius, letter to Himerius of Tarragona (Directa ad decessorem, 385)",
+    "entryIds": [
+      "87",
+      "88",
+      "88a",
+      "88*",
+      "89",
+      "90"
+    ],
+    "issuer": "Siricius",
+    "genre": "Decretal letter",
+    "date": "0385-02-11",
+    "collection": "Siricius",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n322",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the fifteen chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (80% of the words align with the OCR; every difference was reviewed, and readings in doubt (maturae aetatis) were checked against the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The oldest papal decretal that survives whole. Himerius had written to Damasus, and Siricius, newly elected, answers point by point with the authority of the Apostolic See, in which, he says, Peter bears the burdens of all. He forbids rebaptizing Arians, who are received by the laying on of hands. Baptism is kept to Easter and Pentecost, except for infants and those in danger. He requires continence of bishops, presbyters and deacons, and sets the ages and stages by which clerics rise. Himerius is to send the rulings to all the bishops of Spain.",
+    "completenessEvidence": {
+      "edition": "Siricius, letter to Himerius of Tarragona (Directa ad decessorem), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 629–638",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the fifteen chapter headings of the Spanish collection",
+      "comparison": "80% of the words align with the OCR; every difference was reviewed, and readings in doubt (maturae aetatis) were checked against the page images"
+    }
+  },
+  {
+    "id": "innocent-to-decentius-416",
+    "title": "Innocent I, letter to Decentius of Gubbio (Si instituta ecclesiastica, 416)",
+    "entryIds": [
+      "98",
+      "99"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0416-03-19",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n327",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the eight chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (88% of the words align with the OCR; every difference was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Decentius had asked how the Roman Church kept certain rites. Innocent holds that the churches of the West, founded by Peter or his successors, must follow Roman custom. He answers on the place of the kiss of peace and of the reading of names in the Mass, and on confirmation, which belongs to the bishop alone. He also answers on the Saturday fast, the fermentum, the possessed, and the reconciliation of penitents on Maundy Thursday. On the anointing of the sick in the Letter of James, he says that presbyters and also the bishop may anoint, that the oil is to be blessed by the bishop, and that it may not be given to penitents, “because it is a kind of sacrament”.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter to Decentius of Gubbio (Si instituta ecclesiastica), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 639–643",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the eight chapter headings of the Spanish collection",
+      "comparison": "88% of the words align with the OCR; every difference was reviewed"
+    }
+  },
+  {
+    "id": "innocent-to-victricius-404",
+    "title": "Innocent I, letter to Victricius of Rouen (Etsi tibi, 404)",
+    "entryIds": [
+      "94"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0404-02-15",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n329",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the thirteen chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (86% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page image). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Victricius had asked for the norm of the Roman Church, and Innocent sends him a book of rules. A bishop is not to be ordained without the metropolitan, nor by one bishop alone. Disputes among clerics go to the bishops of the province, and major cases are referred to the Apostolic See after their judgement, as ancient custom requires. The letter excludes from the clergy those who served as soldiers after baptism, who married a widow, or who married twice, even if the first marriage was before baptism. Converts from the Novatians are received by the laying on of hands without rebaptism. Priests and levites are to keep continence, monks made clerics keep their purpose, and curials are not to be ordained. Consecrated virgins who marry are admitted to penance only after the man's death; virgins who had promised but were not yet veiled may do penance after a time.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter to Victricius of Rouen (Etsi tibi), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 644–648",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the thirteen chapter headings of the Spanish collection",
+      "comparison": "84% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page image"
+    }
+  },
+  {
+    "id": "innocent-to-exuperius-405",
+    "title": "Innocent I, letter to Exuperius of Toulouse (Consulenti tibi, 405)",
+    "entryIds": [
+      "95",
+      "95*",
+      "96"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0405-02-20",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n331",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the greeting to the date, with the seven chapter headings of the Spanish collection, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (78% of the words align with the OCR, which runs the two columns of the last page together; every difference was reviewed against the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Exuperius had sent Innocent a list of questions. Deacons and presbyters shown to be incontinent are to be removed, as Siricius had ruled; those who never received Siricius's letter keep their rank but may not rise. Those who lived in incontinence after baptism and ask for penance at death now receive communion with it, as a viaticum, where the older and harsher custom gave penance only. Officials who used torture or the death penalty after baptism are not condemned. Adultery is condemned equally in both sexes, and those who remarry after divorce while the spouse lives are adulterers. The letter ends with the list of the books received in the canon of Scripture and condemns the apocrypha under the names of Matthias, James, Peter and John, Andrew and Thomas.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter to Exuperius of Toulouse (Consulenti tibi), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1821), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 648–652",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the greeting to the date, with the seven chapter headings of the Spanish collection",
+      "comparison": "75% of the words line up in order with the OCR, which runs the two columns of the last page together; every difference was reviewed against the page images"
+    }
+  },
+  {
+    "id": "zosimus-quamvis-patrum-418",
+    "title": "Zosimus, letter to the African bishops (Quamvis Patrum traditio, 418)",
+    "entryIds": [
+      "109"
+    ],
+    "issuer": "Zosimus",
+    "genre": "Decretal letter",
+    "date": "0418-03-21",
+    "collection": "Zosimus",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu20mign/page/n339",
+        "label": "Migne, Patrologia Latina 20 (1845), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 20 (1845) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, with the editor’s summary heading, from the greeting to the note of receipt, transcribed for this site from the scan of Migne, Patrologia Latina 20 (1845): the OCR corrected by hand and compared with it word by word (transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 20 (1845) was published in 1845 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The African council had protested that Zosimus had believed Caelestius too readily. Zosimus first sets out the authority of the Apostolic See: received from Peter, to whom Christ gave the power to bind and loose, it is such that no one may review its judgement. Even so, he says, he decided nothing without informing them; he had only wished to deliberate with them about a man who claimed to be innocent. He assures them that he has changed nothing in the case since their letter, and that everything remains as it stood under Innocent.",
+    "completenessEvidence": {
+      "edition": "Zosimus, letter XII to the African bishops (Quamvis Patrum traditio), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 20 (Paris, 1845), cols. 676–678",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the editor’s summary heading, from the greeting to the note of receipt",
+      "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
+    }
+  },
+  {
+    "id": "boniface-retro-maioribus-422",
+    "title": "Boniface I, letter to Rufus of Thessalonica (Retro maioribus tuis, 422)",
+    "entryIds": [
+      "110"
+    ],
+    "issuer": "Boniface I",
+    "genre": "Decretal letter",
+    "date": "0422-03-11",
+    "collection": "Boniface I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu20mign/page/n388",
+        "label": "Migne, Patrologia Latina 20 (1845), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 20 (1845) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, with the editor’s summary heading, from the greeting to the date, transcribed for this site from the scan of Migne, Patrologia Latina 20 (1845): the OCR corrected by hand and compared with it word by word (transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 20 (1845) was published in 1845 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Boniface writes to Rufus, bishop of Thessalonica and vicar of the Apostolic See in Illyricum, against bishops in Thessaly who were holding a synod without him. Peter, he says, entrusted the care of those provinces to the church of Thessalonica, and Peter himself will defend the privilege of his see. He has told the synod that it may not meet without Rufus and may not reopen the case of Perigenes of Corinth, “for it has never been lawful to treat again of what has once been decided by the Apostolic See”. He asks Rufus to hear the complaint of the bishop of Perrhoea and refer it to Rome, removes three bishops from communion, and deprives another of his office.",
+    "completenessEvidence": {
+      "edition": "Boniface I, letter XIII to Rufus of Thessalonica (Retro majoribus tuis), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 20 (Paris, 1845), cols. 774–777",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the editor’s summary heading, from the greeting to the date",
+      "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
+    }
+  },
+  {
+    "id": "innocent-in-requirendis-417",
+    "title": "Innocent I, letter to the council of Carthage (In requirendis, 417)",
+    "entryIds": [
+      "100",
+      "100*"
+    ],
+    "issuer": "Innocent I",
+    "genre": "Decretal letter",
+    "date": "0417-01-27",
+    "collection": "Innocent I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu20mign/page/n291",
+        "label": "Migne, Patrologia Latina 20 (1845), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 20 (1845) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, with the editor’s summary heading, from the greeting with the names of the bishops to the date, transcribed for this site from the scan of Migne, Patrologia Latina 20 (1845): the OCR corrected by hand and compared with it word by word (transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 20 (1845) was published in 1845 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "The council of Carthage of 416 had condemned Pelagius and Caelestius and referred its judgement to Rome. Innocent praises the bishops for doing so: the Fathers decreed that whatever is done even in distant provinces is not to be considered finished until it reaches the knowledge of the Apostolic See, from which the other churches take their teaching as waters from their source. He argues that man needs the help of God's grace every day, not only free will received at birth; David prays for God's help throughout the Psalms, and Adam, having misused his freedom, would have lain in ruin had Christ not raised him. Those who deny the need of grace are enemies of the catholic faith and are cut off from communion, but may be received back if they repent.",
+    "completenessEvidence": {
+      "edition": "Innocent I, letter XXIX to the council of Carthage (In requirendis), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 20 (Paris, 1845), cols. 582–588",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, with the editor’s summary heading, from the greeting with the names of the bishops to the date",
+      "comparison": "transcribed from the page images; the OCR of this volume is poor, and every difference from it was reviewed"
+    }
+  },
+  {
+    "id": "toledo-xi-675",
+    "title": "Eleventh council of Toledo (675): the creed",
+    "entryIds": [
+      "275",
+      "276",
+      "277",
+      "278",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287"
+    ],
+    "issuer": "Eleventh council of Toledo",
+    "genre": "Creed",
+    "date": "0675-11-07",
+    "collection": "Councils of Toledo",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n233",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the council's preface and the whole creed with its closing sentence; the sixteen disciplinary canons and the signatures that follow are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "A provincial council of seventeen bishops, the first held in Toledo for eighteen years, opens with a long confession of faith which its president read on the first day and each bishop repeated on the third. The creed sets out the Trinity: the Father unbegotten and the fount of the Godhead, the Son begotten of his substance and equal to him, the Holy Spirit proceeding from both; one substance in three persons, distinguished only by their relations. It then sets out the incarnation of the Son alone, one person in two natures, born of the virgin Mary; his death, resurrection and ascension; the resurrection of this same flesh; the judgement; one baptism; and the Church's reign with Christ. The creed was widely copied and later served as a standard statement of Trinitarian doctrine.",
+    "completenessEvidence": {
+      "edition": "Eleventh council of Toledo (675), preface and creed, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 451–458",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the council's preface and the whole creed with its closing sentence; the sixteen disciplinary canons and the signatures that follow are not included",
+      "comparison": "85% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
+  },
+  {
+    "id": "braga-i-561",
+    "title": "First council of Braga (561): chapters against the Priscillianists",
+    "entryIds": [
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245"
+    ],
+    "issuer": "First council of Braga",
+    "genre": "Canons",
+    "date": "0561-05-01",
+    "collection": "Braga I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n288",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the opening speeches and the seventeen chapters against the Priscillianists; Lucretius' following address and the twenty-two disciplinary canons are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (83% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Eight bishops of the Suevic kingdom in Galicia, meeting at Braga under its metropolitan Lucretius, first took up the faith. Lucretius recalled that Pope Leo I had written against Priscillianism through the notary Turibius, and that the Spanish bishops had then drawn up a rule of faith with chapters; it was read out but not copied into the acts. The council then restated its condemnation in seventeen anathemas of its own: against Sabellian and Gnostic teaching on the Trinity, against denying the Son's pre-existence or the reality of his birth, against teaching that souls are of God's substance or fell from heaven, that the devil is an uncreated principle of evil or the maker of creatures and weather, astral fatalism, the condemnation of marriage and of meat, and the reading of Priscillianist apocrypha.",
+    "completenessEvidence": {
+      "edition": "First council of Braga (561), opening acts and the seventeen chapters against the Priscillianists, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 561–564",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the opening speeches and the seventeen chapters against the Priscillianists; Lucretius' following address and the twenty-two disciplinary canons are not included",
+      "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
+  },
+  {
+    "id": "toledo-xv-688",
+    "title": "Fifteenth council of Toledo (688): the defence of the Response on will and the three substances",
+    "entryIds": [
+      "294",
+      "295"
+    ],
+    "issuer": "Fifteenth council of Toledo",
+    "genre": "Synodal acts",
+    "date": "0688-05-11",
+    "collection": "Councils of Toledo",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n262",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the Nicene–Constantinopolitan creed recited by the council and its defence of the Response sent to Rome, chapter by chapter; the king's opening tome, the second part of the acts on his oaths, and the signatures are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (73% of the words line up in order with the OCR, whose two columns are often run together; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Pope Benedict II had sent word by mouth that two chapters of the Response which Julian of Toledo had written for the Spanish Church in support of the Third Council of Constantinople were carelessly put: that will begot will, as wisdom wisdom, and that there are three substances in Christ. The council, under Julian, answers both. Will from will is said of the divine essence, in which to be, to will and to be wise are one, and not by the analogy of mind, word and will, which divides among the persons what belongs to all; Athanasius and Augustine are cited. Three substances means the Word together with the soul and body of the man he assumed; Scripture often names the whole man by one part, but naming both is the safer confession against Apollinaris and the Manichees, as Cyril, Augustine and Isidore of Seville taught. The council closes by professing the faith of Chalcedon and anathematising any who resist it.",
+    "completenessEvidence": {
+      "edition": "Fifteenth council of Toledo (688), the heading and the first part of the acts (the confession of faith and the defence of Julian of Toledo's Response), in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 509–520",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the Nicene–Constantinopolitan creed recited by the council and its defence of the Response sent to Rome, chapter by chapter; the king's opening tome, the second part of the acts on his oaths, and the signatures are not included",
+      "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
+  },
+  {
+    "id": "toledo-xvi-693",
+    "title": "Sixteenth council of Toledo (693): the creed",
+    "entryIds": [
+      "296"
+    ],
+    "issuer": "Sixteenth council of Toledo",
+    "genre": "Creed",
+    "date": "0693-05-02",
+    "collection": "Councils of Toledo",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu0084mign/page/n271",
+        "label": "Migne, Patrologia Latina 84 (1850), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 84 (1850) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the heading, the council's reply to the king's tome and its whole confession of faith, ending with the sentence that turns to the canons; the opening narrative, the king's tome, the thirteen canons and the signatures are not included, transcribed for this site from the scan of Migne, Patrologia Latina 84 (1850): the OCR corrected by hand and compared with it word by word (83% of the words line up in order with the OCR; every difference was reviewed, and doubtful words were read on the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 84 (1850) was published in 1850 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Opening its sessions in Toledo under King Egica, the council answers his call to watchfulness by first professing the faith in a long creed. It sets out the Trinity, the Father the fount of the Godhead, the Son his full image, the Spirit proceeding from both without beginning, one God in substance and three persons in relation, the Spirit named the Gift because he is given by the Father and the Son. It then confesses that the Son alone took flesh of the ever-virgin Mary, with two wills, divine and human, and restates the teaching of the Fifteenth Council that will, like wisdom and essence, is said of God substantially, so that the Father who is will begot the Son who is will. It ends with Christ's passion, descent, resurrection and coming in judgement, the resurrection of this same flesh, and the Church outside which, and against the councils, there is no salvation.",
+    "completenessEvidence": {
+      "edition": "Sixteenth council of Toledo (693), the heading and the council's confession of faith, in the Collectio canonum Ecclesiae Hispanae (ed. F. A. González, 1808), reprinted in Migne, Patrologia Latina 84 (Paris, 1850), cols. 527–536",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the heading, the council's reply to the king's tome and its whole confession of faith, ending with the sentence that turns to the canons; the opening narrative, the king's tome, the thirteen canons and the signatures are not included",
+      "comparison": "87% of the words align with the OCR; every difference was reviewed, and doubtful words were read on the page images"
+    }
+  },
+  {
+    "id": "celestine-cuperemus-428",
+    "title": "Celestine I, Cuperemus quidem (428), to the bishops of Vienne and Narbonne",
+    "entryIds": [
+      "111"
+    ],
+    "issuer": "Celestine I",
+    "genre": "Decretal letter",
+    "date": "0428-07-26",
+    "collection": "Celestine I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecursu50hammuoft/page/n220",
+        "label": "Migne, Patrologia Latina 50 (1846), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 50 (1846) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the address to the date, transcribed for this site from the scan of Migne, Patrologia Latina 50 (1846): read from the page images and compared word by word with the OCR, which is poor (68% of the words line up in order with it). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 50 (1846) was published in 1846 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Celestine writes to the bishops of southern Gaul about abuses reported to Rome. Some bishops who came from the monasteries wear the philosopher's cloak and girdle, taking the Gospel by the letter; clergy are to be distinguished from the people by teaching and life, not dress. Penance must not be refused to the dying who ask for it: conversion is weighed by the heart, not the hour, as the penitent thief shows. Laymen are not to be made bishops without passing through the lower orders, and Daniel, a man under grave charges who was ordained while summoned to Rome, is suspended. Each province is to keep to its own metropolitan, no bishop is to be imposed on an unwilling clergy and people or brought in from outside while worthy local clergy exist, and men twice married or married to widows are not to be ordained.",
+    "completenessEvidence": {
+      "edition": "Celestine I, letter IV to the bishops of the provinces of Vienne and Narbonne (Cuperemus quidem), in Coustant’s edition of the papal letters as reprinted in Migne, Patrologia Latina 50 (Paris, 1846), cols. 429–436",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the address to the date",
+      "comparison": "71% of the words line up in order with the OCR, which is poor; the text was read from the page images"
+    }
+  },
+  {
+    "id": "indiculus-gratia",
+    "title": "Indiculus on grace (Praeteritorum sedis apostolicae episcoporum auctoritates), c. 435–442",
+    "entryIds": [
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "141",
+      "142"
+    ],
+    "issuer": "Holy See (compiled at Rome, probably by Prosper of Aquitaine)",
+    "genre": "Doctrinal collection",
+    "date": null,
+    "collection": "Celestine I",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/patrologiaecur51mign/page/n106",
+        "label": "Migne, Patrologia Latina 51 (1861), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Migne, Patrologia Latina 51 (1861) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole Indiculus, from the preface to the tenth chapter, transcribed for this site from the scan of Migne, Patrologia Latina 51 (1861): the OCR corrected by hand and compared with it word by word (51% of the words line up in order with the OCR, which is poor and runs the notes into the text; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Migne, Patrologia Latina 51 (1861) was published in 1861 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "A short index of the authorities of the Roman see on grace, compiled against those who condemned Pelagius and Caelestius yet still attacked Augustine's teaching. It gathers sayings of Innocent I and Zosimus and three canons of the council of Carthage of 418, which Rome had made its own: all men lost their innocence in Adam and none rises except by grace; no one is good of himself; even the baptized need daily help to persevere; every holy thought and good movement of the will is from God; grace does not only forgive sins but helps us not to commit them and to love and do what we know. It adds the argument from the Church's prayers, that the law of praying establishes the law of believing, and from the exorcisms of baptism. Grace does not take away free choice but frees it, and God wills his gifts to be our merits. The deeper questions argued by Augustine's defenders are neither despised nor required.",
+    "completenessEvidence": {
+      "edition": "Indiculus (Praeteritorum sedis apostolicae episcoporum auctoritates de gratia Dei et libero voluntatis arbitrio), printed among the works of Prosper of Aquitaine in Migne, Patrologia Latina 51 (Paris, 1861), cols. 205–212",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole Indiculus, from the preface to the tenth chapter",
+      "comparison": "51% of the words line up in order with the OCR, which is poor and runs the notes into the text; the text was read from the page images"
+    }
+  },
+  {
+    "id": "orange-ii-529",
+    "title": "Second Council of Orange (529), on grace and free choice",
+    "entryIds": [
+      "173b",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "180",
+      "181",
+      "182",
+      "183",
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199"
+    ],
+    "issuer": "Council of Orange II (Caesarius of Arles), confirmed by Boniface II",
+    "genre": "Council canons",
+    "date": "0529-07-03",
+    "collection": "Orange II",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/sacrorumconcilio0008joan/page/n354",
+        "label": "Mansi, Sacrorum conciliorum collectio 8 (1762), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Mansi, Sacrorum conciliorum collectio 8 (1762) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole council, from the preface through the twenty-five chapters and the conclusion to the signatures, transcribed for this site from the scan of Mansi, Sacrorum conciliorum collectio 8 (1762): the OCR corrected by hand and compared with it word by word (54% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Mansi, Sacrorum conciliorum collectio 8 (1762) was published in 1762 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Fourteen bishops of southern Gaul under Caesarius of Arles, meeting at Orange for the dedication of a basilica built by the prefect Liberius, set out chapters sent from Rome against what was later called Semi-Pelagianism. Adam's sin harmed the whole man, body and soul, and passed to his descendants as sin, not only as death. Grace is not given in answer to prayer, but makes us pray; the very beginning of faith and the will to be cleansed come from the Holy Spirit, not from nature; no one can think or choose any saving good, or consent to the Gospel, without his illumination. The later chapters, taken mostly from Augustine through Prosper, teach that every good work is God's gift and that no merit precedes grace. The conclusion holds that free choice was so weakened that no one can love or believe in God as he ought unless grace comes first; that the baptized can, with Christ's help, fulfil what belongs to salvation; and it anathematizes anyone who holds that some are predestined to evil. Lay notables, led by Liberius, also sign.",
+    "completenessEvidence": {
+      "edition": "Second Council of Orange (Concilium Arausicanum II), in Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 8 (Florence, 1762), cols. 711–720",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole council, from the preface through the twenty-five chapters and the conclusion to the signatures",
+      "comparison": "54% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
+    }
+  },
+  {
+    "id": "boniface-ii-per-filium-531",
+    "title": "Boniface II, Per filium nostrum (531), to Caesarius of Arles, confirming Orange II",
+    "entryIds": [
+      "200a",
+      "200b"
+    ],
+    "issuer": "Boniface II",
+    "genre": "Papal letter",
+    "date": "0531-01-25",
+    "collection": "Boniface II",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/sacrorumconcilio0008joan/page/n366",
+        "label": "Mansi, Sacrorum conciliorum collectio 8 (1762), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Mansi, Sacrorum conciliorum collectio 8 (1762) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the address to the date, transcribed for this site from the scan of Mansi, Sacrorum conciliorum collectio 8 (1762): the OCR corrected by hand and compared with it word by word (56% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Mansi, Sacrorum conciliorum collectio 8 (1762) was published in 1762 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Caesarius had asked Pope Felix IV to confirm the decisions on grace reached with the bishops of Gaul; his letter reached Felix's successor. Boniface answers that some bishops of Gaul hold that all other goods come from grace but that faith itself belongs to nature. Augustine and the earlier popes have settled the question, so he does not argue it at length. Faith, like every good, comes from grace: the divine mercy goes before us while we are still unwilling, so that we may will, is with us when we will, and follows us so that we persevere. He approves Caesarius's confession as agreeing with the Catholic rules of the Fathers. Those who ascribe to grace the goods that follow faith must ascribe faith to grace too, since nothing is good without faith. The letter is dated in the consulship of Lampadius and Orestes (530); since Boniface became pope only in the autumn of that year, Sirmond and Denzinger take it as 25 January 531.",
+    "completenessEvidence": {
+      "edition": "Boniface II, letter II to Caesarius of Arles (Per filium nostrum), in Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 8 (Florence, 1762), cols. 735–738",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the address to the date",
+      "comparison": "56% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
+    }
+  },
+  {
+    "id": "hormisdas-sicut-rationi-520",
+    "title": "Hormisdas, Sicut rationi (520), to Bishop Possessor",
+    "entryIds": [
+      "173a"
+    ],
+    "issuer": "Hormisdas",
+    "genre": "Papal letter",
+    "date": "0520-08-13",
+    "collection": "Hormisdas",
+    "sourceLinks": [
+      {
+        "url": "https://archive.org/details/sacrorumconcilio0008joan/page/n262",
+        "label": "Mansi, Sacrorum conciliorum collectio 8 (1762), scan",
+        "language": "la",
+        "scope": "source-page"
+      }
+    ],
+    "coverage": "excerpts",
+    "translation": "Denzinger English selection; the complete Latin of Mansi, Sacrorum conciliorum collectio 8 (1762) in the Source Library, with an English translation made for this site (not yet reviewed)",
+    "textVerification": "The Source Library holds the complete Latin of the whole letter, from the heading to the date, transcribed for this site from the scan of Mansi, Sacrorum conciliorum collectio 8 (1762): the OCR corrected by hand and compared with it word by word (55% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images). The English beside it is a new translation made for this site and not yet reviewed by an editor. The collection’s own entries remain Denzinger’s excerpts.",
+    "rights": "Mansi, Sacrorum conciliorum collectio 8 (1762) was published in 1762 and is in the public domain in the United States; the Latin is shown whole in the Source Library. The English translation was made for this site.",
+    "review": {
+      "status": "source-record-checked",
+      "date": "2026-12-03",
+      "note": "Scope, edition and scan comparison recorded; editor review of the transcription and of the translation pending. This does not grade the texts doctrinally."
+    },
+    "summary": "Possessor, an African bishop in Constantinople, had asked about the books of Faustus of Riez, which the Scythian monks were attacking. Hormisdas first describes these monks, who had spent almost a year in Rome stirring up quarrels and crowds and had been expelled as heretics, and warns Possessor against them. On Faustus he answers that neither he nor any writer not received among the authorities of the Fathers can create doubt or bind the faithful: what agrees with right faith is admitted, what disagrees is set aside, and reading such books is no fault, only following them. The faith is bounded by the canonical books, the synods and the decrees of the Fathers. What the Roman Church holds on free choice and grace can be learned from Augustine, especially the books to Hilary and Prosper, and from chapters kept in the Roman archives, which he offers to send.",
+    "completenessEvidence": {
+      "edition": "Hormisdas, letter LXX to Bishop Possessor (Sicut rationi), in Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 8 (Florence, 1762), cols. 498–500",
+      "reviewer": "Claude (AI assistant), transcription and comparison with the scan; editor review pending",
+      "date": "2026-12-03",
+      "scope": "the whole letter, from the heading to the date",
+      "comparison": "55% of the words line up in order with the OCR, which is poor, set from a long-s type; the text was read from the page images"
+    }
   }
 ]
