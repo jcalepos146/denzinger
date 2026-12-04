@@ -230,8 +230,8 @@
   },
   {
    "id": "medieval-councils-fr",
-   "title": "Medieval councils · Constantinople IV to Lateran IV (869–1215)",
-   "about": "Hefele’s history in Henri Leclercq’s revised French translation (Letouzey et Ané, 1911–1913), with council texts and commentary. Council links also point to H. J. Schroeder’s English scan (B. Herder, 1937) on the Internet Archive.",
+   "title": "Medieval councils · Constantinople IV to Vienne (869–1312)",
+   "about": "Hefele’s history and its continuation by Joseph Hergenröther, in Henri Leclercq’s revised French edition (Letouzey et Ané, 1911–1915), with council texts and commentary. Where available, reading links also point to H. J. Schroeder’s English scan (B. Herder, 1937) on the Internet Archive.",
    "language": "fr",
    "links": [
     {
@@ -273,6 +273,57 @@
      "label": "Lateran IV, canon 21 on annual confession and Easter communion (1215)",
      "ia": "histoiredesconci52hefeuoft",
      "leaf": 509
+    },
+    {
+     "label": "Lyons I, canons (1245)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 801,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n308"
+    },
+    {
+     "label": "Lyons I, account of Innocent IV’s deposition of Frederick II (1245)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 836
+    },
+    {
+     "label": "Lyons II, council and negotiations for union (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 162,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n331"
+    },
+    {
+     "label": "Lyons II, account of Michael VIII’s profession of faith (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 184
+    },
+    {
+     "label": "Lyons II, Fideli ac devota on the procession of the Holy Spirit (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 190,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n337"
+    },
+    {
+     "label": "Lyons II, Ubi periculum on the papal conclave (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 192,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n338"
+    },
+    {
+     "label": "Vienne, opening and sessions (1311–1312)",
+     "ia": "histoiredesconci62hefeuoft",
+     "leaf": 8,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n372"
+    },
+    {
+     "label": "Vienne, account of the suppression of the Templars (1312)",
+     "ia": "histoiredesconci62hefeuoft",
+     "leaf": 19
+    },
+    {
+     "label": "Vienne, Fidei catholicae on Christ and the rational soul (1312)",
+     "ia": "histoiredesconci62hefeuoft",
+     "leaf": 37,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n379"
     }
    ],
    "books": [
@@ -293,13 +344,25 @@
      "title": "Histoire des conciles d'après les documents originaux",
      "year": 1913,
      "volume": "5, Pt. 2"
+    },
+    {
+     "ia": "histoiredesconci61hefeuoft",
+     "title": "Histoire des conciles d'après les documents originaux",
+     "year": 1914,
+     "volume": "6, Pt. 1"
+    },
+    {
+     "ia": "histoiredesconci62hefeuoft",
+     "title": "Histoire des conciles d'après les documents originaux",
+     "year": 1915,
+     "volume": "6, Pt. 2"
     }
    ]
   },
   {
    "id": "medieval-church-documents-en",
-   "title": "Medieval Church documents in English · Worms and Lateran III",
-   "about": "Ernest F. Henderson’s Select Historical Documents of the Middle Ages (George Bell and Sons, 1905) includes both instruments of the Concordat of Worms and Lateran III’s two-thirds rule for electing a pope.",
+   "title": "Medieval Church documents in English · Worms to Unam sanctam",
+   "about": "Ernest F. Henderson’s Select Historical Documents of the Middle Ages (George Bell and Sons, 1905) includes both instruments of the Concordat of Worms, Lateran III’s papal election decree, and Boniface VIII’s Unam sanctam.",
    "language": "en",
    "links": [
     {
@@ -311,6 +374,11 @@
      "label": "Lateran III, decree on papal elections (1179)",
      "ia": "selectdocuments00hend",
      "leaf": 356
+    },
+    {
+     "label": "Boniface VIII, Unam sanctam (1302)",
+     "ia": "selectdocuments00hend",
+     "leaf": 455
     }
    ],
    "books": [
