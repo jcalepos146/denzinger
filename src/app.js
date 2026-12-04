@@ -389,7 +389,8 @@ const GUIDES = [
   ['#edition', 'About this edition', ''],
 ];
 function buildRail() {
-  let html = '<h2>Guides and indexes</h2>';
+  let html = PAGES ? '<h2>Research workspace</h2><div class="workspace-links"><a href="sources/">Source Library</a><a href="dogmatica/">Dogmatica</a><a href="research/">Research Atlas</a><a href="progress/">Development &amp; roadmap</a></div>' : '';
+  html += '<h2>Guides and indexes</h2>';
   for (const [href, name, ct] of GUIDES) html += `<button class="era-btn guide-btn" data-go="${href}"><span class="nm">${name}</span><span class="ct">${ct}</span></button>`;
   let group = null;
   for (const er of [...ERAS.filter(x => !x.sup), ...ERAS.filter(x => x.sup).sort((a, b) => a.year - b.year)]) {

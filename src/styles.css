@@ -634,3 +634,5 @@ h1[tabindex="-1"]:focus, .entry[tabindex="-1"]:focus { outline: none; }
 .sealdoc code { font-size: .9em; }
 .sealdoc a { overflow-wrap: anywhere; }
 .sealdoc hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
+
+.workspace-links{display:grid;gap:.2rem;padding:0 .35rem .5rem}.workspace-links a{display:block;color:var(--rubric);padding:.45rem .6rem;min-height:40px;text-decoration:none;border-radius:4px}.workspace-links a:hover,.workspace-links a:focus-visible{background:var(--rubric-soft);text-decoration:underline}

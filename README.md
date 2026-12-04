@@ -1,8 +1,81 @@
 # Eodem Sensu
 
-**[Open the Denzinger reader](https://jcalepos146.github.io/denzinger/)**
+*Sources of Catholic Dogma · A digital research environment for historical and systematic theology*
 
-Eodem Sensu is a searchable English edition of Denzinger’s *Enchiridion Symbolorum*, with the older Denzinger numbering, the Denzinger–Schönmetzer (DS) concordance, and selected Catholic teaching documents through Leo XIV.
+[**Open the website**](https://jcalepos146.github.io/denzinger/) · [Development roadmap](https://jcalepos146.github.io/denzinger/progress/) · [Report a correction](https://github.com/jcalepos146/denzinger/issues/new)
+
+Eodem Sensu brings together the *Enchiridion Symbolorum*, selected later magisterial documents, historical editions, doctrinal research and source-linked systematic theology. Its purpose is to make primary texts easier to find, read, compare and cite while keeping the authority of the sources distinct from editorial interpretation.
+
+The name comes from Vincent of Lérins’s rule, received at Vatican I: *in eodem dogmate, eodem sensu eademque sententia* — in the same dogma, the same sense and the same meaning. The site is an independent research project, not an official edition or act of the Catholic Magisterium.
+
+## Contents
+
+- [Explore the platform](#explore-the-platform)
+- [Corpus and development status](#corpus-and-development-status)
+- [Research workflow](#research-workflow)
+- [Editorial standards and limitations](#editorial-standards-and-limitations)
+- [Reader features](#what-it-has)
+- [Public data and AI](#open-data)
+- [Sources and rights](#sources)
+- [Build, tests and repository structure](#building)
+- [Contributions and corrections](#corrections)
+- [Sealed research](#sealed-research)
+
+## Explore the platform
+
+| Module | Purpose |
+|---|---|
+| [Denzinger reader](https://jcalepos146.github.io/denzinger/) | Search numbered passages, DS concordance, doctrinal grades, guides and continuity cases. |
+| [Source Library](https://jcalepos146.github.io/denzinger/sources/) | Read whole documents, parallel Latin and English, historical scans and OCR. |
+| [Dogmatica](https://jcalepos146.github.io/denzinger/dogmatica/) | Systematic theology pilot, theological research profiles, proposition ledger and source-verification workbench. |
+| [Research Atlas](https://jcalepos146.github.io/denzinger/research/) | Typed knowledge graph, public continuity propositions, historical edition catalogue and passage-review queue. |
+| [Development Observatory](https://jcalepos146.github.io/denzinger/progress/) | Eleven development workstreams, evidence-linked milestones, review metrics and historical progress snapshots. |
+
+## Corpus and development status
+
+**Repository snapshot, December 4, 2026 — includes the proposed Wave III.1 changes.** The live deployment may lag the repository. The Observatory computes current counts from each build.
+
+| Indicator | Count |
+|---|---:|
+| Magisterial entry records | 3,691 |
+| Explicit document/source records | 179 |
+| Historical scan catalogue records | 500 |
+| Public continuity cases | 25 |
+| Existing continuity proposition records | 153 |
+| Dogmatica draft proposition records | 97 |
+| Combined indexed proposition records (overlap possible) | 250 |
+| New drafts compared against local English text | 17 |
+| Dogmatica pilot article drafts | 5 |
+| Theological research profiles | 7 |
+| Scoped development milestones implemented | 26/55 (47.3%) |
+
+These are inventory and implementation counts, not evidence that every record is a distinct claim or independently reviewed. No new Dogmatica proposition has completed full independent source, translation and doctrinal classification review.
+
+## Research workflow
+
+1. Start with a numbered source or a doctrine in Dogmatica.
+2. Follow the article's source passages, continuity dossiers and research profiles.
+3. Open the proposition ledger to examine scope, paraphrases, local-text review notes and related existing records. Wave III.1 adds on-demand source previews and review/scan filters.
+4. Use the Source Library for the original printed edition, OCR and scan locators; compare the wording and context before citing.
+5. Use the Research Atlas to follow explicit editorial links. A thematic association or historical citation is not a doctrinal entailment.
+6. Submit a correction or source lead with an exact reference, edition and supporting evidence.
+
+## Editorial standards and limitations
+
+- Distinguish a primary text, a translation, an OCR transcription, an editorial paraphrase and a theological interpretation.
+- Distinguish genre, doctrinal authority, assent, binding status and historical jurisdiction. A condemned proposition is not the act that condemns it.
+- A scan catalogue entry or inherited page locator is not a proofread transcription. A local English-text comparison is not independent original-language verification.
+- Draft articles and school profiles are provisional. Unsettled theological questions and unresolved continuity cases must remain open to contrary evidence.
+- Sealed research is excluded from the public research indexes; see the privacy limits below.
+- Public accessibility does not establish redistribution rights. The repository has no license; see [Sources](#sources) and [Using the collection with AI](#using-the-collection-with-ai).
+
+### Development roadmap
+
+The Observatory tracks 55 scoped milestones, five per workstream. Completion requires evidence of implementation; in-progress and blocked items receive no fractional credit. Corpus size and scholarly review are tracked separately. The first three waves established the research foundations, progress dashboard and Dogmatica pilot. Wave III.1 adds local-text review and research UX; the next proposed work includes universal cross-module search, shared design, deeper source verification and independent review.
+
+See [Research Atlas](docs/RESEARCH-ATLAS.md), [Development Observatory](docs/DEVELOPMENT-OBSERVATORY.md) and [Summa Digitalis](docs/SUMMA-DIGITALIS.md) for the detailed methodology and outstanding tasks.
+
+## Quick start
 
 | Start here | Try this |
 |---|---|
@@ -14,12 +87,10 @@ Eodem Sensu is a searchable English edition of Denzinger’s *Enchiridion Symbol
 | Track development | [Development & roadmap](https://jcalepos146.github.io/denzinger/progress/) and [editorial progress method](docs/DEVELOPMENT-OBSERVATORY.md) |
 | Use the data | [Export index](https://jcalepos146.github.io/denzinger/data/index.json), [AI client guide](https://jcalepos146.github.io/denzinger/llms.txt), and [Atom feed](https://jcalepos146.github.io/denzinger/feed.xml) |
 
-The name comes from Vincent of Lérins’s rule, taken up by Vatican I, that doctrine grows *eodem sensu*, “in the same dogma, the same sense and the same meaning.” Doctrinal grades and the continuity studies are editorial aids. The research on Constance, Basel, and Vatican I remains [sealed](#sealed-research).
-
 ## What it has
 
-- **The full text:** 2,431 entries, from the creeds to Pius XII, including an appendix numbered from 5000. Scanning errors are corrected conservatively.
-- **After 1958:** 1,211 entries from John XXIII, the Second Vatican Council, Paul VI, John Paul II, Benedict XVI, Francis and Leo XIV to October 2026, one entry per article of each document, numbered by the document and article (`LG 25`, `GS 22`, `EV 62`); addresses are numbered by their date (`AD 19641203`). Each is labelled by kind of document: encyclical, address or homily, document of the Doctrine of the Faith, and so on. Interviews and press conferences are marked as private opinion.
+- **Historical Denzinger:** entries from the creeds to Pius XII, including an appendix numbered from 5000. Scanning errors are corrected conservatively.
+- **After 1958:** selected entries from John XXIII, the Second Vatican Council, Paul VI, John Paul II, Benedict XVI, Francis and Leo XIV to October 2026, one entry per article of each document, numbered by the document and article (`LG 25`, `GS 22`, `EV 62`); addresses are numbered by their date (`AD 19641203`). Each is labelled by kind of document: encyclical, address or homily, document of the Doctrine of the Faith, and so on. Interviews and press conferences are marked as private opinion.
 - **A page for every entry** at `/n/<number>/`, so that search engines find them and shared links show the text, with structured data (JSON-LD) and a share image. Each page links back to its place in the reader and, after 1958, to its whole document. Short links lead to them by the numbers people cite: `ds/3074/`, `lg/25/`.
 - **Document selections and sources:** each document can be read on its own (`lg/` opens Lumen Gentium). The four constitutions of Vatican II and Dignitatis Humanae are held in full, every article; other documents are selections, which is not a complete-text claim (see the selection policy in the [collection roadmap](docs/COLLECTION-ROADMAP.md)). **Sources and coverage** maps every entry to a source record, separates inferred headings from catalogued documents, and links to complete external texts. All 16 Vatican II documents are catalogued; five are external-only.
 - **Old and new numbers:** each entry shows its Denzinger–Schönmetzer number, which Denzinger–Hünermann keeps unchanged, labelled DS/DH. Typing `DH 3074` finds it; `DH 2` also offers Dignitatis Humanae 2. DH's numbers from 4000 on, for texts after 1963, are not given: later documents are cited by their own articles. The Latin text can be shown below each entry or side by side with the English; it is loaded only when first needed, and each Latin block says whether it has been proofread and links to a correction form.
@@ -32,10 +103,13 @@ The name comes from Vincent of Lérins’s rule, taken up by Vatican I, that doc
   - *Since 1950*, 47 points read by the hermeneutic of continuity;
   - 45 disputed questions.
 - **Hermeneutics:** ten principles for reading magisterial texts (development in the same sense, weighing a text before reading it, what is proposed as against its reasoning, the occasion a text answers, formula and truth, the analogy of faith, Scripture read in the Church, principle and application, condemnations, private words), each stated as a rule, grounded in texts of the collection, with the misreading it guards against and test cases among the disputed questions; then the two hermeneutics and a method. The rules also go into every prompt Ask writes and into `llms.txt`.
-- **Source Library** (`sources/`): a companion site for reading rather than finding. Each of the 137 catalogued documents opens as one continuous text in its own order, and each section of the Enchiridion can be read from its first entry to its last, with the Latin hidden, below or side by side. It searches every text, English and Latin (whole words, exact phrases first, accents and *j/i*, *u/v* ignored), lists the printed source editions, remembers where you stopped on this device and works offline once opened. Every number links to the same passage in the reader. It is built from the same data in the same run (`build/sources_app.py`, `src/sources/`), so the two never disagree, and it publishes no sealed research.
+- **Source Library** (`sources/`): a companion site for reading rather than finding. Locally held document passages can be read in their own order, and each section of the Enchiridion can be read from its first entry to its last, with the Latin hidden, below or side by side. It searches every text, English and Latin (whole words, exact phrases first, accents and *j/i*, *u/v* ignored), lists the printed source editions, remembers where you stopped on this device and works offline once opened. Every number links to the same passage in the reader. It is built from the same data in the same run (`build/sources_app.py`, `src/sources/`), so both derive from the same source data, and it publishes no sealed research.
   - **Complete texts, by what their rights allow.** Texts published before 1931 (public domain in the United States) are shown whole: at present Pastor aeternus, Rerum novarum and Quas primas in Latin, the four Florence bulls in the Latin of the Turin Bullarium, and Leo's Tome in the 1895 translation (`src/data/fulltexts/`). The English pages of the 123 documents on vatican.va, whose reuse is not established, are kept only as a word index (which words occur in which article, without their order, and each article's first twelve words; `src/data/fulltext-index/`): search lists the matching articles and links to the official page, and never shows the text. The build refuses a whole text published in or after 1931, and an index that holds more than that.
   - **Books.** Public-domain volumes on the Internet Archive (the Turin Bullarium, Mansi, Migne's Latin and Greek Patrologies, the Acta Sanctae Sedis, the Acta Apostolicae Sedis to 1930, early Denzingers, the Collectio Lacensis and old translations; `src/data/shelf.json`), read page by page in the library with the OCR text beside the scan and searchable inside. The pages are loaded from the Internet Archive when they are opened; nothing is copied into the repository. Source editions and document links that point to an Internet Archive page open there as well. Entries placed in these volumes (`src/data/shelf-map.json`) link to their page of the scan, and each scan lists the entries found on it. The early Church English shelves give reading links for 1 Clement, Cyprian and a local council of Carthage, and the seven ecumenical councils from Nicaea I to Nicaea II.
-- **Continuity research** (a research layer, not Church teaching): the hermeneutic of ecclesial continuity, taking Benedict XVI's address of 22 December 2005 as its method, with eight principles for testing an apparent conflict (P1–P8) and four levels of continuity (logical, doctrinal, juridical, constitutional). Twenty-four cases, from Cum occasione and Unigenitus to Dignitatis Humanae, the death penalty, slavery and Anglican orders, are each broken into propositions with their doctrinal grade and legal force kept apart, a contradiction matrix, a graph of relations, the strongest objection, a provisional verdict and the evidence still required. The case on Constance, Basel and Vatican I is untested research and is kept encrypted: it opens with a password, in the browser only (see [Sealed research](#sealed-research)). A verification backlog lists every claim still resting on an unchecked source. See [the protocol](docs/HERMENEUTIC-PROTOCOL.md).
+- **Continuity research** (a research layer, not Church teaching): the hermeneutic of ecclesial continuity, taking Benedict XVI's address of 22 December 2005 as its method, with eight principles for testing an apparent conflict (P1–P8) and four levels of continuity (logical, doctrinal, juridical, constitutional). Public cases, from Cum occasione and Unigenitus to Dignitatis Humanae, the death penalty, slavery and Anglican orders, are each broken into propositions with their doctrinal grade and legal force kept apart, a contradiction matrix, a graph of relations, the strongest objection, a provisional verdict and the evidence still required. The case on Constance, Basel and Vatican I is untested research and is kept encrypted: it opens with a password, in the browser only (see [Sealed research](#sealed-research)). A verification backlog lists every claim still resting on an unchecked source. See [the protocol](docs/HERMENEUTIC-PROTOCOL.md).
+- **Research Atlas:** explicit public graph relationships, source citations and a searchable continuity proposition register; candidate passages are marked as awaiting review.
+- **Dogmatica:** eight treatise headings with five De Gratia drafts, research profiles and a searchable draft ledger. The local-text review workflow distinguishes evidence checking from doctrinal grading.
+- **Development Observatory:** a dated, evidence-led roadmap with corpus and review metrics; completed engineering milestones are not a measure of theological certainty.
 - **Reading a condemnation:** a guide to reading condemned propositions in the sense they were condemned, with the case of Unigenitus; every condemned proposition links to it.
 - **Ask or check a statement:** ask a question, or test a statement against the texts for formation; an AI answers from the entries and cites them. The texts are chosen from the words of the question, the doctrines it names (with their defining texts), the guides that discuss them and any numbers it gives (`n. 1839`, `DS 3074`, `LG 25`, `Matt 16:18`), with binding texts first. The page lists them before you ask, with the reason for each, so you can untick some or add others by number or words. Opened in Claude it answers in the page; anywhere else it copies or downloads a prompt with the texts in full, a link to each, what their labels mean and the reading rules, optionally with the Latin, for any AI client. `llms.txt` describes the data for AI clients and agents.
 - **Cross-references:** "cited by" links between entries that refer to each other by number.
@@ -58,7 +132,7 @@ The name comes from Vincent of Lérins’s rule, taken up by Vatican I, that doc
 
 ## Open data
 
-Each build publishes the data at `/data/`:
+Each build publishes the core data at `/data/`, plus module-specific public datasets. These exports are accessible, not blanket-licensed for reuse.
 
 | File | Contents |
 |---|---|
@@ -72,6 +146,8 @@ Each build publishes the data at `/data/`:
 | `guides.json` | Since 1950, the disputed questions, the threads and the principles of hermeneutics |
 | `continuity.json` | The continuity research layer: principles, cases, propositions, comparisons, verdicts and evidence gaps |
 | `continuity-audio.md` | Listening scripts for each case: what was taught, by what authority, what is permanent |
+
+Additional module exports: [Research Atlas JSON](https://jcalepos146.github.io/denzinger/research/data.json), [Dogmatica JSON](https://jcalepos146.github.io/denzinger/dogmatica/data.json) and [Development Observatory JSON](https://jcalepos146.github.io/denzinger/progress/data.json). Preserve draft/review labels and relationship types when consuming these files.
 
 ## Using the collection with AI
 
@@ -114,7 +190,21 @@ python3 build/build.py        # writes the site to dist/
 python3 -m http.server -d dist
 ```
 
-The build writes the reader, standalone entry pages, the source editions and the public exports. The repository currently includes a generated copy for GitHub Pages branch publishing. See [deployment instructions](DEPLOYMENT.md) to refresh it or return to automatic publishing with GitHub Actions.
+The build writes the reader, standalone entry pages, Source Library, Research Atlas, Dogmatica, Development Observatory and public exports. GitHub Actions builds pull requests and publishes the main branch to Pages. See [deployment instructions](DEPLOYMENT.md) for deployment details.
+
+### Validation
+
+```sh
+python3 -m unittest discover -s tests
+python3 build/build.py --out dist --strict
+node --check dist/research/app.js
+node --check dist/dogmatica/app.js
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node tests/browser-smoke.cjs
+```
+
+The browser smoke test starts its own local server and checks representative desktop/mobile research workflows. The CI workflow installs Chromium dependencies as needed. A passing build is not an academic review or complete accessibility audit. Check deployment separately after merging.
 
 The build stops on problems (a reference to an entry that does not exist, an unknown grade) and prints notes on things worth a look (an "n." reference that points nowhere, a DS number given to two entries, a weight range that can never apply); `--strict` makes the notes stop it too. The reader's page is small: the app, styles and data are separate files named by their content, so browsers keep them until they change. Once a month another Action runs `tools/check_links.py`, which checks the external links.
 
@@ -126,6 +216,12 @@ The build stops on problems (a reference to an entry that does not exist, an unk
 | `src/data/catechism.json` | The Roman Catechism map |
 | `src/data/since1950.json`, `disputed.json`, `threads.json`, `hermeneutics.json` | The guides |
 | `src/data/continuity.json` | The continuity research layer (see [the protocol](docs/HERMENEUTIC-PROTOCOL.md)); checked by `build/continuity.py` |
+| `src/data/relations.json` | Explicit evidence-backed relationships |
+| `src/data/dogmatica.json` | Articles, historical profiles, draft propositions, local review notes and acquisition leads |
+| `src/data/development-progress.json` | Eleven workstreams, milestone evidence and dated snapshots |
+| `src/data/shelf.json`, `shelf-map.json` | Historical scan catalogue and inherited passage locators |
+| `build/research.py`, `build/dogmatica.py`, `build/progress.py` | Research and roadmap module generators |
+| `tests/browser-smoke.cjs` | Desktop/mobile research smoke test |
 | `src/data/changes.json` | What was added and when, for the home page and the feed |
 | `src/data/latin-checked.json` | Which Latin texts have been proofread, against what |
 | `src/data/concepts.json` | The doctrines Ask recognises in a question, and their defining texts |
@@ -155,7 +251,7 @@ Evidence-backed relationships appear alongside passages and relevant doctrinal t
 
 ## Finding what is missing
 
-Three tools in `tools/sources/` keep track of what the collection still lacks. None is part of the build, and none writes to `src/data`: what they download and draft stays in `.sources/`, which git ignores, for an editor to check. See [their README](tools/sources/README.md).
+Tools in `tools/sources/` keep track of what the collection still lacks. They are not part of the build. Reports and downloaded drafts normally stay in `.sources/`, which git ignores; the fulltext, shelf and extraction tools can write to `src/data`, as noted below, so review their diffs before committing. See [their README](tools/sources/README.md).
 
 | Command | What it does |
 |---|---|

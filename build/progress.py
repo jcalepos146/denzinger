@@ -66,7 +66,7 @@ def render(data, corpus, repo):
     done = sum(x["complete"] for x in c.values())
     labels = {"complete": "Implemented", "in_progress": "In progress", "planned": "Planned", "blocked": "Blocked"}
     status_counts = {s: sum(m["status"] == s for w in data["workstreams"] for m in w["milestones"]) for s in STATES}
-    html = ['<header class="mast"><a href="../">Eodem Sensu · Denzinger</a><a href="../sources/">Source Library</a><a href="../research/">Research Atlas</a></header><main>',
+    html = ['<header class="mast"><a href="../">Eodem Sensu · Denzinger</a><a href="../sources/">Source Library</a><a href="../research/">Research Atlas</a><a href="../dogmatica/">Dogmatica</a></header><main>',
             '<p class="eyebrow">EODEM SENSU / DEVELOPMENT OBSERVATORY</p><h1>Development &amp; roadmap</h1>',
             '<p class="lede">Eleven workstreams, one evidence-led roadmap. Follow implemented milestones, review gaps and the next concrete release objectives.</p>',
             f'<p class="muted">Roadmap baseline: {e(data["asOf"])} · roadmap v{data["schemaVersion"]}. {e(data["scope"])}</p>',
@@ -114,7 +114,7 @@ def build_progress(d, out, url, built, head, repo):
     root.mkdir(parents=True, exist_ok=True)
     atlas = json.loads((Path(out) / "research" / "data.json").read_text(encoding="utf-8"))
     dogmatica = json.loads((Path(out) / "dogmatica" / "data.json").read_text(encoding="utf-8"))
-    corpus = {"Dogmatica pilot article drafts": len(dogmatica["articles"]), "New draft proposition records": len(dogmatica["drafts"]), "Combined indexed proposition records": dogmatica["indexed_count"], "Individually reviewed in new ledger": dogmatica["individually_reviewed"], "Magisterial entries": len(d["entries"]), "Explicit source records": len(d["document_metadata"]),
+    corpus = {"Dogmatica pilot article drafts": len(dogmatica["articles"]), "New draft proposition records": len(dogmatica["drafts"]), "Combined indexed proposition records": dogmatica["indexed_count"], "Individually reviewed in new ledger": dogmatica["individually_reviewed"], "Drafts checked against local text": dogmatica.get("local_text_checked", 0), "Magisterial entries": len(d["entries"]), "Explicit source records": len(d["document_metadata"]),
               "Historical scan editions": len(atlas["books"]), "Public proposition records": len(atlas["propositions"]),
               "Graph nodes": len(atlas["nodes"]), "Graph relationships": len(atlas["edges"]),
               "Passages awaiting proposition review": len(atlas.get("candidates", []))}

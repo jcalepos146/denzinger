@@ -33,3 +33,15 @@ class DogmaticaTests(unittest.TestCase):
         spec["articles"][0]["cases"].append("D1")
         with self.assertRaises(ValueError):
             make_dogmatica(self.d,self.shelf,spec,{})
+
+    def test_local_review_not_full_verification(self):
+        x=self.result
+        self.assertEqual(x["local_text_checked"],17)
+        self.assertEqual(x["individually_reviewed"],0)
+        self.assertEqual(sum(bool(p.get("localReview")) for p in x["drafts"]),17)
+        spec=load_dogmatica()
+        p=next(p for p in spec["drafts"] if p.get("localReview"))
+        p["localReview"]["anchor"]="not in the local source"
+        with self.assertRaises(ValueError):
+            make_dogmatica(self.d,self.shelf,spec,{})
+        self.assertTrue(any(b["ia"]=="concordialiberia00moli" for s in self.shelf["series"] for b in s["books"]))
