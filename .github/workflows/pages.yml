@@ -34,7 +34,9 @@ jobs:
       - name: Check the data and build the site
         run: python3 build/build.py --strict --repo "$GITHUB_REPOSITORY" --url "${{ steps.pages.outputs.base_url }}/"
       - name: Check research JavaScript syntax
-        run: node --check dist/research/app.js
+        run: |
+          node --check dist/research/app.js
+          node --check dist/dogmatica/app.js
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
@@ -62,7 +64,7 @@ jobs:
           from urllib.request import Request, urlopen
 
           base = os.environ["PAGES_URL"].rstrip("/") + "/"
-          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json", "sources/", "sources/data/catalog.json", "research/", "research/data.json", "progress/", "progress/data.json")
+          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json", "sources/", "sources/data/catalog.json", "research/", "research/data.json", "progress/", "progress/data.json", "dogmatica/", "dogmatica/data.json")
           for attempt in range(6):
               try:
                   for path in paths:
@@ -77,8 +79,12 @@ jobs:
                               raise ValueError("Pages is not serving the research atlas")
                           if path == "progress/" and b"Development &amp; roadmap" not in response.read():
                               raise ValueError("Pages is not serving the development observatory")
+                          if path == "dogmatica/" and b"SUMMA DIGITALIS" not in response.read():
+                              raise ValueError("Pages is not serving Dogmatica")
                           if path.endswith(".json"):
                               data = json.load(response)
+                              if path == "dogmatica/data.json" and (len(data.get("articles", [])) != 5 or len(data.get("drafts", [])) < 97):
+                                  raise ValueError("Dogmatica pilot data incomplete")
                               if path == "progress/data.json" and (len(data.get("workstreams", [])) != 11 or not data.get("history")):
                                   raise ValueError("Development observatory dataset incomplete")
                               if path == "research/data.json" and (data.get("schemaVersion") != 2 or not data.get("propositions") or not data.get("candidates")):

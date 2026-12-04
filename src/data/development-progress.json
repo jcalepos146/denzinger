@@ -41,9 +41,13 @@
         {
           "id": "graph-sources",
           "label": "Page-level patristic and scholastic links",
-          "status": "planned",
-          "evidence": [],
-          "note": "Requires source-edition links and editorial relationship review."
+          "status": "in_progress",
+          "evidence": [
+            "src/data/dogmatica.json",
+            "build/dogmatica.py",
+            "src/dogmatica/app.js"
+          ],
+          "note": "Article and historical author nodes connect to existing cited propositions; additional verified page-level relationships remain."
         },
         {
           "id": "graph-review",
@@ -98,9 +102,12 @@
           "status": "in_progress",
           "evidence": [
             "docs/RESEARCH-ATLAS.md",
-            "src/data/shelf-map.json"
+            "src/data/shelf-map.json",
+            "src/data/dogmatica.json",
+            "build/dogmatica.py",
+            "src/dogmatica/app.js"
           ],
-          "note": "Tanquerey, Pohle and Billot recorded; priority passages still need checking."
+          "note": "Inherited scan locators surfaced in draft ledger; additional edition acquisition and exact page verification remain."
         },
         {
           "id": "library-rights",
@@ -119,7 +126,7 @@
       "title": "Doctrinal encyclopedia",
       "wave": "Next wave",
       "goal": "Evidence-linked doctrinal articles with defined doctrine, disputed questions and theological opinions distinguished.",
-      "next": "Build a reusable article schema and write the first five source-grounded articles.",
+      "next": "Review the five De Gratia drafts against original-language sources and establish an individual review trail.",
       "milestones": [
         {
           "id": "encyclopedia-threads",
@@ -133,23 +140,35 @@
         {
           "id": "encyclopedia-template",
           "label": "Structured article schema and editorial template",
-          "status": "planned",
-          "evidence": [],
-          "note": "Define required sections and source fields."
+          "status": "complete",
+          "evidence": [
+            "src/data/dogmatica.json",
+            "build/dogmatica.py",
+            "src/dogmatica/app.js"
+          ],
+          "note": "Structured eight-treatise schema and five editorial drafts implemented."
         },
         {
           "id": "encyclopedia-pilot",
           "label": "First five reviewed articles",
-          "status": "planned",
-          "evidence": [],
-          "note": "Grace, justification, predestination, perseverance and concupiscence."
+          "status": "in_progress",
+          "evidence": [
+            "src/data/dogmatica.json",
+            "build/dogmatica.py",
+            "src/dogmatica/app.js"
+          ],
+          "note": "Five source-linked drafts delivered; independent source review remains."
         },
         {
           "id": "encyclopedia-navigation",
           "label": "Article search and bidirectional graph links",
-          "status": "planned",
-          "evidence": [],
-          "note": "Integrate article IDs with passage and proposition IDs."
+          "status": "complete",
+          "evidence": [
+            "src/data/dogmatica.json",
+            "build/dogmatica.py",
+            "src/dogmatica/app.js"
+          ],
+          "note": "Dogmatica article links, proposition references and bidirectional atlas graph integration implemented."
         },
         {
           "id": "encyclopedia-review",
@@ -165,7 +184,7 @@
       "title": "Theological proposition database",
       "wave": "Foundation",
       "goal": "Atomic propositions with exact citations, authority, assent, binding status and review status.",
-      "next": "Define a proposition review ledger and begin the Orange–Trent batch.",
+      "next": "Review the 97 draft records individually; resolve overlap with existing continuity records before awarding any reviewed-proposition milestone.",
       "milestones": [
         {
           "id": "prop-schema",
@@ -201,9 +220,12 @@
           "label": "250 individually reviewed, source-cited propositions",
           "status": "in_progress",
           "evidence": [
-            "docs/RESEARCH-ATLAS.md"
+            "docs/RESEARCH-ATLAS.md",
+            "src/data/dogmatica.json",
+            "build/dogmatica.py",
+            "src/dogmatica/app.js"
           ],
-          "note": "Existing indexed count is not equivalent to individually reviewed count."
+          "note": "250 combined indexed records (153 existing plus 97 draft records), not 250 individually reviewed propositions."
         },
         {
           "id": "prop-1000",
@@ -587,6 +609,56 @@
         },
         "encyclopedia": {
           "complete": 1,
+          "total": 5
+        },
+        "propositions": {
+          "complete": 3,
+          "total": 5
+        },
+        "continuity": {
+          "complete": 3,
+          "total": 5
+        },
+        "ecumenical": {
+          "complete": 0,
+          "total": 5
+        },
+        "ai": {
+          "complete": 2,
+          "total": 5
+        },
+        "reader": {
+          "complete": 3,
+          "total": 5
+        },
+        "history": {
+          "complete": 1,
+          "total": 5
+        },
+        "credibility": {
+          "complete": 2,
+          "total": 5
+        },
+        "identity": {
+          "complete": 3,
+          "total": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Wave III proposed implementation baseline (review pending)",
+      "counts": {
+        "graph": {
+          "complete": 3,
+          "total": 5
+        },
+        "library": {
+          "complete": 3,
+          "total": 5
+        },
+        "encyclopedia": {
+          "complete": 3,
           "total": 5
         },
         "propositions": {

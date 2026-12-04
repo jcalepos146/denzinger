@@ -16,6 +16,7 @@ from library import inventory, validate_library, validate_relations
 from sources_app import build_sources
 from research import build_research
 from progress import build_progress
+from dogmatica import build_dogmatica
 from continuity import validate_continuity, compact_continuity, llms_section, audio_script, case_refs
 from source_editions import load_editions, render_editions
 from sealed import load_private, merge_sealed, validate_sealed, stale_note, SEALED_FILE
@@ -1045,6 +1046,7 @@ def pages_build(args):
     nshort = short_links(d, out, url)
     files = open_data(d, raw, derived, out, url, built)
     nlib = build_sources(d, order, out, url, built, editions, head)
+    build_dogmatica(d, out, url, built, head)
     build_research(d, out, url, built, head)
     build_progress(d, out, url, built, head, args.repo or '')
     os.makedirs(os.path.join(out, 'icons'), exist_ok=True)
@@ -1067,7 +1069,7 @@ def pages_build(args):
     if url:
         sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
               f'<url><loc>{esc(url)}</loc><lastmod>{built}</lastmod></url>',
-              f'<url><loc>{esc(editions_url)}</loc></url>', f'<url><loc>{esc(url)}sources/</loc></url>', f'<url><loc>{esc(url)}research/</loc></url>', f'<url><loc>{esc(url)}progress/</loc></url>']
+              f'<url><loc>{esc(editions_url)}</loc></url>', f'<url><loc>{esc(url)}sources/</loc></url>', f'<url><loc>{esc(url)}research/</loc></url>', f'<url><loc>{esc(url)}progress/</loc></url>', f'<url><loc>{esc(url)}dogmatica/</loc></url>']
         sm += [f'<url><loc>{esc(u)}</loc></url>' for u in urls]
         write(os.path.join(out, 'sitemap.xml'), '\n'.join(sm + ['</urlset>', '']))
     write(os.path.join(out, '404.html'), head('Page not found · ' + TITLE, DESC, '', './') +
