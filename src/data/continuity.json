@@ -2766,6 +2766,15 @@
      "edition": "Bullarium Romanum, Turin ed., XV (1868), pp. 720–722, especially §4 at p. 721.",
      "checked": "Checked all five censures in Latin. In the fifth, dumtaxat limits the heretical sense to the claim that Christ died for the salvation of the predestined alone.",
      "url": "https://archive.org/details/bullarumdiplomat15cath/page/721/mode/1up"
+    },
+    {
+     "label": "Langres canons as transmitted with the acts of Savonnières (859)",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "Wilfried Hartmann, MGH Concilia 3 (1984), p. 446 on transmission, p. 448 on the proceedings, and p. 475, canon 4 and variant b–b.",
+     "checked": "The main text retains the rejection of the four chapters. Variant b–b records that this passage is absent in the Hincmar witness. The claim about the already damned and the price given for believers is present in both.",
+     "url": "https://www.dmgh.de/mgh_conc_3/index.htm#page/475"
     }
    ],
    "propositions": [
@@ -2867,7 +2876,7 @@
      "b": "a6-vprice",
      "level": "doctrinal",
      "result": "undetermined",
-     "why": "The contrast between universal suffering and particular saving application could account for the wording. Valence expressly contests earlier chapters and excludes the already damned from the scope of the assertion it rejects. The sense of that exclusion has to be established from its own context.",
+     "why": "The distinction between universal suffering and particular saving application explains some of the wording. The exclusion of the already damned and the price language survive in the Langres witnesses even where the explicit rejection of the Quierzy chapters is omitted. The doctrinal difficulty outlasts that textual variant.",
      "same_subject": true,
      "same_sense": "disputed",
      "same_time": true
@@ -2921,7 +2930,7 @@
     ]
    ],
    "qualifications": "The ninth-century witnesses are local synods. Quierzy distinguishes Christ’s suffering from being redeemed by the mystery of his passion. Valence’s term for the price and its exclusion of the already damned require attention to the specific controversy.",
-   "reception": "Valence’s canon 4 sets itself against four chapters attributed to Quierzy. The later efforts at Langres and Savonnières are relevant to what was retained or reconciled.",
+   "reception": "Valence’s canon 4 rejects the four chapters attributed to Quierzy. In the Langres material transmitted with the Savonnières acts, the main text reproduces the rejection, while Hartmann’s apparatus records its absence in the version transmitted by Hincmar. Both preserve the claim about the already damned. Savonnières heard the Langres and Quierzy canons and deferred judgment on predestination to Tusey.",
    "contingency": "The local prohibitions, the vocabulary of the dispute, and the doctrinal claims about the passion and its fruits require separate judgments.",
    "development": "Trent expressly combines universal death with particular reception of the benefit. The later censure in Cum occasione sets a limit on restricting the saving scope of Christ’s death to the predestined alone.",
    "hypothesis": "Christ’s death has a genuinely universal saving sufficiency, while saving benefits must be communicated and can be lost. This accounts for Quierzy, Trent and Valence’s teaching on baptism. Its adequacy to the exact exclusion in Valence 4 remains to be tested. (T)",
@@ -2934,12 +2943,12 @@
      "settles": "Whether the excluded claim concerns intention, payment of the price, or application of the effects of the passion."
     },
     {
-     "what": "The reception of the contested chapters after 855",
-     "source": "The Latin acts and surrounding correspondence for Langres and Savonnières (859) in the MGH.",
-     "settles": "Which formulas were revised, dropped or received during attempts at agreement."
+     "what": "The fate of the disputed formula after Savonnières",
+     "source": "The Tusey proceedings (860) and Hincmar’s De praedestinatione, read with the Lyon defenses of Valence.",
+     "settles": "Whether a later consensus settled the intended scope of the price of redemption or passed over the disputed formula."
     }
    ],
-   "next_source": "Trace the discussion of the already damned in the Lyon responses and later conference documents.",
+   "next_source": "Compare the Tusey proceedings and the Lyon and Hincmar texts on Christ’s blood and the already damned.",
    "audio": {
     "taught": "Quierzy says Christ suffered for all and uses the image of a remedy. Valence distinguishes those who are truly redeemed from those who persevere.",
     "authority": "The earlier witnesses are local councils. Trent distinguishes Christ dying for all from people receiving the benefit, and Innocent the Tenth censures a specified restriction.",
@@ -2960,6 +2969,11 @@
      "question": "What makes Valence the hard case?",
      "finding": "Canon 4 rejects four earlier chapters and has narrower language about the price. Canon 5 affirms actual redemption in some who do not attain eternal salvation.",
      "test": "Find the use of blood shed for the already damned in the arguments Valence answers. The explicit rejection carries more evidentiary weight than a reconciliation based on vocabulary alone."
+    },
+    {
+     "question": "Did the explicit rejection of Quierzy survive the 859 negotiations?",
+     "finding": "The witnesses differ on that rejection. Both preserve the contested claim about the already damned. Savonnières deferred a decision on predestination.",
+     "test": "Check Tusey and the texts of the disputants for an agreement on the price of redemption."
     }
    ],
    "verdict": "unresolved_tension",
@@ -2967,7 +2981,7 @@
    "stage": 11,
    "provisional": true,
    "source_verified": true,
-   "last_reviewed": "2026-11-28",
+   "last_reviewed": "2026-12-03",
    "log": [
     {
      "date": "2026-11-18",
@@ -2976,6 +2990,10 @@
     {
      "date": "2026-11-28",
      "change": "Added the scholarship reviewed for the continuity report."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "Compared the Langres text and Hincmar variant in the critical edition. Recorded that the rejection of the four chapters varies while the disputed redemptive formula survives."
     }
    ],
    "research_sources": [
@@ -3677,16 +3695,18 @@
     "Vatican II",
     "John Paul II"
    ],
-   "summary": "Lateran IV's canon 3 required secular powers to expel heretics from their lands, under ecclesiastical penalties. Dignitatis Humanae teaches that no one may be coerced in religion by any human power, as a right founded in dignity. If the canon was a juridical determination that bound in its time, and the Council's right is a natural right, then the canon commanded something the Council says is contrary to a natural right. That is a tension at the moral level, not only a change of law. Two readings try to remove it, neither yet established. The site does not hold the penal clauses of canon 3, so the case is at an early stage.",
+   "summary": "Lateran IV required secular rulers to swear to seek the expulsion of heretics designated by the Church. It also handed condemned persons over to secular authorities for due punishment. Dignitatis Humanae grounds immunity from coercion in religious matters in human dignity and places civil restrictions within the limits of just public order. The medieval canon makes ecclesiastical direction and civil enforcement both explicit. The unresolved question is whether enforcement at the Church’s direction falls within the immunity taught at Vatican II.",
    "texts": [
     {
-     "label": "Lateran IV, constitution 3 (1215): the necessity of a canonical mission",
+     "label": "Lateran IV, constitution 3, On heretics (1215)",
      "refs": [
       "434"
      ],
      "local": "excerpt",
-     "note": "The site's excerpt gives only the clause on unauthorised preaching, not the penal clauses on heretics.",
-     "verified": false
+     "verified": true,
+     "edition": "Norman P. Tanner, Decrees of the Ecumenical Councils, vol. I (1990), pp. 233–235 (Latin and English).",
+     "checked": "The full canon distinguishes condemned and suspected heretics, their supporters, and unauthorized preachers. It hands condemned persons to secular authorities for due punishment and requires rulers to swear to expel Church-designated heretics as far as they are able.",
+     "url": "https://isidore.co/misc/Res%20pro%20Deo/ITOPL_OCR-layer-only/4a.%20Positive%20Theology/Tanner%2C%20SJ%20-%20Decrees%20of%20the%20Ecumenical%20Councils%2C%20v.%201_OCR.pdf#page=491"
     },
     {
      "label": "Leo X, Exsurge Domine, proposition 33 (1520)",
@@ -3697,12 +3717,15 @@
      "verified": false
     },
     {
-     "label": "Vatican II, Dignitatis Humanae 2 (1965)",
+     "label": "Vatican II, Dignitatis Humanae §§1–3, 6–7 (1965)",
      "refs": [
       "DH2"
      ],
      "local": "excerpt",
-     "verified": true
+     "verified": true,
+     "edition": "Vatican English edition.",
+     "checked": "The declaration grounds immunity from coercion in dignity, retains the duty toward religious truth, and gives civil authority a limited role in safeguarding a just public order.",
+     "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html"
     }
    ],
    "propositions": [
@@ -3713,8 +3736,8 @@
      "formal_object": "juridical",
      "assent": "obedience",
      "binding_status": "abrogated",
-     "evidence": "H",
-     "says": "Secular authorities are to be admonished and if necessary compelled by censure to expel heretics; a ruler who neglects it may be excommunicated and his vassals released.",
+     "evidence": "D",
+     "says": "Condemned heretics are handed over to the secular authorities for due punishment. Secular rulers must publicly swear to seek the expulsion of Church-designated heretics as far as they can. A recalcitrant ruler faces excommunication and possible release of his vassals from allegiance.",
      "ext": "Lateran IV, constitution 3, penal clauses (COD 233–235)"
     },
     {
@@ -3745,7 +3768,7 @@
      "b": "b2-dh",
      "level": "juridical",
      "result": "undetermined",
-     "why": "A law against a declared right: if the law's content is coercion of religious acts that the right forbids, the law commanded what is unjust. Two readings: (1) the law concerned the baptised under the Church's jurisdiction, which the Council's civil right does not address (Pink); (2) the law was an erroneous application of principle in its time, reformable because not definitive. The first is unproved from the text; the second concedes a moral error in a conciliar law.",
+     "why": "The canon establishes ecclesiastical designation and direction, with secular authorities administering penalties. On Pink’s reading the rulers act as agents of ecclesiastical jurisdiction. That description of the arrangement does not itself establish an exception to the civil immunity taught in Dignitatis Humanae. A second reading treats the earlier law as a reformable moral judgment whose application was defective. The dispute turns on the scope of the right and the authority claimed for the earlier law’s moral premise.",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
@@ -3773,29 +3796,24 @@
      "disputed_reception"
     ]
    ],
-   "qualifications": "Dignitatis Humanae: \"within due limits\"; it speaks of \"any human power\".",
+   "qualifications": "Lateran IV uses the formula “due punishment” for the secular handover without specifying a uniform penalty there. Dignitatis Humanae §2 speaks of coercion by any human power within due limits. Section 7 locates civil restrictions in the requirements of just public order.",
    "reception": "On the Day of Pardon (12 March 2000) John Paul II asked forgiveness for the use of violence in the service of truth. Pink applies his jurisdictional reading to Lateran IV in his 2011 critique of Rhonheimer and explicitly cites constitution 3 in note 22 of his 2013 Nova et Vetera reply. His 2012 First Things essay explains the general argument. King and Miller read the older teaching on coercion as fallible and revisable.",
    "contingency": "The law is plainly contingent and abrogated. The test does not reach the question whether it was ever just, which is a moral claim (stage 6 forbids using contingency as an escape here).",
-   "development": "Undetermined until the canon's text and the Council's scope are compared.",
+   "development": "The declaration preserves the duty to seek and adhere to religious truth while affirming civil immunity. Whether the change in legal practice is wholly explained by a change in how the Church exercises ecclesiastical jurisdiction remains disputed.",
    "hypothesis": "Two candidate readings, neither established: jurisdiction over the baptised (Pink), or a fallible conciliar law whose moral premise the Church later corrected. (U)",
    "objection": "A general council commanded rulers to coerce on religious grounds; if religious freedom is a natural right, the council commanded an injustice, and calling the canon \"discipline\" does not change what it commanded.",
-   "rebuttal": "None decisive. The site marks the case unresolved: the conciliar law bound as law in its time; whether it was morally just is a further question the Church has not settled by definition, and Donum Veritatis 24 allows that prudential interventions can be deficient.",
+   "rebuttal": "Church designation and the obligation imposed on rulers supply textual grounds for the agency reading. Its unresolved premise is why that agency would place actual civil penalties outside the scope of the civil right. The alternative reading accounts for the civil penalties directly and must explain the authority of the council’s judgment in prescribing them.",
    "verdict": "unresolved_tension",
    "confidence": "low",
-   "stage": 5,
+   "stage": 9,
    "gaps": [
     {
-     "what": "The full text of Lateran IV, constitution 3",
-     "source": "COD (Tanner I, 233–235)",
-     "settles": "What the canon commanded and to whom."
-    },
-    {
-     "what": "The scope of \"any human power\" in DH 2, from the relatio",
-     "source": "Acta Synodalia IV/6",
-     "settles": "Whether the Council meant to include ecclesiastical penal power."
+     "what": "Scope of civil immunity when secular authorities enforce ecclesiastical decisions",
+     "source": "Acta Synodalia IV/6, p. 733, the commission’s treatment of the modi on human power, read with Dignitatis Humanae §§1–3, 6–7.",
+     "settles": "What the commission reserved about authority within the Church and whether that reservation supplies grounds for civil enforcement."
     }
    ],
-   "next_source": "Lateran IV, constitution 3, in COD.",
+   "next_source": "Read the commission’s replies in Acta Synodalia IV/6, p. 733, alongside §§2 and 7 of Dignitatis Humanae.",
    "audio": {
     "taught": "The Fourth Lateran Council told rulers to expel heretics from their lands, under Church penalties. The Second Vatican Council taught that no one may be forced in matters of religion by any human power.",
     "authority": "A law of an ecumenical council, long since abrogated, and a conciliar declaration. Neither is a definition.",
@@ -3821,9 +3839,13 @@
     {
      "date": "2026-11-28",
      "change": "Added the two readings’ scholarship and verified Pink’s citation of Lateran IV, constitution 3, in his 2013 reply."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "Checked the full canon in Tanner and compared it with the Vatican edition of Dignitatis Humanae. Narrowed the open question to the scope of civil immunity under ecclesiastical direction."
     }
    ],
-   "last_reviewed": "2026-11-28",
+   "last_reviewed": "2026-12-03",
    "gate": null,
    "research_sources": [
     {
@@ -3867,6 +3889,13 @@
      "citation": "Nova et Vetera, English edition, 11.1 (2013), pp. 77–121, especially n. 22.",
      "url": "https://novaetvetera.stpaulcenter.com/articles/the-interpretation-of-dignitatis-humanae-a-reply-to-martin-rhomheimer",
      "note": "Pink cites constitution 3 as evidence that the council understood the duty of Christian rulers to suppress heresy as arising under ecclesiastical authority. He reads civil enforcement in that case as assistance to the Church."
+    }
+   ],
+   "evidence_reviews": [
+    {
+     "question": "What did constitution 3 require the civil authorities to do?",
+     "finding": "It expressly ordered handover for due punishment and required rulers to swear to seek expulsion of Church-designated heretics. The Church identified the persons and imposed sanctions on rulers who refused.",
+     "test": "Compare the civil enforcement itself with the declaration’s limits on public power and the commission’s response on ecclesiastical authority."
     }
    ]
   },
@@ -5235,15 +5264,18 @@
     "John Paul II",
     "Francis"
    ],
-   "summary": "In 1210 Innocent III required the Waldensians to accept that secular power may impose the death penalty without mortal sin, provided it acts in judgment, not hatred. John Paul II taught in 1995 that it should not go to that extreme except in cases of absolute necessity, which today are very rare if not non-existent. In 2018 the Catechism was revised to say that the death penalty \"is inadmissible because it is an attack on the inviolability and dignity of the person\". The revised text gives two kinds of reason: changes of fact (better systems of detention, a new understanding of penal sanctions) and the dignity of the person. If the first governs, the change is a prudential application and no definitive teaching is touched. If the second means the penalty is wrong in itself, it contradicts 1210. The text supports both readings, and so does the commentary on it; the site marks the case unresolved.",
+   "summary": "Innocent III’s register attests that reconciled followers of Durand of Huesca were required to profess that secular power could exercise a judgment of blood without mortal sin when it acted with deliberation and in judgment rather than hatred. Evangelium Vitae §56 restricts execution to absolute necessity. The 2018 Catechism calls it inadmissible because of the inviolability and dignity of the person. The Congregation describes this as a development in continuity and gives both dignity and changed penal conditions as reasons. The question is whether inadmissibility expresses a judgment about the moral object of every execution or a judgment that takes present conditions into account.",
    "texts": [
     {
-     "label": "Innocent III, profession of faith for the Waldensians (1208, clause added 1210)",
+     "label": "Innocent III, profession of faith for reconciled Waldensians (1210 register witness)",
      "refs": [
       "425"
      ],
      "local": "excerpt",
-     "verified": false
+     "verified": true,
+     "edition": "Die Register Innocenz’ III., 13. Pontifikatsjahr, letter XIII 78 (12 May 1210), p. 137, lines 22–23 and apparatus.",
+     "checked": "The letter orders reception of followers of Durand of Huesca upon the required profession. The blood-judgment clause permits secular punishment under stated conditions. The apparatus also records the clause in register XII 69.",
+     "url": "https://austriaca.at/0xc1aa5576_0x00327981.pdf#page=135"
     },
     {
      "label": "John Paul II, Evangelium Vitae 56–57 (1995)",
@@ -5288,7 +5320,7 @@
      "evidence": "D",
      "quote": "without mortal sin it is possible to exercise a judgment of blood",
      "says": "Secular power can exercise a judgment of blood without mortal sin, if it punishes in judgment and not in hatred, advisedly and not rashly.",
-     "note": "A clause in a profession imposed on returning Waldensians; its grade is disputed (definitive teaching on a moral matter, or an authentic statement in a particular profession)."
+     "note": "The letter makes the profession a condition of reconciliation for those addressed. The setting establishes that obligation. A judgment about definitive status requires evidence of wider reception and teaching intent."
     },
     {
      "id": "c1-ev",
@@ -5422,12 +5454,12 @@
    "stage": 9,
    "gaps": [
     {
-     "what": "The grade of the 1210 clause",
-     "source": "The Waldensian profession in its setting; DH 795",
-     "settles": "Whether it is definitive."
+     "what": "The doctrinal grade and reception of the blood-judgment clause",
+     "source": "Register XI 191 (196), XII 69, and the subsequent use of this affirmation in papal and catechetical teaching.",
+     "settles": "Whether the proposition’s wider reception establishes its definitive status independently of its use in the profession."
     }
    ],
-   "next_source": "The Waldensian profession of 1208–1210 in its setting, for the grade of the clause.",
+   "next_source": "Compare register XI 191 (196) and XII 69, then trace the clause’s reception as a general moral teaching.",
    "audio": {
     "taught": "In 1210 Innocent III required converts to accept that the State may impose the death penalty without sin, if it judges justly. In 1995 John Paul II taught it should be used only in cases of absolute necessity. In 2018 the Catechism was changed to say that the death penalty is inadmissible because it attacks the dignity of the person.",
     "authority": "A papal profession of faith; an encyclical; a revision of the Catechism by papal rescript. None is a solemn definition.",
@@ -5443,7 +5475,7 @@
    ],
    "regression": [],
    "provisional": true,
-   "source_verified": false,
+   "source_verified": true,
    "log": [
     {
      "date": "2026-11-18",
@@ -5456,15 +5488,24 @@
     {
      "date": "2026-11-28",
      "change": "Added secondary scholarship to the sources for the synthesis."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "Checked register XIII 78 and its apparatus. Verified the setting and wording of the blood-judgment clause and narrowed the authority question to its wider reception."
     }
    ],
-   "last_reviewed": "2026-11-28",
+   "last_reviewed": "2026-12-03",
    "gate": null,
    "evidence_reviews": [
     {
      "question": "Does the Congregation frame the revision as an application or as a new moral norm?",
      "finding": "Neither term is used. The letter calls it an authentic development not in contradiction with prior teaching (no. 8) and explains the earlier acceptance by changed penal understanding and conditions; it grounds inadmissibility in dignity together with those conditions (no. 7).",
      "test": "The objection reads \"attack on dignity\" as naming an intrinsic evil. Test whether the letter’s explanation of the earlier teaching by circumstances is compatible with that reading; the letter does not settle it."
+    },
+    {
+     "question": "What does the 1210 register establish about the clause’s authority?",
+     "finding": "A papal mandate applied the profession to the reconciliation of this community, and the clause makes a qualified moral affirmation about secular punishment.",
+     "test": "Assess any claim of definitiveness from the wider teaching and reception of the proposition as well as the mandate itself."
     }
    ],
    "research_sources": [
@@ -5714,28 +5755,43 @@
     "Vatican II",
     "John Paul II"
    ],
-   "summary": "Nicholas V's Dum diversas (1452) granted the King of Portugal power to reduce Saracens and pagans to perpetual servitude. Paul III's Sublimis Deus (1537) declared that the Indians and all peoples may not be deprived of liberty or property. Gregory XVI's In supremo apostolatus (1839) condemned the slave trade. Gaudium et Spes 27 lists slavery among infamies, and Veritatis Splendor 80 lists it among acts intrinsically evil. None of the three early bulls is on the site, so the case is at the first stage. The tension is plain: a grant of perpetual servitude implies a judgment that such servitude may be imposed; the later teaching calls it intrinsically evil. Distinctions between penal servitude, just-war captivity and chattel slavery may narrow the tension, but they must be shown from the bulls, not assumed.",
+   "summary": "Dum diversas authorized the Portuguese king to impose perpetual servitude on the broad classes it named. Romanus Pontifex repeated the grant and recounted that Africans had already been taken by force, purchase or exchange. Sublimis Deus defended liberty and property regardless of unbelief. In supremo apostolatus condemned unjust enslavement, assistance to it, and the slave traffic. Veritatis Splendor §80 names slavery among intrinsically evil acts. The outstanding question is whether the fifteenth-century grants authorized the same moral object, and how far any historically grounded restriction can narrow their wording.",
    "texts": [
     {
-     "label": "Nicholas V, Dum diversas (18 June 1452) and Romanus Pontifex (1455)",
+     "label": "Nicholas V, Dum diversas (18 June 1452)",
      "refs": [],
      "local": "none",
-     "verified": false,
-     "edition": "Davenport, European Treaties I (1917): Romanus Pontifex in full, pp. 13–20 (Latin), with the operative clause of Dum diversas in the note on p. 17, quoted from Jordão, Bullarium patronatus Portugalliae, p. 22.",
-     "checked": "The clause of Dum diversas grants the King of Portugal faculty to invade, conquer and subjugate \"Sarracenos, et paganos, aliosque infideles, et Christi inimicos quoscunque, et ubicunque constitutos\", to reduce their persons to perpetual servitude and to take their lands and goods. Its stated motive is resistance to those who rise against the Catholic faith and seek to extinguish the Christian religion. Romanus Pontifex recites and confirms the grant. Dum diversas itself is read here only in this excerpt.",
-     "url": "https://archive.org/details/europeantreaties01daveuoft/page/17/mode/1up"
+     "verified": true,
+     "edition": "Pius Onyemechi Adiele, The Popes, the Catholic Church and the Transatlantic Enslavement of Black Africans 1418–1839 (2017), Latin appendix, pp. 502–504 (Reg. Vat. 431).",
+     "checked": "The preamble gives a crusading motive. The operative grant names Saracens, pagans, other unbelievers and enemies of Christ wherever situated and authorizes perpetual servitude. The grant contains no express restriction to combatants or to persons sentenced for crimes.",
+     "url": "https://www.epafpad.org/images/document/15074871/Vaticaan-N-transatlantische-slavernij-external_content.pdf-605-paginas1.pdf#page=518"
+    },
+    {
+     "label": "Nicholas V, Romanus Pontifex (8 January 1455)",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "Pius Onyemechi Adiele, The Popes, the Catholic Church and the Transatlantic Enslavement of Black Africans 1418–1839 (2017), Latin appendix, p. 505 ff. See also Frances G. Davenport, European Treaties, vol. I (1917), pp. 13–20 (Latin), pp. 20–26 (English).",
+     "checked": "The preamble reports that some Guineans and other Black Africans were taken by force and others obtained through exchange or purchase. It recites and confirms the earlier faculty.",
+     "url": "https://www.epafpad.org/images/document/15074871/Vaticaan-N-transatlantische-slavernij-external_content.pdf-605-paginas1.pdf#page=521"
     },
     {
      "label": "Paul III, Sublimis Deus (2 June 1537)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": true,
+     "edition": "Pius Onyemechi Adiele, The Popes, the Catholic Church and the Transatlantic Enslavement of Black Africans 1418–1839 (2017), Latin appendix, pp. 529–530.",
+     "checked": "The bull protects liberty and property for the Indians and other peoples coming to Christian notice, including those outside the faith. It declares contrary acts void and directs evangelization by preaching and example.",
+     "url": "https://www.epafpad.org/images/document/15074871/Vaticaan-N-transatlantische-slavernij-external_content.pdf-605-paginas1.pdf#page=545"
     },
     {
      "label": "Gregory XVI, In supremo apostolatus (3 December 1839)",
      "refs": [],
      "local": "none",
-     "verified": false
+     "verified": true,
+     "edition": "Pius Onyemechi Adiele, The Popes, the Catholic Church and the Transatlantic Enslavement of Black Africans 1418–1839 (2017), Latin appendix, pp. 537–539.",
+     "checked": "The Latin admonishes against unjustly molesting, despoiling or reducing people to servitude and against assisting such acts. It condemns the inhuman traffic and forbids clergy and laity to defend it as permissible.",
+     "url": "https://www.epafpad.org/images/document/15074871/Vaticaan-N-transatlantische-slavernij-external_content.pdf-605-paginas1.pdf#page=553"
     },
     {
      "label": "Vatican II, Gaudium et Spes 27 (1965)",
@@ -5764,7 +5820,7 @@
      "binding_status": "abrogated",
      "evidence": "D",
      "says": "Grant to the King of Portugal to invade, conquer and subjugate Saracens, pagans and other infidels and enemies of Christ wherever they are, to reduce their persons to perpetual servitude and to take their lands and goods; the motive stated is resistance to those who attack the faith. Confirmed in Romanus Pontifex (1455).",
-     "note": "Wording checked in the operative clause printed by Davenport (1917), p. 17, from Jordão’s Bullarium; the rest of Dum diversas is still to be read.",
+     "note": "The complete text gives a crusading rationale while the operative faculty names broad classes of persons. Romanus Pontifex also describes forcible capture and acquisition through trade.",
      "ext": "Nicholas V, Dum diversas"
     },
     {
@@ -5774,8 +5830,8 @@
      "formal_object": "authentic",
      "assent": "religious_submission",
      "binding_status": "not_juridical",
-     "evidence": "U",
-     "says": "The Indians and all other peoples, even outside the faith, are not to be deprived of their liberty or property, and are not to be enslaved.",
+     "evidence": "D",
+     "says": "Indians and other peoples coming to Christian notice retain liberty and property even when outside the faith. They are not to be enslaved, and contrary acts are void.",
      "ext": "Paul III, Sublimis Deus"
     },
     {
@@ -5785,8 +5841,8 @@
      "formal_object": "authentic",
      "assent": "religious_submission",
      "binding_status": "not_juridical",
-     "evidence": "U",
-     "says": "Condemns the trade in slaves, Black or of any race, as unworthy of the Christian name.",
+     "evidence": "D",
+     "says": "Warns against unjustly molesting, despoiling or enslaving Indians, Black Africans and others, as well as aiding such acts. Condemns the slave traffic and forbids defending it.",
      "ext": "Gregory XVI, In supremo apostolatus"
     },
     {
@@ -5798,8 +5854,7 @@
      "binding_status": "not_juridical",
      "evidence": "D",
      "quote": "intrinsically evil",
-     "says": "Acts by their object intrinsically evil, among which Gaudium et Spes 27 lists slavery.",
-     "note": "The list itself is in GS 27 and in VS 80; check that the site's excerpts include it."
+     "says": "Acts by their object intrinsically evil, among which Gaudium et Spes 27 lists slavery."
     }
    ],
    "matrix": [
@@ -5808,7 +5863,7 @@
      "b": "c3-vs",
      "level": "doctrinal",
      "result": "undetermined",
-     "why": "If Dum diversas authorises an act intrinsically evil, a papal act permitted evil; if the servitude it grants is penal servitude after a just war, a different object is at issue. The operative clause names a motive of war against those who attack the faith, but extends the grant to all infidels and enemies of Christ \"wherever they are\". Whether the rest of the bull limits it cannot be decided until the bull is read in full.",
+     "why": "The just-war reading would distinguish a historically recognized form of penal captivity from slavery as condemned in Veritatis Splendor. The complete grant has a crusading rationale but its operative wording gives no express limit to combatants or to a judicial sentence. Romanus Pontifex describes both forcible capture and commercial acquisition. The distinction requires independent evidence about the grant’s scope and application.",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
@@ -5818,7 +5873,7 @@
      "b": "c3-sd",
      "level": "juridical",
      "result": "potential_contradiction",
-     "why": "A grant of servitude over pagans against a declaration that peoples outside the faith may not be enslaved. Different addressees and circumstances; the principle in conflict is the same.",
+     "why": "Nicholas V granted a conquering power perpetual servitude over broadly named groups. Paul III upheld liberty and property of peoples outside the faith. The comparison turns on whether Nicholas’s grant authorized enslavement on grounds that Paul’s text excludes.",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
@@ -5841,33 +5896,33 @@
      "specifies"
     ]
    ],
-   "qualifications": "To be extracted from the bulls.",
+   "qualifications": "The documents have different addressees and purposes. Gregory XVI’s language on unjust enslavement and his condemnation of the traffic leave open how the brief was applied to existing ownership and whether particular sales were covered.",
    "reception": "Panzer and Maxwell read the history in opposite directions (a consistent condemnation; a long toleration); Noonan counts slavery as a case of moral teaching that changed.",
-   "contingency": "Not to be applied to escape the intrinsic-evil claim (stage 6 rule). A juridical grant is abrogated; its moral premise is the question.",
-   "development": "Undetermined.",
-   "hypothesis": "None yet. The site will not propose a reconciliation before the bulls are read. (U)",
+   "contingency": "The duration of a juridical grant and the moral character of acts it authorizes are distinct questions. A temporary authorization can have a morally wrongful object.",
+   "development": "The later witnesses document clearer protection of the liberty of peoples and condemnation of the trade and slavery. The remaining comparison concerns what Nicholas V’s grants actually permitted.",
+   "hypothesis": "A distinction between penal captivity and slavery could bear on a narrowly understood act of wartime captivity. Its application to these grants depends on evidence of a limiting rule or practice. (U)",
    "objection": "A pope granted a king power to enslave pagans in perpetuity; the Church now teaches slavery is intrinsically evil. That is a reversal of moral judgment in papal acts.",
-   "rebuttal": "Not yet attempted.",
+   "rebuttal": "The crusading preamble supplies context for a wartime reading. The breadth of the operative language and the account of African capture and purchase in Romanus Pontifex put the burden on evidence of actual limits.",
    "verdict": "unresolved_tension",
-   "confidence": "low",
-   "stage": 2,
+   "confidence": "medium",
+   "stage": 9,
    "gaps": [
     {
-     "what": "Dum diversas in full",
-     "source": "Jordão, Bullarium patronatus Portugalliae I (1868), p. 22; the narrative of the bull and any limiting clauses",
-     "settles": "Whether the bull itself limits the grant of servitude to enemies at war with Christians."
+     "what": "Scope and implementation of the grants",
+     "source": "Contemporary Portuguese legal instruments and documented uses of Dum diversas and Romanus Pontifex.",
+     "settles": "Whether the contemporary law or practice confined the grant to legally adjudicated captivity under just-war rules."
     },
     {
-     "what": "Sublimis Deus and In supremo apostolatus",
-     "source": "Bullarium; Acta Gregorii XVI",
-     "settles": "The scope of each condemnation."
+     "what": "The juridical reception of Paul III’s prohibition",
+     "source": "Pastorale officium (1537) and the later brief Non indecens videtur (1538), read against the independently transmitted Sublimis Deus.",
+     "settles": "Which sanction or instrument was withdrawn and how that action affected enforcement or reception of the substantive prohibition."
     }
    ],
-   "next_source": "Dum diversas in a critical edition.",
+   "next_source": "Trace the scope of the grants in contemporary Portuguese law and compare Pastorale officium with Non indecens videtur.",
    "audio": {
     "taught": "A fifteenth-century pope allowed the King of Portugal to enslave pagans; later popes condemned enslaving peoples and the slave trade; the Second Vatican Council and John Paul II called slavery an infamy and intrinsically evil.",
     "authority": "Papal bulls of different kinds; a conciliar constitution; an encyclical.",
-    "permanence": "Permanent: the later teaching that slavery is intrinsically evil. Unresolved: how the earlier grant relates to it. This site has not yet read the earlier bulls in full."
+    "permanence": "The later teaching condemns slavery as intrinsically evil. The earlier grant expressly authorized perpetual servitude. Whether any contemporary legal restriction narrowed that grant remains disputed."
    },
    "related_disputed": [],
    "related_since": [
@@ -5876,7 +5931,7 @@
    ],
    "regression": [],
    "provisional": true,
-   "source_verified": false,
+   "source_verified": true,
    "log": [
     {
      "date": "2026-11-18",
@@ -5889,9 +5944,13 @@
     {
      "date": "2026-11-28",
      "change": "Added secondary scholarship to the sources for the synthesis, including work that argues against the site's reading."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "Checked the full texts of the four early bulls in the published Latin appendix. Corrected the scope of the grants and the later condemnations and identified the remaining reception and implementation questions."
     }
    ],
-   "last_reviewed": "2026-11-28",
+   "last_reviewed": "2026-12-03",
    "gate": null,
    "research_sources": [
     {
@@ -5908,6 +5967,13 @@
      "url": "https://www.firstthings.com/article/2005/10/development-or-reversal",
      "note": "Dulles argues that no pope or council condemned slavery as such in absolute terms, and distinguishes, after Maritain, absolute bondage, never justifiable, from milder servitude that declined gradually."
     }
+   ],
+   "evidence_reviews": [
+    {
+     "question": "Does Dum diversas itself confine perpetual servitude to a judicial penalty after just war?",
+     "finding": "Its rationale is crusading. The operative words extend to broad groups wherever situated and provide no express limitation of that kind. Romanus Pontifex records capture and commercial acquisition.",
+     "test": "Look for a limiting rule in contemporary law and for how Portuguese and papal authorities applied the grant."
+    }
    ]
   },
   {
@@ -5917,7 +5983,7 @@
    "question": "Were the medieval rules allowing torture in inquisitorial procedure merely juridical, or did they assert a universal moral claim that later teaching denies?",
    "period": [
     866,
-    1993
+    1997
    ],
    "themes": [
     "torture",
@@ -5927,10 +5993,11 @@
    "issuers": [
     "Nicholas I",
     "Innocent IV",
+    "Clement IV",
     "Vatican II",
     "John Paul II"
    ],
-   "summary": "Nicholas I told the Bulgarians in 866 that confessions extracted by torture are against divine and human law. Innocent IV’s Ad extirpanda (1252) required civil magistrates to coerce confessions under stated limits. As H. A. Kelly shows, it was particular law addressed to north-Italian civil authorities and never entered the Liber Sextus. Gaudium et Spes §27 counts bodily or mental torments among infamies, and Veritatis Splendor §80 includes physical and mental torture among intrinsically evil acts. The tension concerns both what the medieval law commanded and what moral claim its command presupposed.",
+   "summary": "Nicholas I judged violent extraction of a confession incompatible with divine and human law. Innocent IV later required civil magistrates to compel confessions from captured heretics within stated limits. Clement IV’s renewal mandate required municipal incorporation and observance of the ordinances. The Catechism expressly rejects torture to extract confessions and acknowledges the practice in ecclesiastical tribunals. The unresolved question concerns the moral permission presupposed by the medieval requirement and the authority with which it was asserted.",
    "texts": [
     {
      "label": "Nicholas I, Responsa ad consulta Bulgarorum 86 (866)",
@@ -5951,6 +6018,15 @@
      "url": "https://archive.org/details/bullarumdiplomat03cath/page/556/mode/1up"
     },
     {
+     "label": "Clement IV, Ad extirpanda (3 November 1265), renewal mandate",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "Laerzio Cherubini, Magnum bullarium romanum, vol. I, Latin. Compare Bullarium Franciscanum, vol. III (CNRS TELMA, act 153707).",
+     "checked": "The mandate recalls the earlier papal ordinances, directs that the revised constitutions be incorporated and observed as municipal statutes, and assigns inquisitors a role in requiring compliance.",
+     "url": "https://www.documentacatholicaomnia.eu/01p/1265-1268%2C_SS_Clemens_IV%2C_Bullarium_%28Cherubini_vol_1_ff_158-176%29%2C_LT.pdf#page=15"
+    },
+    {
      "label": "Leo X, Exsurge Domine, proposition 33 (1520)",
      "refs": [
       "773"
@@ -5966,6 +6042,15 @@
      ],
      "local": "excerpt",
      "verified": true
+    },
+    {
+     "label": "Catechism of the Catholic Church §§2297–2298",
+     "refs": [],
+     "local": "none",
+     "verified": true,
+     "edition": "Vatican English edition.",
+     "checked": "The Catechism rejects torture to extract confessions and acknowledges adoption of Roman-law torture by Church pastors in their own tribunals.",
+     "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/ii_respect_for_the_dignity_of_persons.html"
     }
    ],
    "propositions": [
@@ -6009,7 +6094,7 @@
      "b": "c4-vs",
      "level": "doctrinal",
      "result": "undetermined",
-     "why": "Ad extirpanda commands civil magistrates to compel confession, within a limit, and gives as its reason that heretics are to be treated like thieves and robbers. It states no general moral proposition that such coercion is good, but a command presupposes that what it commands may lawfully be done. Conflict with Veritatis Splendor if that presupposition counts as a moral claim of the papal act; if the act is judged only as the adoption of contemporary civil procedure, the conflict is between a later moral teaching and a law. The text does not settle which.",
+     "why": "The medieval rule presupposed that the specified compulsion could lawfully be used. Particular legislation and its renewal establish that the procedure was prescribed within a jurisdiction. Whether the premise was also taught as a general moral proposition requires independent evidence. Catechism §2297 expressly includes coercion by violence to obtain a confession.",
      "same_subject": "disputed",
      "same_sense": "disputed",
      "same_time": false
@@ -6019,7 +6104,7 @@
      "b": "c4-vs",
      "level": "doctrinal",
      "result": "no_conflict",
-     "why": "Nicholas I and John Paul II reject coerced confession on the same ground.",
+     "why": "Both reject violence used to extract confessions. Nicholas I explicitly requires a voluntary confession and explains the risk and guilt of inducing a false one. Veritatis Splendor classifies physical and mental torture by its moral object.",
      "same_subject": true,
      "same_sense": true,
      "same_time": false
@@ -6050,27 +6135,28 @@
      "c4-ae",
      "c4-vs",
      "potential_contradiction"
-    ],
-    [
-     "c4-n1",
-     "c4-ae",
-     "potential_contradiction"
     ]
    ],
    "qualifications": "Ad extirpanda, law 25, limits compulsion to what avoids loss of limb and danger of death (citra membri diminutionem et mortis periculum).",
-   "reception": "Historians of canon law (Kuttner, Peters) treat the permission as reception of Roman procedure; moralists differ on whether a moral claim was implied.",
+   "reception": "The 1265 mandate renews enforcement of the ordinances and provides for inquisitorial oversight. Kelly identifies the original ordinance as particular law for north-Italian magistrates and treats the compulsion in the context of Roman procedure. Catechism §2298 acknowledges its adoption in ecclesiastical tribunals as well.",
    "contingency": "Not to be used to dissolve an intrinsic-evil claim (stage 6 rule).",
-   "development": "Undetermined.",
+   "development": "Nicholas I’s opposition to violent extraction and the later condemnation agree on the specific practice. The intervening law prescribed a form of coercion used to obtain confessions. The dispute concerns the status of that presupposed permission.",
    "hypothesis": "Provisionally, Ad extirpanda was a binding particular law adopting a civil procedure. Its authority as law is distinct from the authority of a general moral teaching. Whether its command nonetheless asserted a contrary moral permission remains unresolved. (U)",
    "objection": "A pope permitted torture by law; the Church now teaches torture is intrinsically evil.",
-   "rebuttal": "Kelly’s account qualifies Blötzer’s description of an initial papal authorisation: the command was a particular ordinance and did not enter the Liber Sextus as general canon law. Nicholas I had already opposed obtaining confessions by torture. The legal distinction limits the scope and weight of the ordinance while leaving open what judgment about the action it presupposed.",
+   "rebuttal": "The jurisdiction and form of the ordinance limit the weight of its claim. Its binding enforcement and renewal still require an account of the moral permission it presupposed. The Catechism expressly acknowledges the historical adoption of the practice.",
    "verdict": "unresolved_tension",
-   "confidence": "low",
-   "stage": 2,
-   "gaps": [],
-   "next_source": "The later reissues of Ad extirpanda (Alexander IV, Clement IV) in the Turin Bullarium, for whether the law was renewed as procedure or with a moral reason.",
+   "confidence": "medium",
+   "stage": 9,
+   "gaps": [
+    {
+     "what": "Changes in the coercion clause across the later reissues",
+     "source": "Collate Alexander IV’s 1259 renewal and the full constitutions attached to Clement IV’s 1265 mandate against Innocent IV’s law 25.",
+     "settles": "Whether the wording, subjects or limits of compulsion changed, and whether any reissue teaches a general moral permission in addition to enforcing a procedure."
+    }
+   ],
+   "next_source": "Collate the Alexander IV and Clement IV reissue texts at the coercion clause, including their recipients and any stated justification.",
    "audio": {
-    "taught": "In 866 Nicholas I said that confessions forced by torture are against God's law. In 1252 Innocent IV let civil courts use limited torture on heretics. The Second Vatican Council and John Paul II taught that torture is an infamy and intrinsically evil.",
+    "taught": "Nicholas I rejected torture to obtain a confession. Innocent IV required civil authorities to compel confessions from captured heretics within stated limits. The Catechism rejects torture to extract confessions and acknowledges that Church tribunals adopted Roman-law torture.",
     "authority": "A papal letter of guidance; a papal law, since abrogated; a conciliar constitution and an encyclical.",
     "permanence": "The later texts teach that torture is intrinsically evil. The medieval rule was particular law. The moral premise of that law remains disputed."
    },
@@ -6102,9 +6188,13 @@
     {
      "date": "2026-11-28",
      "change": "Added Kelly and gave a provisional authority-level reading of Ad extirpanda as particular law."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "Added Clement IV’s renewal mandate and Catechism §§2297–2298. Distinguished papal enforcement, historical practice, and the still-disputed authority of the moral permission."
     }
    ],
-   "last_reviewed": "2026-11-28",
+   "last_reviewed": "2026-12-03",
    "gate": null,
    "research_sources": [
     {
@@ -6120,6 +6210,13 @@
      "citation": "The Catholic Historical Review 101.4 (2015), pp. 754 ff. DOI 10.1353/cat.2015.0261. Open copy in UC eScholarship.",
      "url": "https://escholarship.org/content/qt0xd5815c/qt0xd5815c.pdf?t=s8qqhr",
      "note": "Kelly argues that the common view that the medieval Church rejected judicial torture rests on a misreading of Gratian, whose canons approve torturing witnesses and sometimes defendants. He notes that Nicholas I condemned extracting confession by beating because confession must be voluntary. Ad extirpanda was addressed to north-Italian civil authorities, never became general law and was not taken into the Liber Sextus."
+    }
+   ],
+   "evidence_reviews": [
+    {
+     "question": "Was the coercion an isolated local abuse?",
+     "finding": "Innocent IV prescribed compulsion by ordinance. Clement IV’s mandate renewed enforcement, and the Catechism acknowledges historical use in ecclesiastical tribunals.",
+     "test": "Read the reissued coercion clauses to determine the scope and rationale of the rule across the papal renewals."
     }
    ]
   },
