@@ -199,12 +199,12 @@ python3 -m unittest discover -s tests
 python3 build/build.py --out dist --strict
 node --check dist/research/app.js
 node --check dist/dogmatica/app.js
-npm install --no-save --package-lock=false playwright
-npx playwright install chromium
+npm install --no-save --package-lock=false playwright@1.65.2
+npx playwright install --only-shell chromium
 node tests/browser-smoke.cjs
 ```
 
-The browser smoke test starts its own local server and checks representative desktop/mobile research workflows. The CI workflow installs Chromium dependencies as needed. A passing build is not an academic review or complete accessibility audit. Check deployment separately after merging.
+The browser smoke test starts its own local server and checks representative desktop/mobile research workflows. CI uses the preinstalled Google Chrome on Ubuntu 24.04 LTS to avoid repeated OS dependency installation and browser downloads. If Chrome is absent, it downloads only the Chromium headless shell; missing system dependencies fail validation rather than silently skipping tests. To use installed Chrome locally, set `PW_BROWSER_CHANNEL=chrome` when invoking the smoke test. See [CI pipeline](docs/CI-PIPELINE.md) for timings and release gates. A passing build is not an academic review or complete accessibility audit. Check deployment separately after merging.
 
 The build stops on problems (a reference to an entry that does not exist, an unknown grade) and prints notes on things worth a look (an "n." reference that points nowhere, a DS number given to two entries, a weight range that can never apply); `--strict` makes the notes stop it too. The reader's page is small: the app, styles and data are separate files named by their content, so browsers keep them until they change. Once a month another Action runs `tools/check_links.py`, which checks the external links.
 
