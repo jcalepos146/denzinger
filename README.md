@@ -10,6 +10,7 @@ Eodem Sensu is a searchable English edition of Denzinger’s *Enchiridion Symbol
 | Read a document | [Lumen gentium §25](https://jcalepos146.github.io/denzinger/lg/25/) or [all included passages](https://jcalepos146.github.io/denzinger/lg/) |
 | Verify a source | [Sources and coverage](https://jcalepos146.github.io/denzinger/#library) and [Source editions](https://jcalepos146.github.io/denzinger/editions/) |
 | Browse a teaching | [Doctrinal threads](https://jcalepos146.github.io/denzinger/#threads) and [continuity research](https://jcalepos146.github.io/denzinger/#continuity) |
+| Explore systematic theology | [Dogmatica](https://jcalepos146.github.io/denzinger/dogmatica/) — editorial pilot articles, draft ledger and source workbench |
 | Track development | [Development & roadmap](https://jcalepos146.github.io/denzinger/progress/) and [editorial progress method](docs/DEVELOPMENT-OBSERVATORY.md) |
 | Use the data | [Export index](https://jcalepos146.github.io/denzinger/data/index.json), [AI client guide](https://jcalepos146.github.io/denzinger/llms.txt), and [Atom feed](https://jcalepos146.github.io/denzinger/feed.xml) |
 

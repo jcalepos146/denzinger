@@ -37,11 +37,16 @@ def validate(data, root=ROOT):
                 if path.is_absolute() or ".." in path.parts or "private" in path.parts or path.name == "sealed.json" or not (root / path).is_file():
                     raise ValueError("Evidence must be an existing public repository file: " + p)
     last = ""
+    labels_seen = set()
     for snapshot in data["history"]:
         stamp = snapshot["date"]
         date.fromisoformat(stamp)
-        if stamp <= last or stamp > data["asOf"] or set(snapshot["counts"]) != WORKSTREAMS or not snapshot.get("label"):
+        if stamp < last or stamp > data["asOf"] or set(snapshot["counts"]) != WORKSTREAMS or not snapshot.get("label"):
             raise ValueError("Invalid history snapshot " + stamp)
+        key = (stamp, snapshot["label"])
+        if key in labels_seen:
+            raise ValueError("Duplicate release snapshot")
+        labels_seen.add(key)
         last = stamp
         for c in snapshot["counts"].values():
             if type(c["complete"]) is not int or type(c["total"]) is not int or not 0 <= c["complete"] <= c["total"] or c["total"] == 0:
@@ -108,7 +113,8 @@ def build_progress(d, out, url, built, head, repo):
     root = Path(out) / "progress"
     root.mkdir(parents=True, exist_ok=True)
     atlas = json.loads((Path(out) / "research" / "data.json").read_text(encoding="utf-8"))
-    corpus = {"Magisterial entries": len(d["entries"]), "Explicit source records": len(d["document_metadata"]),
+    dogmatica = json.loads((Path(out) / "dogmatica" / "data.json").read_text(encoding="utf-8"))
+    corpus = {"Dogmatica pilot article drafts": len(dogmatica["articles"]), "New draft proposition records": len(dogmatica["drafts"]), "Combined indexed proposition records": dogmatica["indexed_count"], "Individually reviewed in new ledger": dogmatica["individually_reviewed"], "Magisterial entries": len(d["entries"]), "Explicit source records": len(d["document_metadata"]),
               "Historical scan editions": len(atlas["books"]), "Public proposition records": len(atlas["propositions"]),
               "Graph nodes": len(atlas["nodes"]), "Graph relationships": len(atlas["edges"]),
               "Passages awaiting proposition review": len(atlas.get("candidates", []))}

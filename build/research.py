@@ -5,7 +5,7 @@ from urllib.parse import quote
 
 SRC = Path(__file__).resolve().parents[1] / "src"
 
-def make_research(d, shelf):
+def make_research(d, shelf, dogmatica=None):
     entries = {e["id"]: e for e in d["entries"]}
     nodes, edges, props, candidates = {}, [], [], {}
     def node(key, label, kind, href, **meta):
@@ -60,6 +60,28 @@ def make_research(d, shelf):
                 edge(b, x, "external citation", origin="Continuity research")
         for x, y, kind in c.get("edges", []):
             edge(ids.get(x), ids.get(y), kind, origin="Editorial case " + c["id"])
+    if dogmatica:
+        for article in dogmatica["articles"]:
+            aid = node("article:" + article["id"], article["title"], "encyclopedia draft", "../dogmatica/#articles?article=" + quote(article["id"], safe=""))
+            for _, _, refs in article["sections"]:
+                for ref in refs:
+                    edge(aid, entry(ref), "article source", origin="Dogmatica editorial draft")
+            for pid in article["props"]:
+                edge(aid, "prop:" + pid, "article reference", origin="Dogmatica editorial draft")
+        for school in dogmatica["schools"]:
+            sid = node("school:" + school["id"], school["name"], "school profile", "../dogmatica/#schools?school=" + quote(school["id"], safe=""))
+            for author in school["authors"]:
+                au = node("author:" + author["name"], author["name"], "historical author", "../dogmatica/#schools?school=" + quote(school["id"], safe=""))
+                edge(sid, au, "profile includes", origin="Dogmatica research outline")
+                for pid in author["props"]:
+                    edge(au, "prop:" + pid, "cited in research", origin="Dogmatica profile")
+            for article in dogmatica["articles"]:
+                if school["id"] in article["profiles"]:
+                    edge("article:" + article["id"], sid, "research profile", origin="Dogmatica editorial draft")
+        for p in dogmatica["drafts"]:
+            pid = node("draft:" + p["id"], p["id"] + " · " + p["statement"], "draft proposition", "../dogmatica/#ledger?draft=" + quote(p["id"], safe=""))
+            edge(pid, entry(p["ref"]), "draft source", origin="Dogmatica editorial draft")
+            edge("article:" + p["topic"], pid, "draft proposition", origin="Dogmatica editorial draft")
     # Connect already indexed passages to source inventory records; no inferred doctrinal edges.
     for doc in d.get("document_metadata", []):
         refs = [ref for ref in doc.get("entryIds", []) if "entry:" + ref in nodes]
@@ -85,7 +107,9 @@ def build_research(d, out, url, built, head):
     root = Path(out) / "research"
     root.mkdir(parents=True, exist_ok=True)
     shelf = json.loads((SRC / "data" / "shelf.json").read_text(encoding="utf-8"))
-    data = make_research(d, shelf)
+    dogmatica = json.loads((Path(out) / "dogmatica" / "data.json").read_text(encoding="utf-8")) if (Path(out) / "dogmatica" / "data.json").exists() else None
+    data = make_research(d, shelf, dogmatica)
+    data["draftPropositions"] = len(dogmatica["drafts"]) if dogmatica else 0
     data["built"] = built
     (root / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     for name in ("app.js", "style.css"):

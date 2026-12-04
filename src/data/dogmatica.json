@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": 1,
+  "notice": "Editorial drafts sourced to the existing public corpus. No new claim is individually verified, officially classified, or independently reviewed; paraphrases may overlap existing continuity propositions.",
+  "divisions": [
+    {
+      "id": "revelation",
+      "title": "De Revelatione",
+      "description": "Revelation, Scripture and Tradition"
+    },
+    {
+      "id": "god",
+      "title": "De Deo",
+      "description": "God and Trinity"
+    },
+    {
+      "id": "creation",
+      "title": "De Creatione",
+      "description": "Creation and original sin"
+    },
+    {
+      "id": "incarnation",
+      "title": "De Verbo Incarnato",
+      "description": "Christology and redemption"
+    },
+    {
+      "id": "grace",
+      "title": "De Gratia",
+      "description": "Grace, justification and predestination"
+    },
+    {
+      "id": "church",
+      "title": "De Ecclesia",
+      "description": "Ecclesiology and magisterial authority"
+    },
+    {
+      "id": "sacraments",
+      "title": "De Sacramentis",
+      "description": "Sacramental theology"
+    },
+    {
+      "id": "last-things",
+      "title": "De Novissimis",
+      "description": "Death, judgment and eternal life"
+    }
+  ],
+  "articles": [
+    {
+      "id": "grace",
+      "title": "Grace",
+      "latin": "De gratia",
+      "question": "How does divine grace precede and assist free human action?",
+      "overview": "The African and Orange texts oppose accounts of salvation that make the first salutary motion independent of grace. Trent distinguishes prevenient divine assistance from the free assent it enables; its decree does not settle every scholastic theory of efficacy.",
+      "sections": [
+        [
+          "Scriptural loci",
+          "John 15:5; Phil 2:13; Rom 5:5; Eph 2:8",
+          [
+            "105",
+            "177",
+            "190",
+            "199"
+          ]
+        ],
+        [
+          "Magisterial boundaries",
+          "Grace precedes faith and good willing; the will's cooperation is not erased.",
+          [
+            "176",
+            "178",
+            "797",
+            "814"
+          ]
+        ],
+        [
+          "Controversy and permissible inquiry",
+          "Paul V's instruction forbids the opposing parties in the De auxiliis debate to censure one another; Cum occasione condemns the specified universal denial of resistance.",
+          [
+            "1090",
+            "1093",
+            "1095"
+          ]
+        ]
+      ],
+      "cases": [
+        "A1",
+        "A3",
+        "A7"
+      ],
+      "profiles": [
+        "augustinian",
+        "thomist",
+        "molinist"
+      ],
+      "props": [
+        "a7-mol",
+        "a7-ban",
+        "a7-pv",
+        "a1-p2"
+      ],
+      "books": [
+        "graceactualhabit00pohluoft",
+        "patrologiaecur44mign"
+      ],
+      "gaps": "Compare the original languages of Orange and Trent and the full De auxiliis sources before grading finer scholastic conclusions.",
+      "status": "editorial draft — independent source review pending"
+    },
+    {
+      "id": "justification",
+      "title": "Justification",
+      "latin": "De iustificatione",
+      "question": "What changes in a person justified by Christ, and what role do faith and works play?",
+      "overview": "Trent's decree describes justification as remission and inward renewal, gratuitously given through Christ. It distinguishes preparation, the causes of justification, growth in justice, loss of grace and restoration; the canons must be read with the decree and their precise qualifications.",
+      "sections": [
+        [
+          "Scriptural loci",
+          "Rom 3:22–24; Rom 5:5; Gal 5:6; Jas 2:24",
+          [
+            "799",
+            "800",
+            "801",
+            "803"
+          ]
+        ],
+        [
+          "Magisterial boundaries",
+          "Prior works do not earn initial justification; received justice grows through grace-enabled good works.",
+          [
+            "801",
+            "803",
+            "811",
+            "821",
+            "834",
+            "842"
+          ]
+        ],
+        [
+          "Controversies",
+          "Read the qualified condemnation of faith alone alongside the decree, not as a rejection of the necessity of faith.",
+          [
+            "819",
+            "801",
+            "802",
+            "807"
+          ]
+        ]
+      ],
+      "cases": [
+        "A1",
+        "A3",
+        "A5"
+      ],
+      "profiles": [
+        "augustinian",
+        "thomist",
+        "molinist"
+      ],
+      "props": [
+        "a1-cooperate",
+        "a3-tr",
+        "a5-t7"
+      ],
+      "books": [
+        "graceactualhabit00pohluoft",
+        "synopsistheologi02tanq"
+      ],
+      "gaps": "Verify original-language formulations, editions and the historical positions of the competing schools; a full ecumenical comparison is a separate project.",
+      "status": "editorial draft — independent source review pending"
+    },
+    {
+      "id": "predestination",
+      "title": "Predestination",
+      "latin": "De praedestinatione",
+      "question": "How are election, divine foreknowledge, redemption and human culpability distinguished?",
+      "overview": "Orange rejects predestination to evil by divine power. Quierzy and Valence use different formulations of predestination and reprobation; the continuity case tests their precise objects rather than treating the vocabulary as interchangeable. Trent distinguishes universal redemption from reception of its fruit and rejects certainty of election without special revelation.",
+      "sections": [
+        [
+          "Scriptural loci",
+          "Rom 8:29; Rom 9:21–23; 1 Tim 2:4; Eph 1:11",
+          [
+            "316",
+            "318",
+            "322"
+          ]
+        ],
+        [
+          "Magisterial boundaries",
+          "Distinguish God's gifts, just punishment, and culpable evil; do not equate the regional councils' authority with Trent's.",
+          [
+            "199",
+            "316",
+            "321",
+            "322",
+            "795",
+            "805",
+            "827"
+          ]
+        ],
+        [
+          "Controversies",
+          "The fifth Jansenist proposition has a specified condemned sense; the wording and censure must travel together.",
+          [
+            "1096",
+            "795"
+          ]
+        ]
+      ],
+      "cases": [
+        "A1",
+        "A6",
+        "A7"
+      ],
+      "profiles": [
+        "augustinian",
+        "thomist",
+        "molinist",
+        "congruist"
+      ],
+      "props": [
+        "a6-qpred",
+        "a6-vpred",
+        "a6-trent",
+        "a1-p5"
+      ],
+      "books": [
+        "patrologiaecursu0045mign",
+        "graceactualhabit00pohluoft"
+      ],
+      "gaps": "Check the complete local councils, Augustine's original treatises, and the exact status of individual scholastic theses; avoid declaring one permitted school dogma.",
+      "status": "editorial draft — independent source review pending"
+    },
+    {
+      "id": "perseverance",
+      "title": "Final perseverance",
+      "latin": "De dono perseverantiae",
+      "question": "How should the justified understand perseverance, hope and the possibility of falling?",
+      "overview": "Orange calls even the regenerate to pray for continued divine assistance. Trent treats perseverance as God's gift while affirming firm hope, the possibility of losing grace, and the need for special divine assistance. Absolute certainty without special revelation is distinguished from confidence in God's aid.",
+      "sections": [
+        [
+          "Scriptural loci",
+          "Matt 10:22; Phil 2:12–13; 1 Cor 10:12",
+          [
+            "806",
+            "832"
+          ]
+        ],
+        [
+          "Magisterial boundaries",
+          "Perseverance depends on special divine assistance; justification is not an assurance that one can never fall.",
+          [
+            "183",
+            "805",
+            "806",
+            "826",
+            "832",
+            "833"
+          ]
+        ],
+        [
+          "Controversies",
+          "The case on efficacious grace concerns the scope of resistance, not a general definition of every theory of final perseverance.",
+          [
+            "1090",
+            "1093"
+          ]
+        ]
+      ],
+      "cases": [
+        "A1",
+        "A7"
+      ],
+      "profiles": [
+        "augustinian",
+        "thomist",
+        "molinist"
+      ],
+      "props": [
+        "a1-p2",
+        "a7-tr",
+        "a7-co"
+      ],
+      "books": [
+        "patrologiaecursu0045mign",
+        "graceactualhabit00pohluoft"
+      ],
+      "gaps": "Add a verified passage-level edition of Augustine's De dono perseverantiae and distinguish its historical reception from later school formulations.",
+      "status": "editorial draft — independent source review pending"
+    },
+    {
+      "id": "concupiscence",
+      "title": "Concupiscence and original sin",
+      "latin": "De concupiscentia",
+      "question": "What remains after baptism, and how are inclination, guilt and consent distinguished?",
+      "overview": "Trent's original-sin decree distinguishes the remission of original guilt from the remaining inclination against which the baptized struggle. The Baius case records Augustine's different uses of sin-language and competing interpretations; a quotation must be read with its subject, state and qualifications.",
+      "sections": [
+        [
+          "Scriptural loci",
+          "Rom 5:12; Rom 6:4; Rom 8:1; Exod 20:17",
+          [
+            "175",
+            "789",
+            "792",
+            "1075"
+          ]
+        ],
+        [
+          "Magisterial boundaries",
+          "Baptism remits original sin; remaining inclination in the baptized does not harm those who do not consent and resist by grace.",
+          [
+            "790",
+            "791",
+            "792"
+          ]
+        ],
+        [
+          "Controversies",
+          "The Baius condemnations require attention to the exact proposition and censure, including the distinction between inclination and voluntary consent.",
+          [
+            "1074",
+            "1075",
+            "1080"
+          ]
+        ]
+      ],
+      "cases": [
+        "A5"
+      ],
+      "profiles": [
+        "augustinian",
+        "thomist",
+        "historical-controversies"
+      ],
+      "props": [
+        "a5-tr",
+        "a5-dn1",
+        "a5-dn2",
+        "a5-cj5",
+        "a5-cj6",
+        "a5-est"
+      ],
+      "books": [
+        "patrologiaecur44mign",
+        "graceactualhabit00pohluoft"
+      ],
+      "gaps": "Estius and Scheeben citations in the existing case still require edition and page verification; do not infer a definition of the formal nature of original sin from an editorial synthesis.",
+      "status": "editorial draft — independent source review pending"
+    }
+  ],
+  "schools": [
+    {
+      "id": "augustinian",
+      "name": "Augustinian traditions",
+      "kind": "Patristic reception and later schools",
+      "description": "Augustine is a primary patristic witness, not a single later scholastic school. The existing public case records distinct uses of concupiscence and the divine will to save. Later Augustinian authors require separate profiles and source verification.",
+      "authors": [
+        {
+          "name": "Augustine of Hippo",
+          "props": [
+            "a3-aug",
+            "a5-dn1",
+            "a5-dn2",
+            "a5-cj5",
+            "a5-cj6"
+          ],
+          "books": [
+            "patrologiaecur44mign",
+            "patrologiaecursu0045mign"
+          ]
+        }
+      ],
+      "next": "Acquire Noris and Berti in identified editions; avoid assimilating Augustine to any one later system."
+    },
+    {
+      "id": "thomist",
+      "name": "Thomist traditions",
+      "kind": "Scholastic research profile",
+      "description": "The public De auxiliis case describes Báñez as distinguishing an inviting aid that may be refused from properly efficacious aid with which actual dissent cannot coexist. This is an editorial account of a theologian's position, not a dogmatic definition.",
+      "authors": [
+        {
+          "name": "Thomas Aquinas",
+          "props": [
+            "a5-aq"
+          ],
+          "books": []
+        },
+        {
+          "name": "Domingo Báñez",
+          "props": [
+            "a7-ban"
+          ],
+          "books": []
+        }
+      ],
+      "next": "Locate the cited Disputatio and Responsio editions and compare original wording; add Garrigou-Lagrange only after rights review."
+    },
+    {
+      "id": "molinist",
+      "name": "Molinist traditions",
+      "kind": "Scholastic research profile",
+      "description": "The public De auxiliis case describes Molina as allowing different free responses to equal interior aids, with divine knowledge of what persons would freely do in given circumstances. Preserve the distinction between this theological account and the magisterial boundaries.",
+      "authors": [
+        {
+          "name": "Luis de Molina",
+          "props": [
+            "a7-mol"
+          ],
+          "books": []
+        }
+      ],
+      "next": "Locate the cited Concordia edition, verify disputations 12 and 52, then research Lessius."
+    },
+    {
+      "id": "congruist",
+      "name": "Congruist traditions",
+      "kind": "Research outline only",
+      "description": "The proposed research scope includes Suárez and Bellarmine. No specific thesis is classified here pending exact primary passages; this label is not a claim of uniformity.",
+      "authors": [
+        {
+          "name": "Francisco Suárez",
+          "props": [],
+          "books": []
+        },
+        {
+          "name": "Robert Bellarmine",
+          "props": [],
+          "books": []
+        }
+      ],
+      "next": "Identify primary texts on the aids of grace and record their qualifications."
+    },
+    {
+      "id": "scotist",
+      "name": "Scotist traditions",
+      "kind": "Research outline only",
+      "description": "A future research collection for Scotus and later Franciscan theologians. No position is assigned without a cited primary source.",
+      "authors": [
+        {
+          "name": "John Duns Scotus",
+          "props": [],
+          "books": []
+        }
+      ],
+      "next": "Locate authoritative editions and identify relevant questions on grace."
+    },
+    {
+      "id": "historical-controversies",
+      "name": "Historical controversies",
+      "kind": "Condemned propositions and historical witnesses",
+      "description": "Baius, Jansenius and Quesnel are studied as distinct historical authors; the precise wording, censure and sense of a condemned proposition must be preserved. Do not treat all their writings as identical or a permitted school.",
+      "authors": [
+        {
+          "name": "Michael Baius",
+          "props": [
+            "a5-74",
+            "a5-75",
+            "a5-cens"
+          ],
+          "books": []
+        },
+        {
+          "name": "Cornelius Jansenius",
+          "props": [
+            "a1-p1",
+            "a1-p2",
+            "a1-p3",
+            "a1-p4",
+            "a1-p5"
+          ],
+          "books": []
+        },
+        {
+          "name": "Pasquier Quesnel",
+          "props": [
+            "a3-13",
+            "a3-apology"
+          ],
+          "books": []
+        },
+        {
+          "name": "Willem Hessels van Est (Estius)",
+          "props": [
+            "a5-est"
+          ],
+          "books": []
+        }
+      ],
+      "next": "Verify editions and distinguish source wording, censorship, and later interpretations."
+    }
+  ],
+  "drafts": [
+    {
+      "id": "dg-101-01",
+      "ref": "101",
+      "source": "Carthage",
+      "topic": "concupiscence",
+      "statement": "The synod rejects the claim that Adam would have died bodily by natural necessity even without sin.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-102-01",
+      "ref": "102",
+      "source": "Carthage",
+      "topic": "concupiscence",
+      "statement": "The synod rejects denying that infants contract original sin from Adam and truly receive baptism for its remission.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-103-01",
+      "ref": "103",
+      "source": "Carthage",
+      "topic": "grace",
+      "statement": "Justifying grace helps prevent future sins as well as remit sins already committed.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-104-01",
+      "ref": "104",
+      "source": "Carthage",
+      "topic": "grace",
+      "statement": "Grace gives the power to love and carry out what the divine commandments teach, not merely knowledge of them.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-105-01",
+      "ref": "105",
+      "source": "Carthage",
+      "topic": "grace",
+      "statement": "The synod rejects reducing grace to an aid that merely makes fulfilment of divine commands easier.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-106-01",
+      "ref": "106",
+      "source": "Carthage",
+      "topic": "perseverance",
+      "statement": "The synod rejects interpreting the confession of sin in 1 John 1:8 as merely an expression of humility rather than truth.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-107-01",
+      "ref": "107",
+      "source": "Carthage",
+      "topic": "perseverance",
+      "statement": "The synod rejects restricting the saints' petition for forgiveness in the Lord's Prayer to the sins of others.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-108-01",
+      "ref": "108",
+      "source": "Carthage",
+      "topic": "perseverance",
+      "statement": "The saints' petition for forgiveness is truthful, not merely humble.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-174-01",
+      "ref": "174",
+      "source": "Orange II",
+      "topic": "concupiscence",
+      "statement": "Adam's transgression harmed the whole person, not the body alone.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-175-01",
+      "ref": "175",
+      "source": "Orange II",
+      "topic": "concupiscence",
+      "statement": "Adam's transgression harmed his descendants through both bodily death and sin.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-176-01",
+      "ref": "176",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "The invocation of grace itself depends on grace.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-177-01",
+      "ref": "177",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Even the will to be cleansed of sin is produced by the operation of the Holy Spirit.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-178-01",
+      "ref": "178",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "The beginning and desire of faith come through grace, not naturally from us.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-179-01",
+      "ref": "179",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "The Holy Spirit enables the salutary acts of believing, willing and seeking as one ought.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-180-01",
+      "ref": "180",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Natural powers alone cannot produce the thought, choice or assent requisite for eternal salvation.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-181-01",
+      "ref": "181",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "No person comes to baptismal grace by unaided free will.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-182-01",
+      "ref": "182",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "God operates in and with us when we do good.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-183-01",
+      "ref": "183",
+      "source": "Orange II",
+      "topic": "perseverance",
+      "statement": "Even the regenerate should continually implore divine assistance to continue in good works and attain a good end.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-184-01",
+      "ref": "184",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "A fitting vow to God presupposes what is received from God.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-185-01",
+      "ref": "185",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "God loves us as we shall be by his gift, not as we are by our own merit.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-186-01",
+      "ref": "186",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Free will weakened through Adam is repaired through the grace of baptism.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-187-01",
+      "ref": "187",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Deliverance from misery presupposes God's preceding mercy.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-188-01",
+      "ref": "188",
+      "source": "Orange II",
+      "topic": "concupiscence",
+      "statement": "Adam's transgression changed him for the worse, whereas grace changes the faithful for the better.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-189-01",
+      "ref": "189",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "The recipient of divine gifts must not boast as if they were self-acquired.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-190-01",
+      "ref": "190",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Christian fortitude proceeds from charity poured into the heart by the Holy Spirit.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-191-01",
+      "ref": "191",
+      "source": "Orange II",
+      "topic": "justification",
+      "statement": "Grace is not owed to prior merits; it precedes the good works for which reward is due.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-192-01",
+      "ref": "192",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Even unfallen human nature would not save itself without the Creator's aid.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-193-01",
+      "ref": "193",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "God acts in human beings, and their good acts depend on divine action.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-194-01",
+      "ref": "194",
+      "source": "Orange II",
+      "topic": "justification",
+      "statement": "Neither natural powers nor the law by themselves justify; Christ's grace is necessary.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-195-01",
+      "ref": "195",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "Whatever truth and justice a person possesses comes from God.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-196-01",
+      "ref": "196",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "When people willingly serve God, their good willing is prepared and ordered by him.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-197-01",
+      "ref": "197",
+      "source": "Orange II",
+      "topic": "perseverance",
+      "statement": "The branches receive their life from the vine, rather than conferring life upon it.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-198-01",
+      "ref": "198",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "The love by which we truly love God is itself God's gift.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-199-01",
+      "ref": "199",
+      "source": "Orange II",
+      "topic": "predestination",
+      "statement": "The council anathematizes the claim that some are predestined to evil by divine power.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-788-01",
+      "ref": "788",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "Adam lost the holiness and justice in which he had been established through his transgression.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-789-01",
+      "ref": "789",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "Adam's transgression injured his posterity as well as himself.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-790-01",
+      "ref": "790",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "Original sin is transmitted by propagation, not imitation.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-791-01",
+      "ref": "791",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "Infants are to be baptized for the remission of original sin even when their parents are baptized.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-792-01",
+      "ref": "792",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "The grace conferred in baptism remits the guilt of original sin.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-793-01",
+      "ref": "793",
+      "source": "Trent, session VI, decree",
+      "topic": "grace",
+      "statement": "Free will was weakened, but not extinguished, by Adam's fall.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-794-01",
+      "ref": "794",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "The Father sent Christ to redeem those under the law and bring the Gentiles to justice.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-795-01",
+      "ref": "795",
+      "source": "Trent, session VI, decree",
+      "topic": "predestination",
+      "statement": "Christ died for all, but the benefit of his passion is received by those to whom its merit is communicated.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-796-01",
+      "ref": "796",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "After the promulgation of the Gospel, translation into the state of grace requires the laver of regeneration or the desire for it.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-797-01",
+      "ref": "797",
+      "source": "Trent, session VI, decree",
+      "topic": "grace",
+      "statement": "Adult justification begins with God's prevenient vocation through Christ, without preceding merits.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-798-01",
+      "ref": "798",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Those preparing for justification are assisted by grace in their movement toward faith, hope, repentance and baptism.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-799-01",
+      "ref": "799",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Justification is not merely remission of sins but also sanctification and renewal of the interior person.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-800-01",
+      "ref": "800",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "In justification the gifts of faith, hope and charity are infused together with remission of sins.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-801-01",
+      "ref": "801",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Neither faith nor works preceding justification merit the grace of justification itself.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-802-01",
+      "ref": "802",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Confidence in one's own absolution is not by itself the cause of justification.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-803-01",
+      "ref": "803",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "The justified increase in received justice through faith cooperating with good works.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-804-01",
+      "ref": "804",
+      "source": "Trent, session VI, decree",
+      "topic": "perseverance",
+      "statement": "The justified remain bound to observe God's commandments, which divine assistance enables them to keep.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-805-01",
+      "ref": "805",
+      "source": "Trent, session VI, decree",
+      "topic": "predestination",
+      "statement": "Apart from special revelation, one cannot know with certainty whom God has chosen for himself.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-806-01",
+      "ref": "806",
+      "source": "Trent, session VI, decree",
+      "topic": "perseverance",
+      "statement": "Final perseverance is a gift from God; one should place firm hope in divine assistance without promising oneself absolute certainty.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-807-01",
+      "ref": "807",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Those who fall from justification can recover lost grace through penance, moved by God and through Christ's merit.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-808-01",
+      "ref": "808",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Justifying grace is lost through any mortal sin, not only infidelity.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-809-01",
+      "ref": "809",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "For those who persevere in grace, eternal life is both graciously promised and recompense for good works performed in Christ.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-810-01",
+      "ref": "810",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "The Christian should glory in the Lord, whose gifts become the merits of the justified, not in himself.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-811-01",
+      "ref": "811",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns justification by natural works or the law without divine grace through Christ.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-812-01",
+      "ref": "812",
+      "source": "Trent, session VI, canons",
+      "topic": "grace",
+      "statement": "Trent condemns the claim that grace only makes righteous living and meriting eternal life easier, when both could be attained without grace.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-813-01",
+      "ref": "813",
+      "source": "Trent, session VI, canons",
+      "topic": "grace",
+      "statement": "Trent condemns the claim that preparation for justification can be achieved as one ought without the Holy Spirit's prevenient inspiration and assistance.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-814-01",
+      "ref": "814",
+      "source": "Trent, session VI, canons",
+      "topic": "grace",
+      "statement": "Trent condemns denying the cooperation of free will moved by God and its ability to dissent, treating the will as wholly passive.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-815-01",
+      "ref": "815",
+      "source": "Trent, session VI, canons",
+      "topic": "grace",
+      "statement": "Trent condemns the assertion that free will was destroyed by Adam's sin.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-816-01",
+      "ref": "816",
+      "source": "Trent, session VI, canons",
+      "topic": "predestination",
+      "statement": "Trent condemns attributing evil works to God as his own proper acts rather than by permission.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-817-01",
+      "ref": "817",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns the assertion that every work before justification is necessarily sinful or hateful to God.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-818-01",
+      "ref": "818",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns the claim that fear of hell leading to repentance or avoidance of sin is itself sinful.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-819-01",
+      "ref": "819",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns faith alone understood as excluding the cooperation and preparation of the will required for justification.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-820-01",
+      "ref": "820",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns justification without Christ's meritorious justice, and the claim that his justice itself is our formal justice.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-821-01",
+      "ref": "821",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns sole imputation or remission to the exclusion of infused grace and charity.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-822-01",
+      "ref": "822",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns reducing justifying faith to confidence alone in the divine mercy forgiving sins.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-823-01",
+      "ref": "823",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns requiring every person to believe with unqualified certainty that his sins are forgiven in order to obtain remission.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-824-01",
+      "ref": "824",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns making certainty of one's own absolution the sufficient or necessary cause of justification.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-825-01",
+      "ref": "825",
+      "source": "Trent, session VI, canons",
+      "topic": "predestination",
+      "statement": "Trent condemns obliging the justified to believe by faith that they are certainly among the predestined.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-826-01",
+      "ref": "826",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns absolute infallible certainty of final perseverance in the absence of special revelation.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-827-01",
+      "ref": "827",
+      "source": "Trent, session VI, canons",
+      "topic": "predestination",
+      "statement": "Trent condemns restricting the grace of justification to the predestined to life while treating the rest as divinely predestined to evil.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-828-01",
+      "ref": "828",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns the claim that God's commandments are impossible even for the justified and confirmed in grace.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-829-01",
+      "ref": "829",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns exempting Christians from the Ten Commandments or reducing Gospel commands to faith alone.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-830-01",
+      "ref": "830",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns exempting even the perfect justified person from observing God's and the Church's commandments.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-831-01",
+      "ref": "831",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns accepting Christ only as Redeemer and not also as legislator to obey.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-832-01",
+      "ref": "832",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns both the possibility of persevering without God's special assistance and the impossibility of persevering with it.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-833-01",
+      "ref": "833",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns claiming that the once justified cannot sin or lose grace.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-834-01",
+      "ref": "834",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns treating good works solely as signs or fruits of justification, excluding their role in its preservation and increase.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-835-01",
+      "ref": "835",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns the claim that every good work of the just is at least venially sinful.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-836-01",
+      "ref": "836",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns denying the justified hope of eternal recompense through God and Christ's merit if they persevere in good works and the commandments.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-837-01",
+      "ref": "837",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns the assertion that infidelity is the only mortal sin or the only way to lose received grace.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-838-01",
+      "ref": "838",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns claiming that every loss of grace entails loss of faith, or that faith remaining without charity is not true faith.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-839-01",
+      "ref": "839",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns denying restoration through grace after baptismal falls, or asserting recovery by faith alone without penance.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-840-01",
+      "ref": "840",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns the assertion that the remission of guilt and eternal punishment always removes all temporal punishment.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-841-01",
+      "ref": "841",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns treating good works done with a view to eternal reward as sinful on that account.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-842-01",
+      "ref": "842",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns denying that good works performed in grace through Christ are also merits of the justified.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-843-01",
+      "ref": "843",
+      "source": "Trent, session VI, canons",
+      "topic": "justification",
+      "statement": "Trent condemns claiming that its doctrine of justification detracts from God's glory or Christ's merits.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-199-02",
+      "ref": "199",
+      "source": "Orange II",
+      "topic": "perseverance",
+      "statement": "The baptized, with Christ's help and cooperation, can and ought to fulfil what pertains to salvation if they labor faithfully.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-199-03",
+      "ref": "199",
+      "source": "Orange II",
+      "topic": "grace",
+      "statement": "God inspires faith and love before any preceding good services on our part.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-790-02",
+      "ref": "790",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "Original sin is removed through the merit of Christ, not through natural powers.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-792-02",
+      "ref": "792",
+      "source": "Trent, session V",
+      "topic": "concupiscence",
+      "statement": "Concupiscence remains in the baptized for struggle, but does not harm those who resist it by grace without consenting.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-797-02",
+      "ref": "797",
+      "source": "Trent, session VI, decree",
+      "topic": "grace",
+      "statement": "A person receiving the Holy Spirit's inspiration can reject it; unaided free will cannot move itself to justice.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-799-02",
+      "ref": "799",
+      "source": "Trent, session VI, decree",
+      "topic": "justification",
+      "statement": "Christ's passion is the meritorious cause of justification; the justice by which God makes us just is its unique formal cause.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    },
+    {
+      "id": "dg-833-02",
+      "ref": "833",
+      "source": "Trent, session VI, canons",
+      "topic": "perseverance",
+      "statement": "Trent condemns the claim that one can avoid all sins, even venial sins, throughout life without a special divine privilege.",
+      "form": "editorial paraphrase",
+      "review": "draft"
+    }
+  ],
+  "acquisitions": [
+    {
+      "title": "Augustine, anti-Pelagian treatises",
+      "status": "existing scans; exact pages pending",
+      "books": [
+        "patrologiaecur44mign",
+        "patrologiaecursu0045mign"
+      ]
+    },
+    {
+      "title": "Pohle, Grace, Actual and Habitual",
+      "status": "catalogued external edition; page review pending",
+      "books": [
+        "graceactualhabit00pohluoft"
+      ]
+    },
+    {
+      "title": "Tanquerey, Synopsis theologiae dogmaticae",
+      "status": "three catalogued external volumes; page review pending",
+      "books": [
+        "synopsistheologi01tanq",
+        "synopsistheologi02tanq",
+        "synopsistheologi03tanq"
+      ]
+    },
+    {
+      "title": "Estius, In II Sententiarum",
+      "status": "acquisition candidate — edition and rights check required",
+      "books": []
+    },
+    {
+      "title": "Bellarmine",
+      "status": "acquisition candidate — edition and rights check required",
+      "books": []
+    },
+    {
+      "title": "Báñez, Disputatio and Responsio",
+      "status": "acquisition candidate — edition and rights check required",
+      "books": []
+    },
+    {
+      "title": "Molina, Concordia",
+      "status": "acquisition candidate — edition and rights check required",
+      "books": []
+    },
+    {
+      "title": "Suárez",
+      "status": "acquisition candidate — edition and rights check required",
+      "books": []
+    },
+    {
+      "title": "Franzelin",
+      "status": "acquisition candidate — edition and rights check required",
+      "books": []
+    }
+  ]
+}
