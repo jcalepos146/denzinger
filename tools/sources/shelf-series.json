@@ -100,216 +100,216 @@
     }
    ]
   },
- {
-  "id": "early-papal-letters-en",
-  "title": "Early papal and synodal letters · Ante-Nicene and Nicene Fathers",
-  "about": "Volumes of the Nicene and Post-Nicene Fathers (second series, 1890–1900) and of the Ante-Nicene Fathers (1885–1897) that hold the letters of the early popes and synods in English: 1 Clement (ANF IX), Cornelius and Stephen in Cyprian’s letters (ANF V), Cornelius in Eusebius (NPNF II/1), Dionysius and Julius in Athanasius (NPNF II/4), Leo (NPNF II/12) and Gregory (NPNF II/13); and the Athanasian Creed in Latin and English in Schaff’s Creeds of Christendom II (1877).",
-  "language": "en",
-  "items": [
-   "antenicenefather0009unse_s0x0",
-   "antenicenefather05robeuoft",
-   "cu31924031002102",
-   "selectlibraryofn0004henr",
-   "selectlibraryofn12scha",
-   "selectlibraryofn13schaff",
-   "creedschristendo02scha"
-  ],
-  "links": [
-   {
-    "label": "The Athanasian Creed (Quicunque), Latin and English (Schaff, Creeds of Christendom II)",
-    "ia": "creedschristendo02scha",
-    "leaf": 79
-   },
-   {
-    "label": "1 Clement to the Corinthians (Keith, ANF IX)",
-    "ia": "antenicenefather0009unse_s0x0",
-    "leaf": 241
-   },
-   {
-    "label": "Cornelius to Cyprian (251), Cyprian Ep. 45",
-    "ia": "antenicenefather05robeuoft",
-    "leaf": 350
-   },
-   {
-    "label": "Cyprian to Pompey, against Stephen’s letter on baptism (256)",
-    "ia": "antenicenefather05robeuoft",
-    "leaf": 418
-   },
-   {
-    "label": "Cornelius to Fabius (251), in Eusebius, Church History VI.43",
-    "ia": "cu31924031002102",
-    "leaf": 299
-   },
-   {
-    "label": "Dionysius of Rome against the Sabellians (c. 260), in Athanasius, De decretis 26",
-    "ia": "selectlibraryofn0004henr",
-    "leaf": 521
-   },
-   {
-    "label": "Julius I to the Eusebians (341), in Athanasius, Apologia contra Arianos",
-    "ia": "selectlibraryofn0004henr",
-    "leaf": 407
-   },
-   {
-    "label": "Leo I, Letter 98: Chalcedon to Leo (451)",
-    "ia": "selectlibraryofn12scha",
-    "leaf": 118
-   },
-   {
-    "label": "Leo I, Letter 108 to Theodore of Forum Julii (452)",
-    "ia": "selectlibraryofn12scha",
-    "leaf": 125
-   },
-   {
-    "label": "Gregory I to Eulogius on the Agnoetae (600)",
-    "ia": "selectlibraryofn13schaff",
-    "leaf": 63
-   },
-   {
-    "label": "Gregory I to Quiricus and the bishops of Hiberia (601)",
-    "ia": "selectlibraryofn13schaff",
-    "leaf": 98
-   }
-  ]
- },
- {
-  "id": "medieval-councils-fr",
-  "title": "Medieval councils · Constantinople IV to Vienne (869–1312)",
-  "about": "Hefele’s history and its continuation by Joseph Hergenröther, in Henri Leclercq’s revised French edition (Letouzey et Ané, 1911–1915), with council texts and commentary. Where available, reading links also point to H. J. Schroeder’s English scan (B. Herder, 1937) on the Internet Archive.",
-  "language": "fr",
-  "items": [
-   "histoiredesconci41hefeuoft",
-   "histoiredesconci0005char",
-   "histoiredesconci52hefeuoft",
-   "histoiredesconci61hefeuoft",
-   "histoiredesconci62hefeuoft"
-  ],
-  "editionYears": {
-   "histoiredesconci41hefeuoft": 1911,
-   "histoiredesconci52hefeuoft": 1913,
-   "histoiredesconci61hefeuoft": 1914,
-   "histoiredesconci62hefeuoft": 1915
+  {
+   "id": "early-papal-letters-en",
+   "title": "Early papal and synodal letters · Ante-Nicene and Nicene Fathers",
+   "about": "Volumes of the Nicene and Post-Nicene Fathers (second series, 1890–1900) and of the Ante-Nicene Fathers (1885–1897) that hold the letters of the early popes and synods in English: 1 Clement (ANF IX), Cornelius and Stephen in Cyprian’s letters (ANF V), Cornelius in Eusebius (NPNF II/1), Dionysius and Julius in Athanasius (NPNF II/4), Leo (NPNF II/12) and Gregory (NPNF II/13); and the Athanasian Creed in Latin and English in Schaff’s Creeds of Christendom II (1877).",
+   "language": "en",
+   "items": [
+    "antenicenefather0009unse_s0x0",
+    "antenicenefather05robeuoft",
+    "cu31924031002102",
+    "selectlibraryofn0004henr",
+    "selectlibraryofn12scha",
+    "selectlibraryofn13schaff",
+    "creedschristendo02scha"
+   ],
+   "links": [
+    {
+     "label": "The Athanasian Creed (Quicunque), Latin and English (Schaff, Creeds of Christendom II)",
+     "ia": "creedschristendo02scha",
+     "leaf": 79
+    },
+    {
+     "label": "1 Clement to the Corinthians (Keith, ANF IX)",
+     "ia": "antenicenefather0009unse_s0x0",
+     "leaf": 241
+    },
+    {
+     "label": "Cornelius to Cyprian (251), Cyprian Ep. 45",
+     "ia": "antenicenefather05robeuoft",
+     "leaf": 350
+    },
+    {
+     "label": "Cyprian to Pompey, against Stephen’s letter on baptism (256)",
+     "ia": "antenicenefather05robeuoft",
+     "leaf": 418
+    },
+    {
+     "label": "Cornelius to Fabius (251), in Eusebius, Church History VI.43",
+     "ia": "cu31924031002102",
+     "leaf": 299
+    },
+    {
+     "label": "Dionysius of Rome against the Sabellians (c. 260), in Athanasius, De decretis 26",
+     "ia": "selectlibraryofn0004henr",
+     "leaf": 521
+    },
+    {
+     "label": "Julius I to the Eusebians (341), in Athanasius, Apologia contra Arianos",
+     "ia": "selectlibraryofn0004henr",
+     "leaf": 407
+    },
+    {
+     "label": "Leo I, Letter 98: Chalcedon to Leo (451)",
+     "ia": "selectlibraryofn12scha",
+     "leaf": 118
+    },
+    {
+     "label": "Leo I, Letter 108 to Theodore of Forum Julii (452)",
+     "ia": "selectlibraryofn12scha",
+     "leaf": 125
+    },
+    {
+     "label": "Gregory I to Eulogius on the Agnoetae (600)",
+     "ia": "selectlibraryofn13schaff",
+     "leaf": 63
+    },
+    {
+     "label": "Gregory I to Quiricus and the bishops of Hiberia (601)",
+     "ia": "selectlibraryofn13schaff",
+     "leaf": 98
+    }
+   ]
   },
-  "links": [
-   {
-    "label": "Constantinople IV, opening session (869)",
-    "ia": "histoiredesconci41hefeuoft",
-    "leaf": 493
+  {
+   "id": "medieval-councils-fr",
+   "title": "Medieval councils · Constantinople IV to Vienne (869–1312)",
+   "about": "Hefele’s history and its continuation by Joseph Hergenröther, in Henri Leclercq’s revised French edition (Letouzey et Ané, 1911–1915), with council texts and commentary. Where available, reading links also point to H. J. Schroeder’s English scan (B. Herder, 1937) on the Internet Archive.",
+   "language": "fr",
+   "items": [
+    "histoiredesconci41hefeuoft",
+    "histoiredesconci0005char",
+    "histoiredesconci52hefeuoft",
+    "histoiredesconci61hefeuoft",
+    "histoiredesconci62hefeuoft"
+   ],
+   "editionYears": {
+    "histoiredesconci41hefeuoft": 1911,
+    "histoiredesconci52hefeuoft": 1913,
+    "histoiredesconci61hefeuoft": 1914,
+    "histoiredesconci62hefeuoft": 1915
    },
-   {
-    "label": "Constantinople IV, canons (869–870)",
-    "ia": "histoiredesconci41hefeuoft",
-    "leaf": 528,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n164"
-   },
-   {
-    "label": "Lateran I, council and canons (1123)",
-    "ia": "histoiredesconci0005char",
-    "leaf": 634,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n184"
-   },
-   {
-    "label": "Lateran II, canons (1139)",
-    "ia": "histoiredesconci0005char",
-    "leaf": 729,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n202"
-   },
-   {
-    "label": "Lateran III, canons (1179)",
-    "ia": "histoiredesconci52hefeuoft",
-    "leaf": 246,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n221"
-   },
-   {
-    "label": "Lateran IV, constitutions beginning with Firmiter credimus (1215)",
-    "ia": "histoiredesconci52hefeuoft",
-    "leaf": 483,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n243"
-   },
-   {
-    "label": "Lateran IV, canon 21 on annual confession and Easter communion (1215)",
-    "ia": "histoiredesconci52hefeuoft",
-    "leaf": 509
-   },
-   {
-    "label": "Lyons I, canons (1245)",
-    "ia": "histoiredesconci52hefeuoft",
-    "leaf": 801,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n308"
-   },
-   {
-    "label": "Lyons I, account of Innocent IV’s deposition of Frederick II (1245)",
-    "ia": "histoiredesconci52hefeuoft",
-    "leaf": 836
-   },
-   {
-    "label": "Lyons II, council and negotiations for union (1274)",
-    "ia": "histoiredesconci61hefeuoft",
-    "leaf": 162,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n331"
-   },
-   {
-    "label": "Lyons II, account of Michael VIII’s profession of faith (1274)",
-    "ia": "histoiredesconci61hefeuoft",
-    "leaf": 184
-   },
-   {
-    "label": "Lyons II, Fideli ac devota on the procession of the Holy Spirit (1274)",
-    "ia": "histoiredesconci61hefeuoft",
-    "leaf": 190,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n337"
-   },
-   {
-    "label": "Lyons II, Ubi periculum on the papal conclave (1274)",
-    "ia": "histoiredesconci61hefeuoft",
-    "leaf": 192,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n338"
-   },
-   {
-    "label": "Vienne, opening and sessions (1311–1312)",
-    "ia": "histoiredesconci62hefeuoft",
-    "leaf": 8,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n372"
-   },
-   {
-    "label": "Vienne, account of the suppression of the Templars (1312)",
-    "ia": "histoiredesconci62hefeuoft",
-    "leaf": 19
-   },
-   {
-    "label": "Vienne, Fidei catholicae on Christ and the rational soul (1312)",
-    "ia": "histoiredesconci62hefeuoft",
-    "leaf": 37,
-    "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n379"
-   }
-  ]
- },
- {
-  "id": "medieval-church-documents-en",
-  "title": "Medieval Church documents in English · Worms to Unam sanctam",
-  "about": "Ernest F. Henderson’s Select Historical Documents of the Middle Ages (George Bell and Sons, 1905) includes both instruments of the Concordat of Worms, Lateran III’s papal election decree, and Boniface VIII’s Unam sanctam.",
-  "language": "en",
-  "items": [
-   "selectdocuments00hend"
-  ],
-  "links": [
-   {
-    "label": "Concordat of Worms (1122)",
-    "ia": "selectdocuments00hend",
-    "leaf": 428
-   },
-   {
-    "label": "Lateran III, decree on papal elections (1179)",
-    "ia": "selectdocuments00hend",
-    "leaf": 356
-   },
-   {
-    "label": "Boniface VIII, Unam sanctam (1302)",
-    "ia": "selectdocuments00hend",
-    "leaf": 455
-   }
-  ]
- },
+   "links": [
+    {
+     "label": "Constantinople IV, opening session (869)",
+     "ia": "histoiredesconci41hefeuoft",
+     "leaf": 493
+    },
+    {
+     "label": "Constantinople IV, canons (869–870)",
+     "ia": "histoiredesconci41hefeuoft",
+     "leaf": 528,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n164"
+    },
+    {
+     "label": "Lateran I, council and canons (1123)",
+     "ia": "histoiredesconci0005char",
+     "leaf": 634,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n184"
+    },
+    {
+     "label": "Lateran II, canons (1139)",
+     "ia": "histoiredesconci0005char",
+     "leaf": 729,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n202"
+    },
+    {
+     "label": "Lateran III, canons (1179)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 246,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n221"
+    },
+    {
+     "label": "Lateran IV, constitutions beginning with Firmiter credimus (1215)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 483,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n243"
+    },
+    {
+     "label": "Lateran IV, canon 21 on annual confession and Easter communion (1215)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 509
+    },
+    {
+     "label": "Lyons I, canons (1245)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 801,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n308"
+    },
+    {
+     "label": "Lyons I, account of Innocent IV’s deposition of Frederick II (1245)",
+     "ia": "histoiredesconci52hefeuoft",
+     "leaf": 836
+    },
+    {
+     "label": "Lyons II, council and negotiations for union (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 162,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n331"
+    },
+    {
+     "label": "Lyons II, account of Michael VIII’s profession of faith (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 184
+    },
+    {
+     "label": "Lyons II, Fideli ac devota on the procession of the Holy Spirit (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 190,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n337"
+    },
+    {
+     "label": "Lyons II, Ubi periculum on the papal conclave (1274)",
+     "ia": "histoiredesconci61hefeuoft",
+     "leaf": 192,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n338"
+    },
+    {
+     "label": "Vienne, opening and sessions (1311–1312)",
+     "ia": "histoiredesconci62hefeuoft",
+     "leaf": 8,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n372"
+    },
+    {
+     "label": "Vienne, account of the suppression of the Templars (1312)",
+     "ia": "histoiredesconci62hefeuoft",
+     "leaf": 19
+    },
+    {
+     "label": "Vienne, Fidei catholicae on Christ and the rational soul (1312)",
+     "ia": "histoiredesconci62hefeuoft",
+     "leaf": 37,
+     "translationUrl": "https://archive.org/details/DisciplinaryCouncils/page/n379"
+    }
+   ]
+  },
+  {
+   "id": "medieval-church-documents-en",
+   "title": "Medieval Church documents in English · Worms to Unam sanctam",
+   "about": "Ernest F. Henderson’s Select Historical Documents of the Middle Ages (George Bell and Sons, 1905) includes both instruments of the Concordat of Worms, Lateran III’s papal election decree, and Boniface VIII’s Unam sanctam.",
+   "language": "en",
+   "items": [
+    "selectdocuments00hend"
+   ],
+   "links": [
+    {
+     "label": "Concordat of Worms (1122)",
+     "ia": "selectdocuments00hend",
+     "leaf": 428
+    },
+    {
+     "label": "Lateran III, decree on papal elections (1179)",
+     "ia": "selectdocuments00hend",
+     "leaf": 356
+    },
+    {
+     "label": "Boniface VIII, Unam sanctam (1302)",
+     "ia": "selectdocuments00hend",
+     "leaf": 455
+    }
+   ]
+  },
   {
    "id": "bullarium",
    "title": "Bullarium Romanum, Turin edition",
@@ -391,6 +391,34 @@
     "thecanonsanddecr00unknuoft",
     "greatencyclicall00cathuoft",
     "europeantreaties01daveuoft"
+   ]
+  },
+  {
+   "id": "pohle-preuss-grace",
+   "title": "Dogmatic theology · Joseph Pohle and Arthur Preuss",
+   "about": "Grace, Actual and Habitual (1919), an English dogmatic manual on actual grace, justification and merit. External scan; no claim of local transcription or magisterial authority.",
+   "language": "en",
+   "items": [
+    "graceactualhabit00pohluoft"
+   ]
+  },
+  {
+   "id": "billot-ecclesiology",
+   "title": "Ecclesiology · Louis Billot",
+   "about": "Latin scholastic ecclesiology. The 1909 volume is catalogued by Princeton Theological Seminary. External scan; theologian's opinion is not itself magisterial teaching.",
+   "language": "la",
+   "items": [
+    "tractatusdeeccle01bill"
+   ]
+  },
+  {
+   "id": "tanquerey-dogmatics",
+   "title": "Dogmatic theology · Adolphe Tanquerey",
+   "about": "Latin seminary manual, 1921 editions catalogued by Open Library. External scans; textual comparison remains outstanding.",
+   "language": "la",
+   "items": [
+    "synopsistheologi01tanq",
+    "synopsistheologi03tanq"
    ]
   }
  ]
