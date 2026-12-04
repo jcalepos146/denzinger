@@ -414,10 +414,11 @@
   {
    "id": "tanquerey-dogmatics",
    "title": "Dogmatic theology · Adolphe Tanquerey",
-   "about": "Latin seminary manual, 1921 editions catalogued by Open Library. External scans; textual comparison remains outstanding.",
+   "about": "Latin seminary manual, three 1921 volumes from the Harold B. Lee Library. Catalogue metadata verified against Internet Archive; external OCR remains unreviewed.",
    "language": "la",
    "items": [
     "synopsistheologi01tanq",
+    "synopsistheologi02tanq",
     "synopsistheologi03tanq"
    ]
   }

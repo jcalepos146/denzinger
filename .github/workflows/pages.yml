@@ -33,6 +33,8 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Check the data and build the site
         run: python3 build/build.py --strict --repo "$GITHUB_REPOSITORY" --url "${{ steps.pages.outputs.base_url }}/"
+      - name: Check research JavaScript syntax
+        run: node --check dist/research/app.js
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
@@ -60,7 +62,7 @@ jobs:
           from urllib.request import Request, urlopen
 
           base = os.environ["PAGES_URL"].rstrip("/") + "/"
-          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json", "sources/", "sources/data/catalog.json")
+          paths = ("", "lg/25/", "ds/3074/", "editions/", "data/index.json", "sources/", "sources/data/catalog.json", "research/", "research/data.json", "progress/", "progress/data.json")
           for attempt in range(6):
               try:
                   for path in paths:
@@ -71,8 +73,16 @@ jobs:
                               raise ValueError("Pages is serving a different homepage")
                           if path == "sources/" and b'aria-label="Search the source library"' not in response.read():
                               raise ValueError("Pages is not serving the source library")
+                          if path == "research/" and b"Passage review queue" not in response.read():
+                              raise ValueError("Pages is not serving the research atlas")
+                          if path == "progress/" and b"Development &amp; roadmap" not in response.read():
+                              raise ValueError("Pages is not serving the development observatory")
                           if path.endswith(".json"):
-                              json.load(response)
+                              data = json.load(response)
+                              if path == "progress/data.json" and (len(data.get("workstreams", [])) != 11 or not data.get("history")):
+                                  raise ValueError("Development observatory dataset incomplete")
+                              if path == "research/data.json" and (data.get("schemaVersion") != 2 or not data.get("propositions") or not data.get("candidates")):
+                                  raise ValueError("Research dataset is missing required records")
                       print(f"Verified /{path}")
                   break
               except (OSError, ValueError) as error:

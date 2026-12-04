@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-04",
+  "scope": "Initial roadmap v1: bounded delivery milestones, not a claim of exhaustive theological coverage or validated publication. Five equally weighted milestones per workstream.",
+  "workstreams": [
+    {
+      "id": "graph",
+      "title": "Theological knowledge graph",
+      "wave": "Foundation",
+      "goal": "Cross-source relationships with traceable evidence; never infer equivalence from a topical association.",
+      "next": "Audit the existing graph edges and add source-edition nodes for the first grace collection.",
+      "milestones": [
+        {
+          "id": "graph-schema",
+          "label": "Typed graph and public-only export",
+          "status": "complete",
+          "evidence": [
+            "build/research.py"
+          ],
+          "note": "Explicit concepts, threads, cases, propositions and relationships."
+        },
+        {
+          "id": "graph-ui",
+          "label": "Searchable local graph explorer",
+          "status": "complete",
+          "evidence": [
+            "src/research/app.js"
+          ],
+          "note": "Node search, filters, directed relationships and source links."
+        },
+        {
+          "id": "graph-inventory",
+          "label": "Document membership and shareable node links",
+          "status": "complete",
+          "evidence": [
+            "build/research.py",
+            "src/research/app.js"
+          ],
+          "note": "Restored validation patch connects inventory records and permanent graph URLs."
+        },
+        {
+          "id": "graph-sources",
+          "label": "Page-level patristic and scholastic links",
+          "status": "planned",
+          "evidence": [],
+          "note": "Requires source-edition links and editorial relationship review."
+        },
+        {
+          "id": "graph-review",
+          "label": "Relationship evidence audit and interaction regression tests",
+          "status": "in_progress",
+          "evidence": [
+            "tests/test_research.py"
+          ],
+          "note": "Referential tests exist; editorial and browser checks remain."
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Preconciliar source library",
+      "wave": "Foundation",
+      "goal": "Historical editions with provenance, scan links, coverage and review status.",
+      "next": "Add page-level references for Orange, Trent, Augustine and the priority grace manuals.",
+      "milestones": [
+        {
+          "id": "library-catalog",
+          "label": "Historical scan catalogue and acquisition manifest",
+          "status": "complete",
+          "evidence": [
+            "src/data/shelf.json",
+            "tools/sources/shelf-series.json"
+          ],
+          "note": "External scan editions catalogued."
+        },
+        {
+          "id": "library-reader",
+          "label": "Page-level scan and OCR reading",
+          "status": "complete",
+          "evidence": [
+            "src/sources/app.js"
+          ],
+          "note": "Existing scan viewer supports page-level reading."
+        },
+        {
+          "id": "library-filters",
+          "label": "Searchable chronological edition catalogue",
+          "status": "complete",
+          "evidence": [
+            "src/research/app.js",
+            "build/research.py"
+          ],
+          "note": "Year, collection, language and title filtering."
+        },
+        {
+          "id": "library-citations",
+          "label": "Priority manual corpus with verified page citations",
+          "status": "in_progress",
+          "evidence": [
+            "docs/RESEARCH-ATLAS.md",
+            "src/data/shelf-map.json"
+          ],
+          "note": "Tanquerey, Pohle and Billot recorded; priority passages still need checking."
+        },
+        {
+          "id": "library-rights",
+          "label": "Rights and OCR review for locally distributed editions",
+          "status": "blocked",
+          "evidence": [
+            "docs/SOURCE-AUDIT.md",
+            "README.md"
+          ],
+          "note": "Rights and proofreading are not established for all texts."
+        }
+      ]
+    },
+    {
+      "id": "encyclopedia",
+      "title": "Doctrinal encyclopedia",
+      "wave": "Next wave",
+      "goal": "Evidence-linked doctrinal articles with defined doctrine, disputed questions and theological opinions distinguished.",
+      "next": "Build a reusable article schema and write the first five source-grounded articles.",
+      "milestones": [
+        {
+          "id": "encyclopedia-threads",
+          "label": "Existing doctrinal thread foundations",
+          "status": "complete",
+          "evidence": [
+            "src/data/threads.json"
+          ],
+          "note": "Editorial thematic threads supply the first outline."
+        },
+        {
+          "id": "encyclopedia-template",
+          "label": "Structured article schema and editorial template",
+          "status": "planned",
+          "evidence": [],
+          "note": "Define required sections and source fields."
+        },
+        {
+          "id": "encyclopedia-pilot",
+          "label": "First five reviewed articles",
+          "status": "planned",
+          "evidence": [],
+          "note": "Grace, justification, predestination, perseverance and concupiscence."
+        },
+        {
+          "id": "encyclopedia-navigation",
+          "label": "Article search and bidirectional graph links",
+          "status": "planned",
+          "evidence": [],
+          "note": "Integrate article IDs with passage and proposition IDs."
+        },
+        {
+          "id": "encyclopedia-review",
+          "label": "Independent source review of pilot articles",
+          "status": "planned",
+          "evidence": [],
+          "note": "Retain editorial labels and contrary evidence."
+        }
+      ]
+    },
+    {
+      "id": "propositions",
+      "title": "Theological proposition database",
+      "wave": "Foundation",
+      "goal": "Atomic propositions with exact citations, authority, assent, binding status and review status.",
+      "next": "Define a proposition review ledger and begin the Orange–Trent batch.",
+      "milestones": [
+        {
+          "id": "prop-schema",
+          "label": "Public proposition records and stable IDs",
+          "status": "complete",
+          "evidence": [
+            "src/data/continuity.json",
+            "build/research.py"
+          ],
+          "note": "Existing public continuity propositions are indexed."
+        },
+        {
+          "id": "prop-ui",
+          "label": "Searchable register with separate classification fields",
+          "status": "complete",
+          "evidence": [
+            "src/research/app.js"
+          ],
+          "note": "Restores external citations, quotes, date and binding filter."
+        },
+        {
+          "id": "prop-queue",
+          "label": "Passage review queue with no automatic grading",
+          "status": "complete",
+          "evidence": [
+            "build/research.py",
+            "src/research/app.js"
+          ],
+          "note": "Thread passages without exact local proposition references are candidates."
+        },
+        {
+          "id": "prop-250",
+          "label": "250 individually reviewed, source-cited propositions",
+          "status": "in_progress",
+          "evidence": [
+            "docs/RESEARCH-ATLAS.md"
+          ],
+          "note": "Existing indexed count is not equivalent to individually reviewed count."
+        },
+        {
+          "id": "prop-1000",
+          "label": "1,000 individually reviewed propositions and quality audit",
+          "status": "planned",
+          "evidence": [],
+          "note": "Longer-term target; scope and source verification must be documented."
+        }
+      ]
+    },
+    {
+      "id": "continuity",
+      "title": "Continuity research center",
+      "wave": "Next wave",
+      "goal": "A transparent method for testing doctrinal, legal and constitutional tensions.",
+      "next": "Prioritize unresolved public cases by probative missing source, not by preferred verdict.",
+      "milestones": [
+        {
+          "id": "cont-method",
+          "label": "Published hermeneutic and evaluation protocol",
+          "status": "complete",
+          "evidence": [
+            "docs/HERMENEUTIC-PROTOCOL.md"
+          ],
+          "note": "Method and evaluation distinctions are published."
+        },
+        {
+          "id": "cont-cases",
+          "label": "Public case dossiers and contradiction matrices",
+          "status": "complete",
+          "evidence": [
+            "src/data/continuity.json"
+          ],
+          "note": "Public cases have editorial propositions, matrices and verdicts."
+        },
+        {
+          "id": "cont-queue",
+          "label": "Evidence-gap backlog and competing arguments",
+          "status": "complete",
+          "evidence": [
+            "src/data/continuity.json",
+            "docs/EDITORIAL-WORKFLOW.md"
+          ],
+          "note": "Existing case evidence and unresolved issues are recorded."
+        },
+        {
+          "id": "cont-review",
+          "label": "Source-verified premises for first priority case batch",
+          "status": "in_progress",
+          "evidence": [
+            "src/data/continuity.json"
+          ],
+          "note": "Cases have differing source verification status."
+        },
+        {
+          "id": "cont-audit",
+          "label": "Independent adversarial review and versioned corrections",
+          "status": "planned",
+          "evidence": [],
+          "note": "External review remains a separate milestone."
+        }
+      ]
+    },
+    {
+      "id": "ecumenical",
+      "title": "Ecumenical research center",
+      "wave": "Later wave",
+      "goal": "Faithful primary-source comparison of traditions, agreements and disagreements.",
+      "next": "Establish a source taxonomy before authoring comparison dossiers.",
+      "milestones": [
+        {
+          "id": "ecum-scope",
+          "label": "Comparison schema and confessional source policy",
+          "status": "planned",
+          "evidence": [],
+          "note": "Distinguish each communion's authoritative documents from commentary."
+        },
+        {
+          "id": "ecum-sources",
+          "label": "Catholic, Orthodox, Lutheran, Reformed and Anglican source inventory",
+          "status": "planned",
+          "evidence": [],
+          "note": "Rights, edition and jurisdiction review."
+        },
+        {
+          "id": "ecum-pilot",
+          "label": "Filioque and justification comparison dossiers",
+          "status": "planned",
+          "evidence": [],
+          "note": "Document actual agreement and remaining disagreement."
+        },
+        {
+          "id": "ecum-ui",
+          "label": "Interactive comparison and source navigation",
+          "status": "planned",
+          "evidence": [],
+          "note": "Parallel passages and terminology map."
+        },
+        {
+          "id": "ecum-review",
+          "label": "Review by qualified readers of the respective traditions",
+          "status": "planned",
+          "evidence": [],
+          "note": "No claim of official ecumenical agreement."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "Advanced AI research assistant",
+      "wave": "Next wave",
+      "goal": "Source-grounded retrieval with exact citations and explicit limits.",
+      "next": "Add public atlas retrieval endpoints and a citation-fidelity test corpus.",
+      "milestones": [
+        {
+          "id": "ai-ask",
+          "label": "Existing Ask research interface",
+          "status": "complete",
+          "evidence": [
+            "src/app.js"
+          ],
+          "note": "The reader has source search and Ask."
+        },
+        {
+          "id": "ai-mcp",
+          "label": "Machine-readable retrieval and MCP tools",
+          "status": "complete",
+          "evidence": [
+            "tools/mcp/server.py",
+            "tools/mcp/README.md"
+          ],
+          "note": "Existing MCP server exposes research corpus tools."
+        },
+        {
+          "id": "ai-retrieval",
+          "label": "Hybrid retrieval over public atlas propositions and source records",
+          "status": "planned",
+          "evidence": [],
+          "note": "Integrate identifiers; do not expose sealed research."
+        },
+        {
+          "id": "ai-eval",
+          "label": "Citation and authority-classification evaluation suite",
+          "status": "planned",
+          "evidence": [],
+          "note": "Measure fidelity, unsupported claims and privacy."
+        },
+        {
+          "id": "ai-modes",
+          "label": "Validated research, translation and comparison modes",
+          "status": "planned",
+          "evidence": [],
+          "note": "Use reviewed source evidence and uncertainty labels."
+        }
+      ]
+    },
+    {
+      "id": "reader",
+      "title": "Scholarly reading environment",
+      "wave": "Next wave",
+      "goal": "A source-critical reader with parallel languages, citations and research context.",
+      "next": "Add versioned passage identifiers and align a pilot set of editions.",
+      "milestones": [
+        {
+          "id": "reader-parallel",
+          "label": "English/Latin parallel reading",
+          "status": "complete",
+          "evidence": [
+            "src/app.js",
+            "src/sources/app.js"
+          ],
+          "note": "Original reader and Source Library support bilingual display."
+        },
+        {
+          "id": "reader-citations",
+          "label": "Stable entry links and citation export",
+          "status": "complete",
+          "evidence": [
+            "src/app.js",
+            "build/build.py"
+          ],
+          "note": "Existing citation tools and stable entry pages."
+        },
+        {
+          "id": "reader-scans",
+          "label": "Facsimile and page-level OCR access",
+          "status": "complete",
+          "evidence": [
+            "src/sources/app.js",
+            "src/data/shelf-map.json"
+          ],
+          "note": "Scanned edition access and entry locations exist."
+        },
+        {
+          "id": "reader-align",
+          "label": "Passage-level edition alignment and variant apparatus",
+          "status": "planned",
+          "evidence": [],
+          "note": "Distinguish edition variants and machine transcription."
+        },
+        {
+          "id": "reader-workspace",
+          "label": "Portable research annotations and bibliography export",
+          "status": "in_progress",
+          "evidence": [
+            "src/app.js"
+          ],
+          "note": "Existing saved notes are local; structured portable annotation support remains."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Historical atlas of the Church",
+      "wave": "Later wave",
+      "goal": "Chronological and geographical context for authoritative documents and controversies.",
+      "next": "Define event and location schemas, beginning with the first seven councils.",
+      "milestones": [
+        {
+          "id": "history-timeline",
+          "label": "Chronological timeline of the corpus",
+          "status": "complete",
+          "evidence": [
+            "src/app.js",
+            "src/data/eras.json"
+          ],
+          "note": "Current timeline and era index exist."
+        },
+        {
+          "id": "history-schema",
+          "label": "Councils, places, actors and events data model",
+          "status": "planned",
+          "evidence": [],
+          "note": "Each location and event needs a source."
+        },
+        {
+          "id": "history-era",
+          "label": "Pilot era pages with cross-linked documents",
+          "status": "planned",
+          "evidence": [],
+          "note": "Start with the early councils."
+        },
+        {
+          "id": "history-map",
+          "label": "Interactive map of councils and major events",
+          "status": "planned",
+          "evidence": [],
+          "note": "Historically grounded locations and dates."
+        },
+        {
+          "id": "history-review",
+          "label": "Historical accuracy and accessibility audit",
+          "status": "planned",
+          "evidence": [],
+          "note": "Separate uncertain dates from verified facts."
+        }
+      ]
+    },
+    {
+      "id": "credibility",
+      "title": "Academic credibility and editorial governance",
+      "wave": "Next wave",
+      "goal": "Transparent source provenance, review, rights and reproducibility.",
+      "next": "Make source-verification and rights metrics measurable, then establish reviewed release snapshots.",
+      "milestones": [
+        {
+          "id": "cred-method",
+          "label": "Published editorial workflow and hermeneutic protocol",
+          "status": "complete",
+          "evidence": [
+            "docs/EDITORIAL-WORKFLOW.md",
+            "docs/HERMENEUTIC-PROTOCOL.md"
+          ],
+          "note": "Existing methodology documents."
+        },
+        {
+          "id": "cred-checks",
+          "label": "Automated integrity tests and strict build",
+          "status": "complete",
+          "evidence": [
+            ".github/workflows/pages.yml",
+            "tests/test_research.py"
+          ],
+          "note": "Test and build infrastructure exists; current PR checks remain separate."
+        },
+        {
+          "id": "cred-register",
+          "label": "Machine-readable rights and source verification register",
+          "status": "in_progress",
+          "evidence": [
+            "src/data/documents.json",
+            "README.md"
+          ],
+          "note": "Records carry rights and review fields; coverage and permission remain incomplete."
+        },
+        {
+          "id": "cred-releases",
+          "label": "Versioned citable releases and transparent errata",
+          "status": "in_progress",
+          "evidence": [
+            "src/data/changes.json"
+          ],
+          "note": "Changes feed exists; stable release DOI or archive and errata workflow remain."
+        },
+        {
+          "id": "cred-peer",
+          "label": "External scholarly review and attribution policy",
+          "status": "planned",
+          "evidence": [],
+          "note": "Establish contributor policy and independent review."
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "title": "Unified Eodem Sensu platform identity",
+      "wave": "Next wave",
+      "goal": "One navigation and identity across the reader, research and library modules.",
+      "next": "Create a common navigation pattern and audit the three modules.",
+      "milestones": [
+        {
+          "id": "identity-brand",
+          "label": "Eodem Sensu identity",
+          "status": "complete",
+          "evidence": [
+            "README.md",
+            "src/shell.html"
+          ],
+          "note": "Current name and reader identity exist."
+        },
+        {
+          "id": "identity-portals",
+          "label": "Linked reader, source library and research atlas",
+          "status": "complete",
+          "evidence": [
+            "src/app.js",
+            "src/sources/shell.html",
+            "src/research/shell.html"
+          ],
+          "note": "Separate public portals are linked."
+        },
+        {
+          "id": "identity-observatory",
+          "label": "Public development observatory and measurable roadmap",
+          "status": "complete",
+          "evidence": [
+            "build/progress.py",
+            "src/data/development-progress.json"
+          ],
+          "note": "This scoped dashboard implementation; publication still depends on merge and deployment."
+        },
+        {
+          "id": "identity-nav",
+          "label": "Consistent cross-module navigation and design tokens",
+          "status": "planned",
+          "evidence": [],
+          "note": "Unify module navigation without disrupting stable links."
+        },
+        {
+          "id": "identity-a11y",
+          "label": "Cross-module mobile, keyboard and accessibility audit",
+          "status": "planned",
+          "evidence": [],
+          "note": "Explicit browser acceptance checks."
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-04",
+      "label": "Initial roadmap baseline (proposed release)",
+      "counts": {
+        "graph": {
+          "complete": 3,
+          "total": 5
+        },
+        "library": {
+          "complete": 3,
+          "total": 5
+        },
+        "encyclopedia": {
+          "complete": 1,
+          "total": 5
+        },
+        "propositions": {
+          "complete": 3,
+          "total": 5
+        },
+        "continuity": {
+          "complete": 3,
+          "total": 5
+        },
+        "ecumenical": {
+          "complete": 0,
+          "total": 5
+        },
+        "ai": {
+          "complete": 2,
+          "total": 5
+        },
+        "reader": {
+          "complete": 3,
+          "total": 5
+        },
+        "history": {
+          "complete": 1,
+          "total": 5
+        },
+        "credibility": {
+          "complete": 2,
+          "total": 5
+        },
+        "identity": {
+          "complete": 3,
+          "total": 5
+        }
+      }
+    }
+  ]
+}
