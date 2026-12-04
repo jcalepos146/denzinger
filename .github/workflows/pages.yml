@@ -15,11 +15,13 @@ permissions:
 
 concurrency:
   group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Explicit LTS image with a preinstalled Chrome and its OS libraries.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -37,11 +39,34 @@ jobs:
         run: |
           node --check dist/research/app.js
           node --check dist/dogmatica/app.js
-      - name: Browser smoke test (desktop and mobile)
+      - name: Prepare browser test driver
+        timeout-minutes: 2
         run: |
-          npm install --no-save --package-lock=false playwright
-          npx playwright install --with-deps chromium
-          node tests/browser-smoke.cjs
+          npm install --no-save --package-lock=false --no-audit --no-fund --prefer-offline playwright@1.65.2
+          node --version
+          npx playwright --version
+          if command -v google-chrome >/dev/null 2>&1; then
+            google-chrome --version
+            echo "PW_BROWSER_CHANNEL=chrome" >> "$GITHUB_ENV"
+            echo "Using runner's preinstalled Google Chrome; no browser or OS package downloads."
+          else
+            echo "::warning::Runner Chrome unavailable; downloading only the Chromium headless shell."
+            npx playwright install --only-shell chromium
+          fi
+      - name: Browser smoke test (desktop and mobile)
+        timeout-minutes: 2
+        run: node tests/browser-smoke.cjs
+      - name: Record validation configuration
+        if: always()
+        run: |
+          {
+            echo '### Research site validation'
+            echo '- Runner: Ubuntu 24.04 LTS'
+            echo '- Playwright: 1.65.2'
+            echo "- Browser channel: ${PW_BROWSER_CHANNEL:-bundled headless shell}"
+            echo '- All source tests, strict build, JavaScript checks and both browser viewports remain required.'
+            echo '- See the Actions step timings for measured duration.'
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
